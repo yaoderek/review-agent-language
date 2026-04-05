@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Gaps in methodology",
+      "description": "RC1 identifies significant gaps in the methodology section that need to be addressed for a clearer interpretation of results.",
+      "evidence_quote": "I found that section 3 Data and Methods is oversimplified and some important gaps can be identified...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Quality and clarity of interpretations",
+      "description": "RC1 suggests improvements in the quality and clarity of interpretations and discussions in the results sections.",
+      "evidence_quote": "Sections 4 and mostly 5 need some improvement in terms of the description, interpretation and discussion of results...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Quantitative support for seismotectonic implications",
+      "description": "RC2 emphasizes the need for quantitative support for the implications on seismotectonics derived from the density model.",
+      "evidence_quote": "Concluding, I propose the authors use their density model to quantitatively support their implications on the seismotectonics.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Details on gravity data processing",
+      "description": "RC2 requests more detailed information on the processing of gravity data, including corrections and error estimates.",
+      "evidence_quote": "Line 139: give more details, as different standards exist. Give the formulas for the corrections...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and impact of the study",
+      "description": "RC1 questions the novelty and potential impact of the study, while RC2 highlights the general interest due to the landmark event studied.",
+      "evidence_quote": "The work has scientific merit, although the density model is not particularly new... (RC1); The area of study is of general interest due to this landmark event... (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Interpretation of density anomalies",
+      "description": "Both reviewers discuss the interpretation of density anomalies, but RC1 questions specific interpretations while RC2 suggests additional quantitative analysis.",
+      "evidence_quote": "Why a high-density anomaly shall be related to the volcanic arc? (RC1); The general assumption made in the Discussion chapter is, that denser crust is more rigid... (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-117-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:43:06.502044+00:00"
+}

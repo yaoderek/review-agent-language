@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Clarity of Restoration Process",
+      "description": "RC1 emphasizes the need for a clearer description of the restoration process used in the study.",
+      "evidence_quote": "The restoration process used by the authors is not adequately described.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Use of Cross Sections",
+      "description": "RC1 suggests adding cross sections to improve the clarity and impact of the results.",
+      "evidence_quote": "If combined with geological cross sections extracted from the model, the results would be very much clearer.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Density Representation Consistency",
+      "description": "RC2 questions the consistency in the representation of densities in the manuscript.",
+      "evidence_quote": "So why does Table 1 show the overburden with higher densities except for the Chalk?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Motivation and Methodology",
+      "description": "Both reviewers address the motivation and methodology, but RC1 focuses on clarity and explanation, while RC2 emphasizes the need for clearer motivation in the introduction.",
+      "evidence_quote": "The motivation for conducting the study using the particular method of analysis could be addressed in a clearer way.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1027-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:42:55.002985+00:00"
+}

@@ -1,0 +1,30 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.venv311/
+
+# Data (large files — keep figures and dimensions)
+data/raw/
+data/processed/*.duckdb
+data/outputs/embeddings/*.npy
+data/outputs/scores/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+pipeline.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/outputs/**/.gitkeep

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Role of Temperature Gradients",
+      "description": "RC1 raises concerns about temperature gradients affecting convection and advective transport, which RC2 does not address.",
+      "evidence_quote": "Was temperature measured at different points along the length of the sample and if so what was the T profile or gradient?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Radiation Damage Effects",
+      "description": "RC1 questions the potential effects of radiation damage on NaCl solubility, which RC2 does not mention.",
+      "evidence_quote": "Did the samples change colour after CT scanning? Did they check?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Comparison with Previous Work",
+      "description": "RC1 questions the novelty and improvements over previous work by Macente et al., which RC2 does not emphasize.",
+      "evidence_quote": "I am also left wondering what the imaging results add to the earlier work of Macente et al (2018).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Validity of DVC Method",
+      "description": "RC2 questions the capability of the DVC method to handle material movement, which RC1 does not address.",
+      "evidence_quote": "How well can automatic processing, such as DVC cope, with material literally moving, or jumping, from one place to another?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Initial Porosity Concerns",
+      "description": "RC2 raises concerns about the initial porosity distribution affecting results, which RC1 does not mention.",
+      "evidence_quote": "The initial compaction was 9 to 18%, but the starting porosity of the samples is quite different.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Steady State Compaction",
+      "description": "Both reviewers discuss the concept of steady state compaction but with different perspectives on its validity.",
+      "evidence_quote": "The term steady state compaction is misleading, since the compaction rate should continuously decrease.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Role of Biotite",
+      "description": "Both reviewers address the role of biotite in the experiments but with different emphasis on its effects.",
+      "evidence_quote": "The earlier indicated reinforcing effect of phyllosilicates on pressure solution creep has not been found.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-41-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:48:32.102224+00:00"
+}

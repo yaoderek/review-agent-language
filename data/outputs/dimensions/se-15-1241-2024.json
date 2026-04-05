@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Missing Methods Section",
+      "description": "RC1 highlights the absence of a detailed methods section explaining the equations and changes made to the tools.",
+      "evidence_quote": "The first sections is a proper methods section, which describes for each tool how it works.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Missing Benchmark Section",
+      "description": "RC1 points out the lack of a benchmark section to validate the tools' functionality.",
+      "evidence_quote": "A second section which is missing is a benchmark section, to show that what is stated in the methods section actually works as intended.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Seismic Parameter Evaluation",
+      "description": "RC2 focuses on the evaluation of seismic parameters and the limitations of the tools in this context.",
+      "evidence_quote": "These are (mostly) focussed on the seismic end of the problem.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Historical Context of Anisotropy Inversions",
+      "description": "RC2 provides historical context and references for 3D anisotropy inversions, questioning the novelty of the presented work.",
+      "evidence_quote": "These are not the earliest examples of 3D anisotropy inversions.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Documentation and Accessibility",
+      "description": "Both reviewers discuss the documentation and accessibility of the tools, but RC1 emphasizes the need for a DOI and proper archiving, while RC2 appreciates the efforts made.",
+      "evidence_quote": "I appreciate the extra efforts the authors have made to make their work accessible and useful to the community.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1241-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:02:51.781978+00:00"
+}

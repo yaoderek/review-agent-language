@@ -1,0 +1,59 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Validity of Biostabilization Model",
+      "description": "RC1 questions the validity of the biostabilization model due to lack of observational data backing.",
+      "evidence_quote": "The validity of the biostabilization model is not addressed... no evidence presented that the behaviors displayed in Figure 2 are representative of reality.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Clarity of Sensitivity Analysis",
+      "description": "RC1 finds the sensitivity analysis unclear in terms of what parameters are tested and how.",
+      "evidence_quote": "It is unclear to this reviewer the ranges of the sensitivity parameters being tested.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Physical Representation of Disturbances",
+      "description": "RC1 is unclear about what the hydrodynamic disturbances represent physically.",
+      "evidence_quote": "It would be useful to provide descriptions of what types of events these are representing.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Seasonal Variability Discussion",
+      "description": "RC2 suggests discussing the impacts of seasonal variability in erosive events.",
+      "evidence_quote": "I think it would be worth discussing the impacts of a system that has seasonal variability in storms.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "EPS Production and Erodibility",
+      "description": "RC2 recommends discussing the relationship between EPS production and erodibility.",
+      "evidence_quote": "Neglect to really mention EPS production directly... recommend to add a paragraph to the introduction.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Residual EPS in Sediments",
+      "description": "RC2 raises the issue of whether residual EPS remains in sediments after erosion.",
+      "evidence_quote": "Is there residual EPS in the sediments? Once there is erosion, should the sediment really return to an abiotic state?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Scientific Significance",
+      "description": "Both reviewers acknowledge the novelty but RC1 questions model validation while RC2 praises the model's novelty.",
+      "evidence_quote": "The paper presents a novel combination of models... RC2: This study is novel in that it couples existing models.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Model Presentation and Clarity",
+      "description": "RC1 finds the model presentation unclear, while RC2 suggests improvements for better readability.",
+      "evidence_quote": "RC1: The sensitivity analysis is easy to understand when the results are presented... RC2: For better readability, and therefore greater paper impact, I have several suggestions.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-251-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:46:18.982875+00:00"
+}

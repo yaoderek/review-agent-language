@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Detail in 36Cl Modelling",
+      "description": "RC1 requests more detail in the 36Cl modelling section, including justifications for using specific codes and parameters.",
+      "evidence_quote": "Section 3.2.2 on the 36Cl modelling needs more detail.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Discussion of Modelling Alternatives",
+      "description": "RC1 suggests discussing alternative interpretations and modelling approaches for the 36Cl data.",
+      "evidence_quote": "Section 4.2.2 should also perhaps discuss other possibilities for the 36Cl modelling results.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Interpretation of Fault Activity",
+      "description": "RC2 questions the interpretation of the faults as active and suggests alternative explanations such as exhumed features due to active folding.",
+      "evidence_quote": "The authors somehow avoid to thoroughly discuss this question, and very quickly interpret those faults as active.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Relation to Regional Tectonics",
+      "description": "RC2 challenges the connection between the identified faults and the regional tectonic setting, suggesting a more cautious approach.",
+      "evidence_quote": "The presence of normal faults in the Apennines and in Albania is in agreement with the seismotectonic of the area while geodesy and focal mechanisms support no active extension in the Dinarides.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Adequacy of 36Cl Sampling",
+      "description": "Both reviewers discuss the adequacy of the 36Cl sampling strategy, but RC1 is more accepting of the sparse sampling while RC2 questions its ability to resolve events.",
+      "evidence_quote": "While it is not possible to retrieve event on a 8 m-high scarp with such low resolution (5 samples).",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of LGM Age",
+      "description": "Both reviewers address the use of the LGM age for slip-rate calculations, but RC1 accepts the chosen age while RC2 questions its applicability.",
+      "evidence_quote": "Moreover the LGM in the Appenines is probably closer to 21 kyr ago and this could be different in the Dinarides.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-957-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:52:49.842430+00:00"
+}

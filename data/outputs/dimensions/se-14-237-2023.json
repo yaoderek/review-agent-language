@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Novelty of inversion techniques",
+      "description": "RC1 questions the novelty of the work given existing inversion techniques and modeling schemes.",
+      "evidence_quote": "What\u00e2\u0080\u0099s the novelty of this work while already number of inversion techniques have been presented coupled with various modeling schemes?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Justification of resistivity and density overlap",
+      "description": "RC1 raises concerns about the overlap in resistivity and density plots and questions the justification provided.",
+      "evidence_quote": "How does the authors justify the overlap in the electrical resistivity and density plots during clustering analysis in Figure 3?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Depth and range discrepancies",
+      "description": "RC1 points out inconsistencies in depth and range descriptions in the manuscript.",
+      "evidence_quote": "In this case, 10 Km is not a shallow depth. Also, the authors stated that 189-210 Km on Profile P100, whereas the cross sections don\u00e2\u0080\u0099t exceed 100 Km, how would the authors justify this depth contrast and the inferences made?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Uncertainty evaluation",
+      "description": "RC2 emphasizes the need for evaluating the uncertainty in clustering results.",
+      "evidence_quote": "The main comments are how to evaluate the uncertainty of your clustering? Where do the uncertainties come from, and how large?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Geological setting references",
+      "description": "RC2 suggests adding references to support statements about geological settings and processes.",
+      "evidence_quote": "Page 2, Line 36-37, it requires reference here to explain \u00e2\u0080\u009cmargin formation and mantle plume-lithosphere interaction.\u00e2\u0080\u009d",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Introduction and background",
+      "description": "RC1 finds the introduction lacking important references, while RC2 considers it well-written and providing a good background.",
+      "evidence_quote": "The introduction part is not well-appealing at present, several important references related to passive margin studies and related to geophysical investigation especially electrical resistivity are missing.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Presentation of figures",
+      "description": "RC1 criticizes the clarity and correlation of figures, whereas RC2 generally praises their clarity and utility.",
+      "evidence_quote": "The figures are usually well drawn and assist readers to understand the topics covered.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-237-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:33.988615+00:00"
+}

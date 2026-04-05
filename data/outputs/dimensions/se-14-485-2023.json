@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comparison with EGU data",
+      "description": "RC1 emphasizes the complexity and potential of using EGU data for comparisons, suggesting a dedicated chapter or paper.",
+      "evidence_quote": "I would strongly encourage the authors to pursue comparisons with EGU data but either in a dedicated chapter or even paper.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Cautiousness in field comparisons",
+      "description": "RC1 suggests more cautiousness when comparing gender representation across different scientific fields due to unique dynamics.",
+      "evidence_quote": "I would prefer to see some more cautiousness in the next stage.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Mathematical assumptions",
+      "description": "RC2 questions the mathematical assumptions regarding gender independence and conditional probabilities.",
+      "evidence_quote": "\u00e2\u0080\u0098we assume the genders of the authors in the article are independent\u00e2\u0080\u0099 and \u00e2\u0080\u0098we derive conditional probabilities...\u00e2\u0080\u0099 seem to me to be mutually exclusive.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "API limitations",
+      "description": "RC2 calls for a more thorough discussion on the limitations of APIs used for gender determination.",
+      "evidence_quote": "I think that the discussion of the limitations of APIs is good, but needs to be more thorough.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Data availability and GDPR",
+      "description": "RC2 raises concerns about data sharing and potential GDPR constraints.",
+      "evidence_quote": "it is worth considering if it is identifable and if so whether any GDPR constraints... apply.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Significance of results",
+      "description": "Both reviewers acknowledge the significance of the results but differ in their emphasis on the implications and recommendations.",
+      "evidence_quote": "The results are quite relevant and of interest. The representation by journal is very useful and (potentially) an eye-opener...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Comparison with other fields",
+      "description": "Both reviewers discuss comparisons with other fields, but RC1 is more critical of oversimplification.",
+      "evidence_quote": "there are attempts to draw correlations between different fields... which may oversimplify the unique dynamics of each scientific field.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-485-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:43.620742+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Data Filtering and Presentation",
+      "description": "RC1 criticizes the manuscript for poor data filtering and presentation, suggesting that it makes the manuscript hard to follow.",
+      "evidence_quote": "A poor data filtering, coupled to a general lack of rigour and structure through the modelling and discussion, make the manuscript hard to follow.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Geochronology Concerns",
+      "description": "RC1 raises concerns about the presentation and interpretation of 40Ar/39Ar dating results, questioning their validity due to alteration.",
+      "evidence_quote": "40Ar/39Ar dating on these samples is for sure problematic, due to the intense state of alteration.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Sample Alteration and Representativeness",
+      "description": "RC1 questions the representativeness of certain samples due to alteration and suggests that this could affect the geochemical interpretations.",
+      "evidence_quote": "Is it possible that the whole-rock analyses are just effect of alteration, or have just been 'doped' because xenoliths/xenocrysts fragments were simply mixed up with the host rock during sample preparation?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geochemical Model Explanation",
+      "description": "RC2 finds the geochemical model insufficiently explained and suggests more exploration of parameter variations.",
+      "evidence_quote": "The geochemical model provided is unsufficiently explained.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Origin of Carbonatitic Melts",
+      "description": "RC2 suggests additional discussion on the origin of carbonatitic melts, emphasizing the role of oxidized asthenosphere.",
+      "evidence_quote": "This scenario appears as most likely to explain formation of carbonatites in the LAB region than those explained above as source for carbonatites.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Modeling and Discussion Structure",
+      "description": "Both reviewers address the structure of the modeling and discussion sections, but RC1 emphasizes the need for reorganization, while RC2 focuses on the need for more detailed explanation.",
+      "evidence_quote": "The authors should focus more in detail on the presented model, maybe cutting some side information... (RC1); The geochemical model provided is unsufficiently explained... (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "English Language and Clarity",
+      "description": "Both reviewers mention issues with language clarity, but RC1 focuses on the need for improvement, while RC2 highlights the confusion caused by tense usage.",
+      "evidence_quote": "English language should be also improved. (RC1); English language and most particularly the abusive use of past tense impedes to understand... (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-167-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:06:19.560580+00:00"
+}

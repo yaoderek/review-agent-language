@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comparison of Methods",
+      "description": "RC1 emphasizes the need for a detailed comparison between the results obtained with different seismic methods, which is not addressed by RC2.",
+      "evidence_quote": "The manuscript is not convincing, mainly because it does not provide a detailed comparison between the results obtained with the different methods.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Reproducibility of Methods",
+      "description": "RC2 highlights the lack of clarity in the methodology section, which affects the reproducibility of the study, a concern not raised by RC1.",
+      "evidence_quote": "I would strongly urge the authors to consider writing their methods such that anyone can reproduce their results.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Uncertainty Quantification",
+      "description": "RC2 points out the absence of a discussion on the sources of errors and uncertainties in the methods used, which is not mentioned by RC1.",
+      "evidence_quote": "In its present state, the authors have not addressed the important question, 'what are the sources of errors in each method?'",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Geological Context",
+      "description": "Both reviewers discuss the geological context, but RC1 focuses on integrating geological data with seismic results, while RC2 emphasizes the need for a thorough geological background in the introduction.",
+      "evidence_quote": "I would recommend to add a Section on the geological setting of the Cerdanya Basin after the Introduction, where all available geological constraints on sediment thickness and provenance are gathered.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Introduction and Structure",
+      "description": "Both reviewers comment on the manuscript's structure, but RC1 suggests specific structural changes, while RC2 criticizes the introduction for lacking geological background.",
+      "evidence_quote": "I found this section the weakest link in the paper and, in my opinion, requires significant improvement.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-499-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:57:44.236634+00:00"
+}

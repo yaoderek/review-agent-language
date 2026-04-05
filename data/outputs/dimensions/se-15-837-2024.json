@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Seismic Elastic Deformation Scenario",
+      "description": "RC1 questions the objective and application of the seismic elastic deformation scenario presented in the manuscript.",
+      "evidence_quote": "It is not clear to me what the objective of the seismic elastic deformation scenario carried out in Chapter 4.3.2 is.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Sedimentary Environment Description",
+      "description": "RC1 highlights the need for a description and interpretation of the sedimentary environment due to differing records on either side of the fault.",
+      "evidence_quote": "It would be necessary a description/interpretation of the sedimentary environment that explains the very different sedimentary records in both fault walls.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geological Data Presentation",
+      "description": "RC2 criticizes the manuscript for deficiencies and inaccuracies in presenting geological-structural elements, which are crucial for understanding the study's context.",
+      "evidence_quote": "There is a strong deficiency and/or inaccuracy in the presentation of the basic geological-structural elements.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Trench Orientation Justification",
+      "description": "RC2 questions the lack of trenching parallel to the fault strike, which is important for determining real displacement in oblique and strike-slip faults.",
+      "evidence_quote": "The Authors must clarify why...trenches have not also been dug parallel to the strike of the fault.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Inclusion of Trench Photographs",
+      "description": "Both reviewers emphasize the importance of including trench photographs, but RC1 sees it as enriching the manuscript, while RC2 views it as essential for data sharing.",
+      "evidence_quote": "I believe that all papers based on the interpretation of paleoseismic excavations should provide graphical information in the form of photographs.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-837-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:28:12.238304+00:00"
+}

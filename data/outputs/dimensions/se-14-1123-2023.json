@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Overinterpretation of Data",
+      "description": "RC1 criticizes the authors for overinterpreting the data, particularly regarding the role of melt in strain localization.",
+      "evidence_quote": "I cannot recommend this paper to published in its present form, mostly because the data are over-interpreted.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Mg# Gradient Concerns",
+      "description": "RC1 questions the validity of the Mg# gradient findings due to the limited sample size and contradictory trends.",
+      "evidence_quote": "The gradient of Mg# documented here across the shear zone is very interesting, but first, this feature is only based on 3 samples (out of 35).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Fluid Phase Nature",
+      "description": "RC2 questions the nature of the fluid phase responsible for dissolution-precipitation reactions, suggesting it cannot be a basaltic melt.",
+      "evidence_quote": "The fluid phase responsible for the dissolution-precipitation reactions...cannot be a basaltic melt.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Data Reliability",
+      "description": "RC2 raises concerns about the reliability of grain size data and suggests using advanced tools for better accuracy.",
+      "evidence_quote": "Why do the authors do not use the advanced grain reconstruction tools developed in the MTEX toolbox?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of Metasomatism",
+      "description": "Both reviewers discuss metasomatism but differ in their emphasis on its timing and implications for deformation.",
+      "evidence_quote": "The timing of the metasomatism and its effect on deformation.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Strain Localization Mechanism",
+      "description": "Both reviewers address strain localization but differ in their evaluation of the evidence supporting melt-enhanced deformation.",
+      "evidence_quote": "There is no clear evidence justifying that the fluids triggered (1) strain localization.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1123-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:53:40.508618+00:00"
+}

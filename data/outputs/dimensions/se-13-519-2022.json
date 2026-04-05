@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Quality Control of Seismic Data",
+      "description": "RC1 emphasizes the need for quality control and processing of noise records and dispersion curves in the ambient seismic noise method.",
+      "evidence_quote": "The authors must emphasize quality control and processing of the noise records and dispersion curves obtained.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Empirical Green Functions Symmetry",
+      "description": "RC1 questions the symmetry of the Empirical Green Functions and suggests further analysis of noise directionality.",
+      "evidence_quote": "The Empirical Green Functions (EGF) in Figure 2 are very symmetrical.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Interpretation of Seismic Velocities",
+      "description": "RC2 questions whether seismic velocities can distinguish between different rock types and the validity of interpretations made.",
+      "evidence_quote": "The first question is whether the seismic velocities of the rock types being imaged are sufficiently different that they can be distinguished from one another.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Integration of Seismic and Electromagnetic Data",
+      "description": "RC2 critiques the integration of seismic and electromagnetic data and the clustering approach used to relate anomalies to geological features.",
+      "evidence_quote": "The authors have identified anomalies in both the seismic and electromagnetic data and they combine the two using an interesting clustering approach.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Applicability of Method",
+      "description": "RC1 and RC2 both address the novelty and applicability of the ambient noise technology for mineral exploration, but RC1 is more supportive while RC2 questions its effectiveness.",
+      "evidence_quote": "In the introduction it is said that the study demonstrates the great potential of the cost-efficient and low-impact ambient noise technology for mineral exploration. How valid is this statement?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-519-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:48:36.917719+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "clarity of figure descriptions",
+      "description": "RC1 emphasizes the need for clearer descriptions and labeling in figures to aid understanding.",
+      "evidence_quote": "It is difficult to understand which part of Fig. 7b is mentioned in this sentence.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "a priori information necessity",
+      "description": "RC2 questions the necessity of a priori information for determining inversion parameters.",
+      "evidence_quote": "If possible give an outlook on how to determine inversion parameters (damping, ...) without a priori information from inclinometer measurements.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "realism of trajectory deviations",
+      "description": "RC2 questions the realism of the trajectory deviations presented in the study.",
+      "evidence_quote": "Deviations of 0.6m and 1m are seen as not realistic, while having a displacement speed of 0.06m/d and 11-14 days.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "methodological robustness",
+      "description": "Both reviewers discuss the robustness of the method, but RC1 is more positive while RC2 raises concerns about overfitting and parameter selection.",
+      "evidence_quote": "To avoid overfitting of borehole trajectories, that may compensate for anisotropy effects, a polynomial degree of x^3 is proposed for a compromise.",
+      "reviewer": "both"
+    },
+    {
+      "label": "effect of anisotropy",
+      "description": "Both reviewers address anisotropy, but RC1 focuses on its effect on the algorithm, while RC2 discusses its interplay with trajectory adjustments.",
+      "evidence_quote": "An interdependence between anisotropy and borehole trajectory adjustments is discussed.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-805-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:59:58.727763+00:00"
+}

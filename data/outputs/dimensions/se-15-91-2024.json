@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Complexity of Stratigraphic Description",
+      "description": "RC1 criticizes the exhaustive and complex description of stratigraphy, suggesting simplification and better linkage with figures.",
+      "evidence_quote": "The description of the stratigraphy is exhaustive and complex. Figure 2 is difficult for me to understand...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Lack of Rheological Information",
+      "description": "RC1 points out the absence of rheological data in the stratigraphic table, which is crucial for understanding mechanical stratigraphy.",
+      "evidence_quote": "An important issue is the lack of associated rheology since the shape of the stratigraphic table does not show the hardness or weakness of the material...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Salt Tectonics Impact",
+      "description": "RC2 emphasizes the potential impact of salt tectonics on the structural interpretation, suggesting it could change the view on processes controlling the Achental structure.",
+      "evidence_quote": "Given the recent indications for salt tectonics from more and more areas within the NCA...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Model Setup Justification",
+      "description": "RC2 requests a clearer explanation of the rationale behind different model setups, including the use of silicone and base plate configurations.",
+      "evidence_quote": "For the modelling part, I think it would be helpful to clearly describe why certain setups were chosen...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Comparison with Natural Example",
+      "description": "Both reviewers discuss the comparison of models with natural examples, but RC1 finds the comparison lacking in similarities, while RC2 acknowledges the model's ability to explain certain features.",
+      "evidence_quote": "The comparison of the resulting cross sections of the models with the geological cross sections of Figure 4 do not show many similarities...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Role of Jurassic Extension",
+      "description": "Both reviewers mention the role of Jurassic extension, but RC1 focuses on its lack of visual representation, while RC2 discusses its importance in the modeling context.",
+      "evidence_quote": "Also, the role of Jurassic extension and the resulting fault trends is discussed as main ingredients for the modelling.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-91-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:28:54.926934+00:00"
+}

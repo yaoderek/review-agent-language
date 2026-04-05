@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Influence of Fluids and Salt Structures",
+      "description": "RC1 emphasizes the need to discuss the influence of fluids in the Tatarian Arch and salt structures in the Precaspian Basin on the regional density model.",
+      "evidence_quote": "The influence of fluids should be discussed in the manuscript... this feature of the Precaspian Basin must be discussed.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Detailed Discussion of Lower Crustal Body",
+      "description": "RC1 requests a more detailed discussion on the presence and shape of the high-density lower crustal body and its correlation with seismic data.",
+      "evidence_quote": "I expect more discussion on the presence and the shape of this high-density lower crustal body.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Seismic vs. Gravity Data Discrepancies",
+      "description": "RC1 questions the discrepancies between seismic and gravity data interpretations and suggests using seismic data for Moho configuration.",
+      "evidence_quote": "I propose to use the seismic Moho configuration from the TATSEIS-2003 profile...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Inversion Procedure Clarity",
+      "description": "RC2 focuses on the need for clarity in the inversion procedure, including parameter inversion and seismic constraints.",
+      "evidence_quote": "In the two step inversion procedure, it is sometimes difficult to follow which parameters are inverted...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Long Wavelength Signal in Residuals",
+      "description": "RC2 questions the presence of a long wavelength signal in the residuals and the potential need for correction.",
+      "evidence_quote": "It seems that there is a long wavelength signal left in the residuals.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Model Extension and Edge Effects",
+      "description": "Both reviewers discuss the model's lateral extension to minimize edge effects, but RC1 questions the tectonic considerations while RC2 focuses on the comparison to study area size.",
+      "evidence_quote": "A more detailed description of the IGMAS model extension out of the main model area must be given...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Gravity Modelling and Seismic Data Integration",
+      "description": "Both reviewers address the integration of gravity modelling with seismic data, but RC1 is critical of the gravity model's fit to seismic data, while RC2 seeks clarity on the trade-off process.",
+      "evidence_quote": "I do not fully understand how the trade-off is made between the gravimetric inversion residuals and the fit to the seismic data...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-431-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:47:43.154738+00:00"
+}

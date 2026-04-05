@@ -1,0 +1,29 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Lack of Conclusion",
+      "description": "RC1 criticizes the manuscript for not reaching a conclusion on the seismicity scenarios discussed.",
+      "evidence_quote": "They neither rule out nor opt for any of the scenarios discussed.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Magnetic Anomaly Pattern",
+      "description": "RC2 raises a concern about a potential circular pattern in the magnetic anomaly map and its relation to earthquake distribution.",
+      "evidence_quote": "Is there a different way of analysing the clustering of earthquakes that would test the validity of a radial, rather than a linear distribution of the data?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Data Sufficiency",
+      "description": "Both reviewers discuss the sufficiency of data to distinguish between seismicity scenarios, but RC1 sees it as a limitation while RC2 views the manuscript as a useful summary despite this.",
+      "evidence_quote": "Without more data, it is not possible to effectively distinguish between the different scenarios that the outline.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1083-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:52:53.014750+00:00"
+}

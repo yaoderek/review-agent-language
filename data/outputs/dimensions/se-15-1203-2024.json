@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Relationship with preexisting structures",
+      "description": "RC1 criticizes the manuscript for not showing the relationship between observed geomorphological parameters and preexisting structures.",
+      "evidence_quote": "The manuscript does not show the relationship between observed geomorphological parameters and preexisting structures.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Conciseness and clarity of presentation",
+      "description": "RC2 emphasizes the need for a concise presentation of faults and their characteristics, suggesting a summary table.",
+      "evidence_quote": "This manuscript is missing a concise presentation of all the faults and their characteristics...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Definition and clarity of terms",
+      "description": "RC2 requests clearer definitions and distinctions between terms like basement heterogeneities and inherited structures.",
+      "evidence_quote": "Is it necessary to distinguish between basement heterogeneities and inherited structures?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Use of geomorphological techniques",
+      "description": "Both reviewers discuss the use of geomorphological techniques, but RC1 questions the connection to structural inheritance, while RC2 appreciates the novelty.",
+      "evidence_quote": "The manuscript tries to use tectonic geomorphological techniques... but the manuscript does not show the relationship...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Novelty and contribution to field",
+      "description": "RC1 sees the manuscript as a good contribution after revision, while RC2 highlights its uncommon approach and valuable addition.",
+      "evidence_quote": "The use of geomorphology to investigate the multi-faceted influence of structural inheritance is uncommon...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1203-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:03:17.770530+00:00"
+}

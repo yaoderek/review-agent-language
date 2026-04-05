@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Accuracy of Profile Location",
+      "description": "RC1 criticizes the accuracy of the profile location used in the calculations, suggesting it should be shifted eastward to avoid crossing a transition area.",
+      "evidence_quote": "The profile along with the calculations are carried out is not accurate. Its location should be shifted towards E.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Use of Slab Model",
+      "description": "RC1 questions the use of a global slab model and suggests a more localized model for better accuracy.",
+      "evidence_quote": "The authors use a model of the slab (Hayes et al., 2018) that is good for a global survey but does not take into account local complexities.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Assumptions in Mechanical Model",
+      "description": "RC2 criticizes the mechanical model for being too speculative and based on too many assumptions without sufficient geological constraints.",
+      "evidence_quote": "This section is highly speculative and is penalized by many assumptions and lack of constraints.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Fault System Documentation",
+      "description": "RC2 questions the documentation and evidence for the fault systems used in the model, suggesting they are poorly constrained.",
+      "evidence_quote": "The Augusta-Syracusa Fault and the Onshore Fault are also poorly constrained, and seem too short to account for the short-wavelength subsidence anomaly.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Alternative Hypotheses Evaluation",
+      "description": "RC2 critiques the evaluation of alternative hypotheses for subsidence, suggesting that some are unrealistic and not properly tested.",
+      "evidence_quote": "The authors explore three hypotheses that could account for the InSAR observation. However, two of them are not realistic.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Speculative Nature of Faults",
+      "description": "Both reviewers address the speculative nature of the faults used in the model, but RC1 acknowledges it is well-discussed, while RC2 finds it undermines the model's validity.",
+      "evidence_quote": "Finally, I should point out that the faults that justify the short wavelength pattern of uplift and subsidence are very speculative.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Introduction Clarity and Citations",
+      "description": "Both reviewers comment on the introduction's clarity and citation accuracy, but RC1 focuses on misunderstandings, while RC2 emphasizes oversimplification and improper citations.",
+      "evidence_quote": "The introduction needs a consistent revision. The authors often seem to have misunderstood the contents of the cited papers.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-965-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:29:51.847291+00:00"
+}

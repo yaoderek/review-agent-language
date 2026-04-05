@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Terminology of Ductility",
+      "description": "RC1 raises concerns about the use of the term 'ductile' and suggests aligning it with traditional rock mechanics definitions.",
+      "evidence_quote": "The paper does not seem to be using ductile in these terms, since failure is occurring at < 1.5% strain.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Poisson's Ratio Values",
+      "description": "RC1 questions the large values of Poisson's ratio presented in the paper and suggests discussing its implications.",
+      "evidence_quote": "The large values of Poisson\u2019s ratio in table 2 are vastly in excess of the maximum of 0.5 for an elastic solid.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Grain and Pore Alignment",
+      "description": "RC1 critiques the oversimplified description of grain and pore alignment in shear zones.",
+      "evidence_quote": "The description of the grain and pore alignment in the shear zones in lines 182-185 is oversimplified.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Implications for Nuclear Waste Disposal",
+      "description": "RC1 suggests adding a discussion on the implications of the results for nuclear waste disposal.",
+      "evidence_quote": "It would really round this paper off if a paragraph in the discussion could consider the implication of these results for waste disposal.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Sample Saturation and Heterogeneity",
+      "description": "RC2 questions the influence of sample heterogeneity on the Skempton B-checks used for determining sample saturation.",
+      "evidence_quote": "I wonder if the authors could comment on how confident they are certain that the Skempton B-check is confirming the full saturation of the sample.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Novelty of Pressure Range",
+      "description": "RC2 highlights the novelty of investigating failure mode transitions over the studied pressure range.",
+      "evidence_quote": "To my knowledge an investigation into this transition of failure modes over this pressure range in a clay-rich material is novel.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers acknowledge the paper's contribution but differ in their emphasis on its novelty and specific contributions.",
+      "evidence_quote": "The results are useful and the interpretations convincing. / The combination of discussions of the macroscopic failure modes and underlying deformation processes works well together.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-901-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:50:25.944038+00:00"
+}

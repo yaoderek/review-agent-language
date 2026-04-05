@@ -1,0 +1,59 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Lithospheric Age Assumption",
+      "description": "RC1 questions the assumption of constant lithospheric age and its impact on ridge width and crack formation.",
+      "evidence_quote": "Could the authors explain to what extend is this assumption realistic? I think the formation of cracks in the lithosphere is the consequence of this assumption.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Plume Size and Observations",
+      "description": "RC1 requests a discussion on the implication of plume size differences between the Pacific and Atlantic Oceans.",
+      "evidence_quote": "This conclusion implies that plumes in the Pacific are smaller than those in Atlantic. Are there any observations supporting this?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Heat Flux and Melt Evolution",
+      "description": "RC1 suggests showing the temporal evolution of heat flux and melt in the models.",
+      "evidence_quote": "That would be worth to show the evolution of heat flux and melt in time.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Definition of Ridge Suction",
+      "description": "RC2 criticizes the lack of a clear definition of 'ridge suction' and suggests reassessment.",
+      "evidence_quote": "Better, I believe the authors need to reassess their model results with a more consistent definition of ridge suction.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Model Complexity and Accuracy",
+      "description": "RC2 argues that the model is overly complicated and inaccurate for a mid-ocean ridge setting.",
+      "evidence_quote": "In my opinion, for the scope of this work, the model used is overly complicated and in some respects inaccurate for a mid-ocean ridge setting.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Thermal Structure Discrepancy",
+      "description": "RC2 points out a discrepancy in the thermal structure, questioning the bottom boundary condition temperature.",
+      "evidence_quote": "This is a big discrepancy that might imply a much hotter mantle than is realistic.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of Plume Size",
+      "description": "Both reviewers discuss plume size but differ in their emphasis on its role in plume-ridge interaction.",
+      "evidence_quote": "Why does plume size play important role compared to the two other factors? This is not discussed in the main text.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Impact of Spreading Rate",
+      "description": "Both reviewers address the impact of spreading rate but differ in their interpretation of its effects.",
+      "evidence_quote": "The authors emphasize on the fast spreading rate of Pacific ocean as a main factor for dragging plumes away from the ridges.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-353-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:36.857854+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Compressible Materials Discussion",
+      "description": "RC1 notes the absence of discussion on compressible materials, which are common in mantle dynamics, and suggests it warrants inclusion.",
+      "evidence_quote": "the authors do not discuss the case of compressible materials (with potentially with self-consistent gravity) at all.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Quantitative Benchmarking",
+      "description": "RC2 emphasizes the need for quantitative benchmarks to validate the accuracy of the computed pressure against known profiles.",
+      "evidence_quote": "there is no evidence in the manuscript that the computed pressure is quantitatively correct.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Boundary Condition Comparisons",
+      "description": "RC2 criticizes the comparison of boundary conditions, suggesting the changes make it impossible to isolate the effects of the new method.",
+      "evidence_quote": "it is impossible to tell which of the differences between the two models are due to the use of open boundaries.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Algorithm Limitations",
+      "description": "RC2 requests more information on the limitations and expected accuracy of the pressure computation approach.",
+      "evidence_quote": "the manuscript contains very little information about the limitations of this approach to compute the pressure.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Method Novelty and Explanation",
+      "description": "RC1 acknowledges the method is not new but well explained, while RC2 questions the clarity and justification of the method's transformation.",
+      "evidence_quote": "This method is not new, but it is here clearly explained... vs. This is clearly not detailed enough.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Reproducibility and Software Availability",
+      "description": "RC2 praises the availability and reproducibility of the software and models, while RC1 does not mention this aspect.",
+      "evidence_quote": "the great care that the authors have taken to make their software and models available and the results of this study reproducible.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1107-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:42:59.817446+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Mechanical validity of flexure equation",
+      "description": "RC1 questions the mechanical validity of the studied flexure equation with variable flexural rigidity compared to a full 2D solution.",
+      "evidence_quote": "How accurate is the studied flexure equation with variable flexural rigidity compared to the correct full two-dimensional (2D) solution for a plate with variable rigidity?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Applicability to lithosphere bending",
+      "description": "RC1 raises concerns about the applicability of the thin-plate equation to lithosphere bending, especially with variable thickness.",
+      "evidence_quote": "It is hence not obvious how well a thin-plate equation for elastic deformation will capture the flexural response of a lithosphere.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Title scope and content alignment",
+      "description": "RC2 suggests that the manuscript's title is overly general and should better reflect its content.",
+      "evidence_quote": "The title of the manuscript is overly general with respect to its content.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Numerical accuracy and convergence",
+      "description": "Both reviewers discuss numerical accuracy and convergence, but RC1 emphasizes the need for analytical comparisons, while RC2 focuses on computational efficiency and practical implications.",
+      "evidence_quote": "RC1: It would be useful if the authors provide at least one more comparison of the numerical results with an analytical solution... RC2: The difference between the two methods becomes one of degrees of accuracy and of computational efficiency.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-197-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:27.333188+00:00"
+}

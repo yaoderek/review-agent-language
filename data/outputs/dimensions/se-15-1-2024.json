@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Model Setup Clarity",
+      "description": "RC1 emphasizes the need for a detailed introduction of the model setup and routines, which is not addressed by RC2.",
+      "evidence_quote": "The paper consists to >90% of modelling results and therefore needs a proper introduction of how the model was set up.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Comparison to Natural Systems",
+      "description": "RC1 stresses the importance of comparing the model to multiple natural systems and previous work, which RC2 does not mention.",
+      "evidence_quote": "The paper would gain a lot of strength if it presented a proper section on comparison to previous work and natural examples.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Heat Transfer Process",
+      "description": "RC2 raises concerns about the lack of discussion on the heat transfer process, which RC1 does not address.",
+      "evidence_quote": "There is little discussion of the actual process of heat transfer.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Mechanical Modelling and Rates",
+      "description": "RC2 discusses the need to consider displacement rates on faults and the impact of convergence rate changes, which RC1 does not mention.",
+      "evidence_quote": "Relatively little attention is paid to rates. The displacement rates on individual faults...might be interesting to consider.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Thermal Maturity Interpretation",
+      "description": "Both reviewers discuss the interpretation of thermal maturity, but RC1 focuses on its applicability to natural systems, while RC2 questions the clarity of the model's predictions.",
+      "evidence_quote": "The evolution of %R_0 within accretionary wedges is strongly affected by thrusting... (RC1); I am still not entirely sure why it (the model) makes the predictions it does. (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Discussion Structure",
+      "description": "Both reviewers comment on the discussion section, but RC1 suggests restructuring for clarity, while RC2 focuses on the need for deeper explanation.",
+      "evidence_quote": "The discussion would benefit from a separation of subsections... (RC1); I think the authors believe they have already explained this, but... (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:21.431852+00:00"
+}

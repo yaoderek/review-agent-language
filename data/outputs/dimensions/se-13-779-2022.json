@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Exceptions to Earthquake Propagation Model",
+      "description": "RC1 notes exceptions to the model where large earthquakes propagate along well-localized planes, suggesting the need for discussion on these exceptions.",
+      "evidence_quote": "Slip maps of Antofagasta, Maule and Iquique show some degree of overlap with areas of distributed deformation.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Explanation of Methodological Choices",
+      "description": "RC2 emphasizes the need for better explanation of methodological choices, such as the criteria for segment selection and the definition of misfits.",
+      "evidence_quote": "The text only mentions that only segments with 'extremely low misfits' were kept, without mentioning what that means or even how the misfit was defined in the first place.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Detail on Inversion Procedure",
+      "description": "RC2 requests more detail on the inversion procedure used, including inputs, tuning parameters, and outputs.",
+      "evidence_quote": "Also, the utilized inversion procedure is kept completely in the dark, and it is not clear how the probability density distributions shown in Figure 3 are obtained.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Manuscript Length and Clarity",
+      "description": "RC2 suggests that the manuscript should be expanded for clarity, as it appears condensed and affects readability.",
+      "evidence_quote": "I think the authors should invest some time to transform their manuscript into a longer-format version that is less condensed and thus easier to read and comprehend.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Interest",
+      "description": "Both reviewers find the subject interesting, but RC1 emphasizes its contribution to seismic hazard assessment, while RC2 focuses on the role of plate interface deformation.",
+      "evidence_quote": "This model is crucial for seismic hazard assessment as it can be potentially used for mapping areas of the megathrust that might be prone to hosting large earthquakes in the future.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Clarity of Figures",
+      "description": "RC1 finds the figures clear and supportive, while RC2 criticizes them as too complex and suggests simplification.",
+      "evidence_quote": "I find some of the figures to be too complex (sometimes unnecessarily so; see comments to Figures below).",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-779-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:49:58.723548+00:00"
+}

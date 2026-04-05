@@ -1,0 +1,59 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Cluster Validity Index Explanation",
+      "description": "RC1 requests a detailed explanation of the Cluster Validity Index and its significance in the study.",
+      "evidence_quote": "I suggest adding a few more sentences (2-3) to the text briefly explaining the significance of this Index and how it is calculated.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Singularity Mapping Citation",
+      "description": "RC1 suggests citing a specific article on singularity mapping to enhance the manuscript's context.",
+      "evidence_quote": "Authors may please consider citing the following article on singularity mapping.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Multi-element Anomaly Map Clarification",
+      "description": "RC1 requests clarification on how the multi-element anomaly map was generated.",
+      "evidence_quote": "I suggest adding 1-2 sentences in the text regarding how the multi-element anomaly map was obtained for the global reference case.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Type of Uncertainty",
+      "description": "RC2 notes the lack of specification regarding the type of uncertainty addressed in the introduction.",
+      "evidence_quote": "There is no mention of the type of uncertainty they try to deal with in the introduction.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Workflow Uncertainty Explanation",
+      "description": "RC2 requests clarification on how the proposed workflow addresses uncertainty.",
+      "evidence_quote": "It is not clear as to how the proposed workflow deals with \u2018uncertainty\u2019.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Hadamard Product Clarification",
+      "description": "RC2 asks for more clarity on the Hadamard product and its application in the study.",
+      "evidence_quote": "The \u2018Hadamard product\u2019 requires more clarity.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers acknowledge the novelty of the study, but RC1 emphasizes its potential impact while RC2 focuses on its contribution to geochemical mapping.",
+      "evidence_quote": "The manuscript represents a significant advancement in understanding uncertainty associated with geochemical mapping and proposes a novel methodology.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Clarity and Structure",
+      "description": "RC1 praises the manuscript's clarity and structure, while RC2 suggests improvements for clarity in specific sections.",
+      "evidence_quote": "The overall presentation is clear, concise and well-structured.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-731-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:26:45.535582+00:00"
+}

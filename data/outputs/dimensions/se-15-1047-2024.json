@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Discussion Structure and Depth",
+      "description": "RC1 emphasizes the need for a complete rewrite of the discussion to better align with scientific elements and provide deeper analysis.",
+      "evidence_quote": "I recommend that the Discussion-chapter is re-written in full, starting with a definition of which (scientific) elements to be treated.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Results Introduction and Strategy",
+      "description": "RC1 suggests that the results section needs a proper introduction and a clear strategy for presenting findings.",
+      "evidence_quote": "This important section of the paper comes on a little abruptly. Perhaps a short introduction that describes the dynamics of the experiments should serve as an introduction to this section.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Mesh Convergence Study",
+      "description": "RC2 raises the need for a mesh convergence study to validate the numerical model.",
+      "evidence_quote": "Have you conducted a mesh convergence study in FEM? It could be great to have plots (maybe in the supplement) to show the validation of mesh convergence.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Comparison with Reiter et al. (2024)",
+      "description": "RC2 questions the discrepancy between the study's findings and those of Reiter et al. (2024) regarding stress changes at different distances.",
+      "evidence_quote": "Could you please explain the order difference (hundred meters in Reiter versus only 3m in Fig 4)?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Title Appropriateness",
+      "description": "Both reviewers suggest changing the title but focus on different aspects; RC1 on clarity and RC2 on scope.",
+      "evidence_quote": "The study is not only about stiffness contrasts, but also includes stress ratio, and the angle between strike and SHmax.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Figure Clarity and Use",
+      "description": "Both reviewers comment on figures, but RC1 focuses on redrafting for clarity, while RC2 points out specific inconsistencies like color-coding.",
+      "evidence_quote": "Figure 6: the color-coding looks different as it is in the legend.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1047-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:35.522885+00:00"
+}

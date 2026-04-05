@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Host Rock Permeability Concerns",
+      "description": "RC1 questions the appropriateness of the permeability model for the host rock, suggesting it may not represent the low-permeability shale of the study area.",
+      "evidence_quote": "I am not convinced that the described porosity-dependent permeability model for the host rock is reasonable to represent a low-permeability shale.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Model Description Clarity",
+      "description": "RC1 requests a more detailed description of the model, including governing equations and assumptions, to improve clarity.",
+      "evidence_quote": "A more detailed description of the model including the governing equations would be beneficial.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Quantitative Analysis of Models",
+      "description": "RC2 criticizes the lack of quantitative evaluation and systematic analysis of the modeling results.",
+      "evidence_quote": "The analysis falls short of addressing many potentially rich complexities in any kind of quantitative way.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Permeability Evolution Hypothesis",
+      "description": "RC2 suggests the study lacks a clearly-defined hypothesis regarding permeability evolution and its impact on hydrothermal flow.",
+      "evidence_quote": "The question of 'how does permeability development influence hydrothermal flow' is too open-ended.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Permeability Model of Intrusion",
+      "description": "Both reviewers address the permeability model of the intrusion, but RC1 focuses on the need for justification of chosen values, while RC2 questions the assumptions about temperature-permeability relationships.",
+      "evidence_quote": "Please provide more information on how the dynamic permeability within the intrusion is calculated.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-625-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:57:50.894207+00:00"
+}

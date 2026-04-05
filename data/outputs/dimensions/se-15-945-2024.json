@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Experimental Conditions Sensitivity",
+      "description": "RC1 highlights the sensitivity of ELVOC and ULVOC compound formation to experimental conditions, which is not addressed by RC2.",
+      "evidence_quote": "is very sensitive to the experimental conditions (concentrations, residence times, NOx levels, OH scavenger, temperature etc).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Ionization Pathways",
+      "description": "RC2 questions the ionization pathways in the protonated acetone dimer ionization chemistry, which is not mentioned by RC1.",
+      "evidence_quote": "are the species mainly ionized by adduct formation or proton transfer?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Reagent Ion Current",
+      "description": "RC2 inquires about the effect of mixing ratios on reagent ion current, a topic not covered by RC1.",
+      "evidence_quote": "Do the authors have any recommendations for those mixing ratios?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Sensitivity and Detection Limits",
+      "description": "RC2 requests detailed information on sensitivity and detection limits, which RC1 does not address.",
+      "evidence_quote": "How the limit of the detection is determined should be described in the manuscript.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Improvement",
+      "description": "Both reviewers acknowledge the novelty and improvements of the study, but RC1 focuses on the experimental setup tweaks, while RC2 emphasizes the instrument's performance enhancements.",
+      "evidence_quote": "numerous small tweaks the authors have made to improve their setup.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-945-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:29:35.285798+00:00"
+}

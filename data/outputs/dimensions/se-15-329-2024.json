@@ -1,0 +1,46 @@
+{
+  "dimensions_rc1_only": [],
+  "dimensions_rc2_only": [
+    {
+      "label": "figure clarity and organization",
+      "description": "RC2 raises concerns about the clarity and organization of figures, suggesting specific changes to improve readability and comprehension.",
+      "evidence_quote": "In general, this figure is too crowded with information. I strongly suggest to divide it in three.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "integration of additional references",
+      "description": "RC2 suggests integrating more references into the manuscript to support the geological setting and other sections.",
+      "evidence_quote": "In the Geological Setting you have a long description based on just two references. I believe you can integrate more bibliography.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "modelling approach illustration",
+      "description": "RC2 emphasizes the need for better illustration of the modelling approach used in the study.",
+      "evidence_quote": "You also use an uncommon and interesting approach which deserves to be better illustrated.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "thermochronology system limitations",
+      "description": "RC2 discusses the limitations of using a single thermochronology system and suggests using multiple dating methods.",
+      "evidence_quote": "One thermochron. system only can lead to a partial T-t history, and the use of two dating methods is always advised.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "volcanic activity and cooling ages",
+      "description": "RC2 mentions the potential impact of volcanic activity on cooling ages and the need to consider this in the discussion.",
+      "evidence_quote": "Cooling ages may also depend on the volcanic activity at the plate margin.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "novelty and importance",
+      "description": "Both reviewers acknowledge the novelty and importance of the study, but RC1 is more focused on its originality, while RC2 emphasizes its broader implications.",
+      "evidence_quote": "This study and its results are original and important for the regional geological context with broader implications for similar setting worldwide.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-329-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:06:37.476731+00:00"
+}

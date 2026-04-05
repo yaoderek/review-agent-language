@@ -1,0 +1,59 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Training and Testing Details",
+      "description": "RC1 requests detailed information on the train-test split and learning process, which are crucial for understanding the research methodology.",
+      "evidence_quote": "I missed the information on how the train-test split was done... Please provide some more details on the learning process...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Motivation for Limited Lead Time",
+      "description": "RC1 questions the rationale behind the one-hour lead time for nowcasting and its practical implications.",
+      "evidence_quote": "I would also suggest that the authors better motivate the limited lead time of one hour. Is this enough to act upon?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Comparison with Traditional Methods",
+      "description": "RC1 suggests discussing the added value of the deep learning methodology compared to traditional methods in terms of computational performance.",
+      "evidence_quote": "It would be useful for the authors to also discuss the added value of their DL-based methodology as compared to more traditional methods...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Clarity and Completeness of Information",
+      "description": "RC2 emphasizes the need for more clarity and detailed information in certain sections to aid reader comprehension.",
+      "evidence_quote": "While the paper is commendably well-written and organized, certain sections suffer from limited clarity and detailed information...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Study Period and Data Access",
+      "description": "RC2 questions the short study period and suggests that the authors have access to more data, which could enhance the reliability of results.",
+      "evidence_quote": "A period of 5 months is very short... why didn't you consider a longer period?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Interpretation of Results",
+      "description": "RC2 requests more interpretation and speculation on the results, particularly regarding the differential impact of polarimetric parameters on rain versus hail.",
+      "evidence_quote": "Again, I miss some interpretation of the results (try to give answers or speculate about the why of the results).",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Impact of Polarimetric Variables",
+      "description": "Both reviewers discuss the impact of polarimetric variables on nowcasting, but RC1 notes a negative impact on hail forecasts, while RC2 sees no significant improvement.",
+      "evidence_quote": "The authors find that the impact of polarimetric variables... is not unambiguously positive... hail forecasts are slightly degraded...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Novelty and Use of Data",
+      "description": "Both reviewers address the novelty of using dual-polarization radar data, but RC1 emphasizes the use of volumetric data and multiple hazards, while RC2 focuses on the enhancement of nowcasting accuracy.",
+      "evidence_quote": "The novelty lies in... the use of not just the CAPPI dual-pol variables, but the volumetric data from multiple altitudes...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-551-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:57:53.410277+00:00"
+}

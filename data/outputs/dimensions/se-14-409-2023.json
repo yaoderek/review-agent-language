@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Sample Size and Technique Limitations",
+      "description": "RC1 raises concerns about the small sample size and the use of only one technique, suggesting that additional samples or complementary techniques should be included.",
+      "evidence_quote": "My main concern about the paper is the small sample size (N=3) and use of only one technique to investigate the samples.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Lack of Specific Research Question",
+      "description": "RC1 criticizes the manuscript for not targeting or addressing a specific research question beyond the general inquiry about water content changes during recrystallization.",
+      "evidence_quote": "There does not seem to any specific question being targeted or addressed by the study, other than 'how does water content in this shear zone change during recrystallization?'",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Need for EBSD Analysis",
+      "description": "RC1 suggests that Electron Backscatter Diffraction (EBSD) analysis could provide valuable insights into recrystallization and subgrain formation.",
+      "evidence_quote": "EBSD maps of the samples would allow a quantification of the degree of recrystallization and subgrain formation involved in changing water contents.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Microcracks Consideration",
+      "description": "RC2 suggests considering the possibility of microcracks in the analysis, which could affect the interpretation of subgrains and water content.",
+      "evidence_quote": "The 'subgrains' could be regions with healed microscracks \u2013 it is difficult to see from Fig. 7b.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution to Literature",
+      "description": "RC1 questions the novelty and contribution of the study, while RC2 finds the conclusions supported by the data and recommends publication after minor revisions.",
+      "evidence_quote": "RC1: So my sense is that the study is well below the average published contribution... RC2: The manuscript is concisely written, to the point, and the conclusions are supported by the data presented.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-409-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:21.188493+00:00"
+}

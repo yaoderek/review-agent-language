@@ -1,0 +1,40 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Sample Preparation Methodology",
+      "description": "RC1 questions the rationale behind grinding samples to 60 mesh during the extraction process.",
+      "evidence_quote": "During the extraction process, the samples were ground to 60 mesh. Please provide an explanation for this step.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Necessity of XRD Measurements",
+      "description": "RC1 questions the necessity of conducting XRD measurements in the study.",
+      "evidence_quote": "Could you clarify the necessity of conducting XRD measurements? The authors should provide an explanation.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Choice of Solvents",
+      "description": "RC2 asks for an explanation of why the four specific solvents were chosen for the study.",
+      "evidence_quote": "Could the authors explain why these four solvents were chosen?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Alternative Testing Methods",
+      "description": "RC2 inquires whether other testing methods besides FTIR were considered for analyzing chemical properties.",
+      "evidence_quote": "While FTIR was used to analyze the chemical properties of the shale, did the authors consider any other testing methods?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Presentation of Extraction Yields",
+      "description": "RC2 questions the use of two different figures to present extraction yields and their differences.",
+      "evidence_quote": "Why were two different figures, Figure 4a and 4b, used to present the extraction yields? What is the difference between them?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [],
+  "paper_id": "se-14-1169-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:54:09.255032+00:00"
+}

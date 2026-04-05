@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Uncertainty Quantification",
+      "description": "RC1 raises concerns about the lack of uncertainty quantification in the magnetic and gravity field data.",
+      "evidence_quote": "it seems there is no uncertainties associated with the magnetic field and gravity field grids, right?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Methodological Details",
+      "description": "RC1 questions the methodological choices, such as the determination of the window length in MSSA.",
+      "evidence_quote": "The MSSA uses a window length of 110 months... How was determined this value?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Interpretation of Core Processes",
+      "description": "RC2 questions the interpretation of gravity signals as evidence of core processes.",
+      "evidence_quote": "These are temporal gravity signatures that have been \u2018suggested\u2019 or \u2018hypothesized\u2019 as due to core processes, certainly not \u2018evidenced\u2019.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Spatial Scale Discrepancy",
+      "description": "RC2 highlights a discrepancy in the expected spatial scale of gravity signals compared to magnetic signals.",
+      "evidence_quote": "Yet, the results here show the opposite.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers address the novelty and contribution of the study, but RC1 emphasizes the study's potential to deepen investigations, while RC2 points out challenges in interpretation.",
+      "evidence_quote": "this study shed new lights onto the subtle links between core dynamics and gravity signature via mass transports in the core",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1267-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:54:19.748390+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Use of PIV Methods",
+      "description": "RC1 discusses the potential use of PIV methods for quantitative analysis and explains why it was not included in the study.",
+      "evidence_quote": "We agree that using PIV methods would allow for a quantitative analysis of the modelling results.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Sequence of Structural Elements",
+      "description": "RC1 comments on the non-intuitive sequence of structural elements and suggests restructuring.",
+      "evidence_quote": "Reviewer 1 found the sequence of presentations of structural elements to be non-intuitive.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Clarity and Length of Manuscript",
+      "description": "RC2 emphasizes the need to shorten the manuscript and improve clarity by removing redundant descriptions.",
+      "evidence_quote": "The text can be shortened by half if they want to have a clearly written paper.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Figure Preparation and Clarity",
+      "description": "RC2 criticizes the poor preparation of figures and mismatches between figures and captions.",
+      "evidence_quote": "I cannot find geological units, such as Senja shear margin, Hornsund fault zone, and many other names referred in the text.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Regional Information and Description",
+      "description": "Both reviewers address the regional information, but RC1 focuses on restructuring while RC2 suggests significant reduction.",
+      "evidence_quote": "Both reviewers find the regional information to be too extensive and repetitive.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Experimental Setup Description",
+      "description": "RC1 suggests expanding the experimental setup description, while RC2 finds it too lengthy and suggests cutting it down.",
+      "evidence_quote": "Expanding the modelling setup description as requested by the reviewer is at variance with the opinion of reviewer 2.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-961-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:00:46.502705+00:00"
+}

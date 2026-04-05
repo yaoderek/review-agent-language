@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Coefficient of friction estimation",
+      "description": "RC1 suggests estimating the coefficient of friction between the well and the rod, which is not addressed by RC2.",
+      "evidence_quote": "Would be interesting to get a back-of-the-envelope sense of what that value is.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Frequency attenuation in DAS data",
+      "description": "RC1 raises concerns about potential frequency attenuation in DAS data affecting strain measurements, which RC2 does not mention.",
+      "evidence_quote": "Are we potentially attenuating frequencies that could contribute significantly to the measured strain?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Section organization and content",
+      "description": "RC2 comments on the organization and relevance of sections, suggesting merging and reordering, which RC1 does not address.",
+      "evidence_quote": "It may be better to merge with section 2.1 & 2.2.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Inclination angle and strain differences",
+      "description": "RC2 suggests discussing the relationship between inclination angle and strain differences, which RC1 does not mention.",
+      "evidence_quote": "It may be worth to make a figure showing this difference and inclination angle.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Event detection parameters",
+      "description": "RC2 inquires about parameters for event detection, such as origin time and depth, which RC1 does not address.",
+      "evidence_quote": "How to determinate the origin time of each event and the origin depth?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and interest of results",
+      "description": "Both reviewers find the results interesting but differ in their emphasis on specific aspects of novelty and interest.",
+      "evidence_quote": "The results of the paper could be interesting the readership of Solid Earth.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-161-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:45:30.279425+00:00"
+}

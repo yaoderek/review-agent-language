@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Roughness Quantification",
+      "description": "RC1 emphasizes the need for a quantitative measure of fracture roughness, which is not addressed by RC2.",
+      "evidence_quote": "I strongly recommend including a roughness quantification for the fracture in the paper.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Methodological Rigor in PH Description",
+      "description": "RC1 calls for a more rigorous description of the Persistent Homology method, which is not mentioned by RC2.",
+      "evidence_quote": "In addition, the method of PH should be described more rigorously.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Mismatch Between Stated Focus and Results",
+      "description": "RC2 highlights a mismatch between the study's stated focus on roughness and permeability distribution and the actual results presented.",
+      "evidence_quote": "There is a strong mismatch between the stated focus of the study and the presented results.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Comparison with Other Studies",
+      "description": "RC2 questions the justification and explanation of comparisons made with other studies, which is not addressed by RC1.",
+      "evidence_quote": "In part, the comparisons made with other studies in the results and discussion sections are difficult to justify.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Influence of Roughness on Permeability",
+      "description": "Both reviewers discuss the influence of roughness on permeability, but RC1 focuses on the lack of roughness quantification, while RC2 emphasizes the mismatch between the study's focus and results.",
+      "evidence_quote": "The focus is on the influence of fracture roughness on the flow behaviour..",
+      "reviewer": "both"
+    },
+    {
+      "label": "Barite Vein Influence",
+      "description": "Both reviewers mention the barite vein's influence on permeability, but RC1 suggests mentioning it earlier, while RC2 calls for a more detailed analysis.",
+      "evidence_quote": "This is first time that this barite vein is mentioned.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-353-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:07:00.621813+00:00"
+}

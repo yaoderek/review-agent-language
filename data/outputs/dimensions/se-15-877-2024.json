@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Application to Single Case Study",
+      "description": "RC1 criticizes the study for being applied to only one case study and suggests comparing it with another earthquake to generalize findings.",
+      "evidence_quote": "One drawback of this work is that it is applied to a single case study only.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Physical Interpretation of Sigmoid Results",
+      "description": "RC1 requests a clearer explanation of the sigmoid presence in results in terms of earthquake physics.",
+      "evidence_quote": "A second drawback is that it is not clearly explained the presence of the sigmoid in the results in terms of the physics of the earthquake preparation phase.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Comparison with Other Data",
+      "description": "RC2 suggests comparing the results with other data types like seismicity rates and GNSS measurements for a more comprehensive analysis.",
+      "evidence_quote": "Have you compared your results with different data (e.g., seismicity rates, pore-pressure data, deformations from GNSS measurements\u2026)?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Physical Interpretation of Results",
+      "description": "Both reviewers mention the need for a more accurate physical interpretation of results, but RC1 focuses on the sigmoid function while RC2 emphasizes a general need for detailed discussion.",
+      "evidence_quote": "RC1: Could you please interpret the results in terms of a physical model? RC2: it seems like the authors focused on the Graph Wavenet sometimes leaving behind a more accurate physical interpretation of the results obtained.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-877-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:28:30.217124+00:00"
+}

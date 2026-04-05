@@ -1,0 +1,59 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "clarity of NRM technique",
+      "description": "RC1 questions the clarity and necessity of deriving the NRM displacement field and its superiority over traditional methods.",
+      "evidence_quote": "More explanation is needed for what the NRM does beyond simply picking the events to derive a depth offset.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "comparison to initial model",
+      "description": "RC1 criticizes the use of the initial model as a basis for significant conclusions, suggesting it only shows improvement over iterations.",
+      "evidence_quote": "It can\u2019t be used to claim that the change in velocity has any geological significance as it is for some of the conclusions.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "anisotropy and streamer feathering",
+      "description": "RC1 notes the lack of discussion on how anisotropy or streamer feathering may affect residual errors or be accommodated by the technique.",
+      "evidence_quote": "There should be some discussion of how anisotropy or effects of streamer feathering may contribute to residual errors.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "resolution of macro-velocity models",
+      "description": "RC2 discusses the misunderstanding of the resolution capabilities of technologies used to build macro-velocity models.",
+      "evidence_quote": "There seems to be a misunderstanding in terms of the resolution of the technologies available to build macro-velocity models.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "initial model significance",
+      "description": "RC2 emphasizes the need to explore the significance of the initial model and its influence on the NRM's performance.",
+      "evidence_quote": "I think it would be good to introduce the initial model earlier in the manuscript and to explore its significance.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "realism of water velocity",
+      "description": "RC2 questions the realism of the water velocity used in the study and its impact on raytracing.",
+      "evidence_quote": "Water Vp of 1590 m/s appears unusually large. Is that Vp realistic?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "methodological clarity",
+      "description": "Both reviewers address the clarity of the methodology, but RC1 focuses on the need for more explanation of the NRM technique, while RC2 emphasizes the need for further explanation of the methodology's scope and description.",
+      "evidence_quote": "The description of the technique is reasonably well presented and illustrated, but there are two things that are not very clear.",
+      "reviewer": "both"
+    },
+    {
+      "label": "discussion and conclusions",
+      "description": "Both reviewers critique the discussion and conclusions, but RC1 focuses on vague claims and lack of topic sentences, while RC2 suggests condensing sections to improve clarity.",
+      "evidence_quote": "The discussion and conclusions need to be significantly revised before this is published.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-367-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:46:16.180708+00:00"
+}

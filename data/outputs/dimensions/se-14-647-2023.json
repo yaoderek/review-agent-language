@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Paleostress and Strain Partitioning",
+      "description": "RC1 emphasizes the need to differentiate between paleostress and strain partitioning in the discussion, which is not addressed by RC2.",
+      "evidence_quote": "The manuscript misses a discussion between paleostress and strain partitioning on single structures.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Model Organization and Comparison",
+      "description": "RC2 focuses on the need for better organization and comparison of the 12 models, which is not mentioned by RC1.",
+      "evidence_quote": "It is proposed that the authors reorganize their set of models in order to clarify which models are comparable to each other.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Clarity and Presentation",
+      "description": "Both reviewers address the clarity and presentation of the manuscript, but RC1 focuses on specific geological discussions while RC2 emphasizes model organization.",
+      "evidence_quote": "The study is well designed and the experimental part straightforward and well-illustrated.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of References",
+      "description": "Both reviewers discuss the use of references, but RC1 critiques specific references for geological accuracy, while RC2 does not address this.",
+      "evidence_quote": "Thank you for pointing out, that using the PhD thesis of Nussbaum is maybe not ideal.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-647-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:59:48.032535+00:00"
+}

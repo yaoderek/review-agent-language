@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Accuracy of geological processes",
+      "description": "RC1 questions the accuracy of the descriptions of geological processes, particularly regarding the role of magmatic processes and the strength of the lower crust in oceanic rift systems.",
+      "evidence_quote": "There is no evidence that the slower the rate of spreading, the weaker the lower crust is at the centre of oceanic spreading.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Figure accuracy and clarity",
+      "description": "RC1 raises concerns about the accuracy and clarity of figures, suggesting revisions to avoid misleading interpretations.",
+      "evidence_quote": "I would suggest not juxtaposing tectonic extension along with magma-poor rifted margins.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Climate impact on rift systems",
+      "description": "RC2 highlights the lack of discussion on the impact of climate and its variations on rift systems, particularly on denudation rates and sea-level fluctuations.",
+      "evidence_quote": "There is almost no discussion about the climate (and its variations) impact on rift systems.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Sedimentary sequences in rift basins",
+      "description": "RC2 questions the generalization of transgression trends in rift basins, suggesting a more nuanced view of transgressive-regressive trends.",
+      "evidence_quote": "Do all rift basins follow an overall transgression trend?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of magmatic processes",
+      "description": "Both reviewers discuss the role of magmatic processes in rift systems, but RC1 questions the emphasis on rheology while RC2 suggests providing estimations for plate motions.",
+      "evidence_quote": "The deformation of the oceanic rift system does not seem to be most dominantly controlled by the rheology of the oceanic lithosphere.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Figure 9 interpretation",
+      "description": "Both reviewers address Figure 9, with RC1 noting incorrect legends and RC2 questioning the comparison of volcanism types.",
+      "evidence_quote": "Some of the volcanism depicted on the picture is related to convergent settings.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-989-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:30:13.360357+00:00"
+}

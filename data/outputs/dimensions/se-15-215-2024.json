@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comprehensive Literature Review",
+      "description": "RC1 appreciates the thorough consideration of relevant literature in the manuscript.",
+      "evidence_quote": "I think the authors took in consideration all the relevant literature to write down such review.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Clarification of Geothermal Gradients",
+      "description": "RC2 emphasizes the need for clarification and labeling of different geothermal gradients in figures.",
+      "evidence_quote": "It needs clarification, and the different types of subduction zones...should be labeled on Figure 3.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Temperature and Pressure in Mantle Transition Zone",
+      "description": "RC2 highlights the need to address temperature and pressure ranges in the mantle transition zone.",
+      "evidence_quote": "It would be necessary to separately label the temperature and pressure ranges for different types...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novel Equation for Solubility",
+      "description": "Both reviewers acknowledge the introduction of a new equation for solubility, but RC1 focuses on its proposal while RC2 emphasizes its application to Al-bearing stishovite.",
+      "evidence_quote": "I also liked that they also proposed a new possible equation for calculating the solubility of hydrogen in stishovite.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Role of Water in Stishovite",
+      "description": "Both reviewers discuss the role of water in stishovite, but RC2 specifically connects it to a water-rich transition zone.",
+      "evidence_quote": "The discussion regarding the role of water in stishovite contributing to the presence of a water-rich transition zone appears sound.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-215-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:05:39.418275+00:00"
+}

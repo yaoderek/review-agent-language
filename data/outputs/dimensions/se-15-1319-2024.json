@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Seismicity Association with TLFs",
+      "description": "RC1 questions the lack of seismicity associated with Trans-Lithospheric Faults (TLFs) in the figures and requests additional data to support the hypothesis.",
+      "evidence_quote": "I am very surprised that in Figure 1 (introductory) none of the TLFs have associated seismicity.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Depth and Spatial Extent of TLFs",
+      "description": "RC1 raises concerns about the depth and spatial extent of TLFs, questioning whether they affect the oceanic crust.",
+      "evidence_quote": "Are TLFs restricted in depth and spatially to the continental upper crust or can they also partly affect the oceanic crust?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Correlation with Other Structures",
+      "description": "RC1 suggests that other bathymetric structures might also explain the observed correlations, not just TLFs.",
+      "evidence_quote": "Further discussion of this correlation is lacking in the manuscript.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geological Evidence for TLFs",
+      "description": "RC2 questions the geological evidence for the existence of TLFs, suggesting that additional fieldwork is necessary.",
+      "evidence_quote": "I do not find compelling geological evidence of the existence of these faults.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Realism of TLF Patterns",
+      "description": "RC2 argues that the proposed pattern of TLFs is unrealistic, as faults in nature are generally not straight.",
+      "evidence_quote": "I think such a dense pattern of straight TFL's cutting the Andean lithosphere is unrealistic.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Validation of the Hypothesis",
+      "description": "Both reviewers address the validation of the hypothesis but differ in their evaluation of the evidence and methodology.",
+      "evidence_quote": "The manuscript is very well written and the authors carry out an exhaustive methodology to demonstrate their hypothesis.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1319-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:03:57.305392+00:00"
+}

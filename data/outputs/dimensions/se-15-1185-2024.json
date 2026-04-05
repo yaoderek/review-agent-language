@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Methodological Overlap with Introduction",
+      "description": "RC1 questions whether the methods section overlaps with the introduction and suggests adding a flowchart for clarity.",
+      "evidence_quote": "But in this chapter, whether this part of the content overlaps with the introduction. Please provide a reasonable explanation.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Presentation of Geomorphic Characteristics",
+      "description": "RC1 suggests enhancing the presentation of geomorphic characteristics with figures or tables.",
+      "evidence_quote": "Can appropriate figures or table data be added.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Clarification of Data Sources",
+      "description": "RC2 requests clarification on the sources of data for red beds and other rocks, noting inaccuracies in the manuscript.",
+      "evidence_quote": "The data of red beds and other rocks not only comes from previous studies, but also from some database.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Explanation of Geomorphic Characteristics",
+      "description": "RC2 asks for a detailed explanation of 'geomorphic characteristics' in the context of the study.",
+      "evidence_quote": "It is necessary to clarify the specific meaning of 'geomorphic characteristics' here.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Interest of the Study",
+      "description": "Both reviewers acknowledge the novelty and interest of the study, but RC1 emphasizes the comprehensiveness and depth, while RC2 highlights the value of results.",
+      "evidence_quote": "The manuscript is well written and the topic is interesting and novel.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Application Scope of Quantification Criterion",
+      "description": "RC1 does not address the application scope, while RC2 suggests further explanation of the application scope or prospects of the criterion.",
+      "evidence_quote": "After verifying the quantification criterion for red beds recognition, it is necessary to further explain the application scope or prospects of this criterion.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1185-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:03:05.587489+00:00"
+}

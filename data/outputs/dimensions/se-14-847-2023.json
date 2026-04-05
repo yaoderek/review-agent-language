@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "clarity of impedance spectra interpretation",
+      "description": "RC1 requests clarification on the interpretation of low-frequency signals in the impedance spectra of gabbroic melts.",
+      "evidence_quote": "Please clarify it clearly for the audiences.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "appropriateness of water content application",
+      "description": "RC2 questions the appropriateness of applying gabbroic melt with ~8 wt% H2O to the Mohns ridge, given typical water-poor conditions.",
+      "evidence_quote": "Is it appropriate to apply gabbroic melt with ~8 wt% H2O to the Mohns ridge of the Arctic ocean since the partial melting of mid-ocean ridge is usually water-poor?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "microstructural observations",
+      "description": "RC2 requests micrographs of the products to observe the macroscopic and microscopic structure after electrical conductivity measurements.",
+      "evidence_quote": "Can the authors show some micrographs of the products?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "errors in data presentation",
+      "description": "RC2 points out specific errors in data presentation, such as incorrect values in figures and tables.",
+      "evidence_quote": "In figure 8, there are two small errors.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "implications for conductivity anomalies",
+      "description": "Both reviewers discuss the implications of the study for conductivity anomalies in the Mohns ridge, but RC1 emphasizes the novelty and potential of the model, while RC2 questions the applicability of the water content used.",
+      "evidence_quote": "The data can potentially provide a new model to deeply explore the origin of the high conductivity anomalies in the Mohns ridge of the Arctic Ocean.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-847-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:00:00.996071+00:00"
+}

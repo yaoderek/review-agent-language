@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Technical accuracy of equations",
+      "description": "RC1 raises concerns about the technical accuracy and presentation of the governing equations in the methodology section.",
+      "evidence_quote": "There is also a small error in one of the equations, where instead of the divergence of the velocity field the gradient of the same quantity is set to zero.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Justification of model parameters",
+      "description": "RC2 emphasizes the need for justification of the chosen parameters and boundary conditions in the model setup.",
+      "evidence_quote": "Section model setup should include a justification for the chosen parameters and boundary conditions.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Limitations and future research",
+      "description": "RC2 suggests that the authors should explicitly address potential limitations of the study and propose areas for future research.",
+      "evidence_quote": "I suggest that authors should add some text to explicitly address potential limitations of the study or models and suggest areas for future research.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Clarity and detail of figures",
+      "description": "Both reviewers comment on the figures, but RC1 focuses on missing information in the colormap, while RC2 emphasizes the need for more detailed captions and missing time and fault information.",
+      "evidence_quote": "In Fig. 3 there is no information about what physical quantity is represented by different colors in the colormap.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Abstract informativeness",
+      "description": "Both reviewers address the abstract, with RC1 not mentioning it, while RC2 suggests it should include key quantitative results or specific findings.",
+      "evidence_quote": "The current abstract is concise but could be more informative.",
+      "reviewer": "RC2"
+    }
+  ],
+  "paper_id": "se-15-1133-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:52.065202+00:00"
+}

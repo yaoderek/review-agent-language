@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Necessity of Tectonic Rules",
+      "description": "RC1 questions whether all the tectonic rules are necessary or if fewer could suffice to achieve the results.",
+      "evidence_quote": "I wonder...whether all of these rules are necessary or whether one or two of them are sufficient to produce the results reported in the work.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "LLSVP Structure Significance",
+      "description": "RC1 argues that the rules approach isn't significant for achieving the LLSVP structure.",
+      "evidence_quote": "This is one of the most important aspects of this work and it shows that the 'rules' approach used here isn\u2019t really significant to achieve the LLSVP structure.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Orthoversion Evolution",
+      "description": "RC2 emphasizes the significance of orthoversion evolution from Rodinia to Pangea and suggests finding independent observations to support this.",
+      "evidence_quote": "This is potentially highly significant and, if correct, it is of fundamental importance for our understanding of coupled plate-mantle models.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Dynamic Topography and Magmatic Record",
+      "description": "RC2 suggests exploring differences in dynamic topography and magmatic records between models.",
+      "evidence_quote": "Would your models predict a different magmatic record in the continents...?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Comparison with Present-Day Mantle Structure",
+      "description": "Both reviewers discuss the comparison with present-day mantle structure, but RC1 sees it as a significant aspect while RC2 finds it distracting and irrelevant.",
+      "evidence_quote": "Authors spend a lot of time comparing their model predictions to present-day mantle structure...such comparisons are almost irrelevant.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Model Assumptions and Conclusions",
+      "description": "Both reviewers address the assumptions and conclusions of the model, but RC1 questions their validity as conclusions, while RC2 suggests they distract from the main message.",
+      "evidence_quote": "The authors focus on the LLSVPs in the conclusions, which are problematic for two reasons...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1127-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:43:09.829877+00:00"
+}

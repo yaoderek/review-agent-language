@@ -1,0 +1,59 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Epicentral vs. Depth Location",
+      "description": "RC1 criticizes the manuscript for not addressing depth estimation systematically and suggests including depth as part of the results.",
+      "evidence_quote": "The determination of depth requires some knowledge or assumptions about the velocity structure.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Classification of Seismic Signals",
+      "description": "RC1 questions the classification of seismic signals into 'earthquakes' and 'hybrid events' and suggests justifying this classification.",
+      "evidence_quote": "The classification of seismic signals in 'earthquakes' and 'hybrid events' is not clear.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Array Aberrations",
+      "description": "RC1 disagrees with the use of the term 'aberration' for arrays and suggests using 'ray bending' or 'back-azimuth deviations' instead.",
+      "evidence_quote": "I don\u2019t agree on the use of the term 'aberration' referred to the array.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Manuscript Organization",
+      "description": "RC2 finds the manuscript difficult to read due to poor organization and suggests restructuring for clarity.",
+      "evidence_quote": "The manuscript is fairly difficult to read because of the organisation of the text.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Velocity Model Necessity",
+      "description": "RC2 questions the claim that no velocity model is needed and suggests testing the analysis with a non-fitting velocity model.",
+      "evidence_quote": "I am not sure how the authors can say that there is no need for knowledge of a velocity model?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Discussion and Results Disconnection",
+      "description": "RC2 notes a disconnection between the discussion and results sections, suggesting better organization.",
+      "evidence_quote": "The discussion seems to be disconnected from the rest of the manuscript?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodological Clarity",
+      "description": "Both reviewers address the clarity of the method description, but RC1 focuses on specific technical details while RC2 emphasizes overall readability and organization.",
+      "evidence_quote": "The description of the method, and particularly the uncertainty estimates, is a bit confusing.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of Multi-Array Analysis",
+      "description": "Both reviewers discuss the use of multi-array analysis, but RC1 focuses on its limitations in depth estimation, while RC2 questions its importance relative to the event discussion.",
+      "evidence_quote": "I am not sure the multi-array analysis is the important part? Or is it?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1243-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:44:27.880345+00:00"
+}

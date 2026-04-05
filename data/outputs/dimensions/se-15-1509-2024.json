@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Reproducibility of the model",
+      "description": "RC1 emphasizes the need for demonstrating the model's reproducibility regionally and seasonally, suggesting tables to summarize seasonal reproducibility.",
+      "evidence_quote": "Since the ocean condition in the northwest Pacific is deeply affected by regional oceanic conditions seasonally, at least the authors should show and describe the reproducibility regionally and seasonally.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Chlorophyll bias and CDOM effects",
+      "description": "RC2 discusses the potential impact of CDOM on chlorophyll bias and suggests further exploration of its effects on shortwave heating.",
+      "evidence_quote": "CDOM could be very effective on shortwave heating scheme in the regional modeling setup.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Comparison with global models",
+      "description": "RC2 suggests comparing the biogeochemical states and oceanic fronts with global models like GFDL-ESM2M.",
+      "evidence_quote": "Please describe differences between biogeochemical states of GFDL-ESM2M in Dunne et al 2013b and this result.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Discussion depth and analysis",
+      "description": "RC1 finds the discussion feeble and suggests more analysis, while RC2 appreciates the effort but suggests additional clarifications.",
+      "evidence_quote": "I think that the discussion is feeble and I think we need to deepen the discussion with more analysis.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Nutrient analysis",
+      "description": "RC1 focuses on the need for regional and seasonal nutrient variability analysis, while RC2 suggests comparing N:P ratios to identify limiting factors.",
+      "evidence_quote": "It is better to add the regional and seasonal variability in the nutrients.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1509-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:04:57.242579+00:00"
+}

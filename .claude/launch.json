@@ -1,0 +1,55 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Full Pipeline (all phases)",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "all"]
+    },
+    {
+      "name": "Phase 1 — Scrape & Ingest",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "1"]
+    },
+    {
+      "name": "Phase 2 — Axis Derivation",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "2"]
+    },
+    {
+      "name": "Phase 3 — Embed & Score",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "3"]
+    },
+    {
+      "name": "Phase 4 — Human Diversity Analysis",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "4"]
+    },
+    {
+      "name": "Phase 5 — LLM Reviewer Baseline",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "5"]
+    },
+    {
+      "name": "Regenerate Visualizations",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "viz"]
+    },
+    {
+      "name": "Print Dataset Stats",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["main.py", "--phase", "stats"]
+    },
+    {
+      "name": "Scraper Only",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["src/scraping/run_scraper.py"]
+    },
+    {
+      "name": "LLM Baseline Runner",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["src/phase5_llm/run_baseline.py"]
+    }
+  ]
+}

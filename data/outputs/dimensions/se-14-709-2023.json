@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Experimental Procedure Details",
+      "description": "RC1 raises questions about specific experimental procedures and their potential impact on results, such as the deformation of Mylar sheets and the slicing of models.",
+      "evidence_quote": "Lines 110-115: why Mylar sheet remains not deformable under the simulation settings of extension and subsequent shortening?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Mechanical Properties Clarification",
+      "description": "RC1 questions the mechanical properties of materials used in the models, specifically the sand packs and their potential differences.",
+      "evidence_quote": "Lines 120-130: Is there any difference in mechanical properties of the basement and upper sand packs?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Comparison with Previous Studies",
+      "description": "RC2 emphasizes the need to compare the study with previous similar studies, particularly Dooley and Hudec (2020), to highlight differences and similarities.",
+      "evidence_quote": "The study is however very similar to another already published study of Dooley and Hudec (2020)...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Objective Clarity",
+      "description": "RC2 points out the lack of clear objectives in the study, questioning the unresolved scientific issues it aims to address.",
+      "evidence_quote": "I miss the definition of the clear objectives of the study.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers address the novelty of the study, but RC1 praises the new insights provided, while RC2 questions its novelty relative to prior work.",
+      "evidence_quote": "The manuscript represents a thorough analysis of experimental results and provides a new insight into the salt decoupled extensional and inversion systems.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-709-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:59:31.497943+00:00"
+}

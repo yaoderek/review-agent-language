@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Potential for Mafic Volcanism",
+      "description": "RC1 speculates on the potential for generating mafic volcanism in narrow asymmetric rift settings, which could act as a source of Zn and Cu.",
+      "evidence_quote": "I wonder if they might also provide insights on the potential for generating mafic volcanism?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Cratonic Margin Context",
+      "description": "RC1 discusses the relevance of cratonic margins and how the model results might change if run using thicker lithosphere.",
+      "evidence_quote": "I'd be interested to hear your take on which aspects of the narrow-margin fertility might translate well to a potential extensional setting on the edge of thick lithosphere?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Model Assumptions and Limitations",
+      "description": "RC2 emphasizes the need for a discussion on how model assumptions may limit the results and applicability of conclusions.",
+      "evidence_quote": "It lists some assumptions of the model but lacks a discussion of how those assumptions may limit the specific model results and applicability of the conclusions drawn.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Near Surface Deformation Modeling",
+      "description": "RC2 raises concerns about modeling near-surface deformation using viscous fluid equations, suggesting a discussion on this limitation.",
+      "evidence_quote": "One limitation not discussed is the modeling of near surface deformation, which is a brittle process, using equations that treat the Earth as a viscous fluid.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Sedimentary Structure Predictions",
+      "description": "RC2 questions the lack of discussion on the predicted sedimentary structure of basins and its comparison to observations.",
+      "evidence_quote": "The sedimentation rates and volumes are discussed and compared with observations but not the resulting sedimentary structure of the basins.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Thermal Evolution and Melting",
+      "description": "Both reviewers discuss thermal aspects, but RC1 speculates on mantle upwelling and potential volcanism, while RC2 suggests including thermal evolution in results.",
+      "evidence_quote": "RC1: Given that the locations and strength of mantle upwelling is modelled... RC2: Would be great to see thermal evolution here in the results...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-921-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:29:37.742704+00:00"
+}

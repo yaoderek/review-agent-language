@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Order of figure presentation",
+      "description": "RC1 suggests changing the order of figures to improve clarity and understanding of the slip system labels.",
+      "evidence_quote": "I think that the colour coded figure in D should come first as it sets the key for all of the other plots.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Format of supplementary data",
+      "description": "RC1 criticizes the format of the supplementary data and suggests providing it in a more usable format like CSV or Excel.",
+      "evidence_quote": "As it is, the supplement is unusable. I think you should provide the tabulated data in csv or excel files.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Correction of figure caption errors",
+      "description": "RC2 points out errors in figure captions and suggests corrections to avoid misleading statements.",
+      "evidence_quote": "Figure caption of Fig. 1 refers to a panel G which doesn\u2019t exist. The statement 'almost all grains exhibit\u2026' is misleading.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Measurement details of a-axis girdle",
+      "description": "RC2 requests more details on how the opening angle of the a-axis girdle was measured.",
+      "evidence_quote": "Provide details on how exactly the opening angle of the a-axis girdle was measured.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Data points in contour figures",
+      "description": "RC2 asks for clarification on the number of data points contoured in specific figures.",
+      "evidence_quote": "How many datapoints have been contoured in Figs. 5b-d?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Microstructure illustration",
+      "description": "Both reviewers request a figure showing the microstructure, but RC1 emphasizes the need for context while RC2 focuses on establishing context.",
+      "evidence_quote": "I think that an overview image that shows the overall quartzite microstructure would be of benefit to give the reader a sense of what kind of rock they are looking at.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1233-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:02:51.971930+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Data Presentation Format",
+      "description": "RC1 emphasizes the need for data to be presented in tables similar to previous studies for clarity.",
+      "evidence_quote": "I believe that the data of experimental studies presented in this paper should be arranged in the form of tables, similar to those given in the work of Schmidt & Ziemann (2000).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Symmetry Breaking in Quartz",
+      "description": "RC2 raises concerns about the interpretation of symmetry breaking in quartz under stress, which is not addressed by RC1.",
+      "evidence_quote": "Their interpretation does not agree with the existing Raman theory and the requirements of the symmetry analysis.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Calibration Discrepancies",
+      "description": "RC2 questions the discrepancies between two proposed calibrations for estimating differential stress, which RC1 does not mention.",
+      "evidence_quote": "The disagreement arises from an apparent anti-correlation of the two proposed calibrations, the reasons for which are unfortunately not discussed in the manuscript.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Experimental Methodology",
+      "description": "Both reviewers discuss the experimental methodology, but RC1 focuses on data presentation while RC2 questions the experimental setup and its implications.",
+      "evidence_quote": "The authors should give more details on the procedure they used and how the estimated accuracy of 3\u00b0 can be achieved with optical observations.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Application to Geobarometry",
+      "description": "Both reviewers acknowledge the importance of the study for geobarometry, but RC2 raises concerns about the robustness of the method.",
+      "evidence_quote": "A robust method to quantify the differential stress of inclusions with Raman spectroscopy would be extremely important in the field of petrology.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-591-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:58:28.995472+00:00"
+}

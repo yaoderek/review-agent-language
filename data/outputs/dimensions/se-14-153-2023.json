@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Flexural extension analysis",
+      "description": "RC1 highlights the omission of flexural extension related to the Teisseyre-Tornquist Zone in the analysis.",
+      "evidence_quote": "substantial flexural extension related to extensional reactivation of the Teisseyre-Tornquist Zone influenced evolution...but hasn't been included in the analysis",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Foreland basin description",
+      "description": "RC1 points out the need for a more detailed description and inclusion of the foreland basin in the analysis.",
+      "evidence_quote": "compressionally undeformed foreland basin located in front of the Sambir nappy is only very brielfy mentioned but should be also more fully described",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Lower plate references",
+      "description": "RC1 suggests that references to the lower plate's structure and evolution need substantial improvement.",
+      "evidence_quote": "references to the lower plate, its structure and evolution, must be substantially improved",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Reference support",
+      "description": "RC2 emphasizes the need for additional references to support various statements throughout the manuscript.",
+      "evidence_quote": "references are required at the end of this sentence",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Geothermal gradient discussion",
+      "description": "RC2 requests a more detailed discussion and references for the geothermal gradient used in the study.",
+      "evidence_quote": "This statement requires a more detailed discussion and should be supported by adequate references.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Sediment recycling discussion",
+      "description": "RC2 suggests a detailed discussion on sediment recycling and its implications for thermochronologic age patterns.",
+      "evidence_quote": "Sediment recycling implies predictable thermochronologic age patterns...should be also illustrated and discussed in detail.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Overall manuscript evaluation",
+      "description": "RC1 and RC2 both evaluate the manuscript but with different levels of criticism and suggestions for improvement.",
+      "evidence_quote": "This is interesting paper that provides new data...but must be corrected as currently there are some drawbacks requiring additional work.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-153-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:07.112116+00:00"
+}

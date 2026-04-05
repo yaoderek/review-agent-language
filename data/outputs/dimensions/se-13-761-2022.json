@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Integration of Recent Studies",
+      "description": "RC1 emphasizes the need to integrate recent studies, specifically the work by Suzuki et al., to provide a more comprehensive view of seismic hazards.",
+      "evidence_quote": "I strongly recommend to integrate the Suzuki et al data and discuss convergences or divergences between the results and interpretation.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Interevent Interval Calculation",
+      "description": "RC1 questions the calculation of the interevent interval and suggests a revision based on historical documentation.",
+      "evidence_quote": "I cannot reproduce the interevent interval 2080+-470 from the ages of MRE and PE.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Morphologic Evidence Explanation",
+      "description": "RC1 requests a better explanation of the morphologic evidence supporting the fault trace reconstruction.",
+      "evidence_quote": "The morphologic evidence of the fault sections should be better explained.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Introduction Structure",
+      "description": "RC2 suggests restructuring the introduction for better clarity and flow.",
+      "evidence_quote": "I find the introduction not well structured.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Climatic Event Correlation",
+      "description": "RC2 suggests discussing whether geomorphic feature offsets could be related to specific climatic events.",
+      "evidence_quote": "A discussion regarding whether the geomorphic features offset by these quantities could be related (or not) with a specific climatic events would enrich your work.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Uncertainty Quantification",
+      "description": "Both reviewers address uncertainties, but RC1 questions the adequacy of uncertainty estimates, while RC2 acknowledges them as substantial but acceptable.",
+      "evidence_quote": "The estimate of uncertainties appear well too small. You should consider first the resolution of the images... (RC1) / These implications fall within a large bracket of values \u2013 associated with substantial uncertainties - that mainly depend upon strong hypothesis but are clearly exposed by the authors. (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-761-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:50:13.684913+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Historical Data Compliance",
+      "description": "RC1 raises concerns about the compliance of historical data with current international reporting standards.",
+      "evidence_quote": "The figures given by Kopp et al 2012 are predominantly based on historical data. The spacing of the bore holes... do not fulfil current international reporting requirements.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Subduction-Zone-Related Lithotypes",
+      "description": "RC1 suggests the contribution of subduction-zone-related lithotypes to mineralization, which is not addressed by RC2.",
+      "evidence_quote": "I personally think that subduction-zone-related lithotypes in shear zones... have also contributed to the mineralisation.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Hematitic Redox Front Dating",
+      "description": "RC1 suggests citing specific studies on the dating of the hematitic redox front, which RC2 does not mention.",
+      "evidence_quote": "You should mention and cite Symons et al. (2010) who have dated the hematitic redox-front at Sangerhausen...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Justification for Hyperspectral Imaging",
+      "description": "RC2 questions the necessity and justification for using hyperspectral imaging across multiple wavelength domains.",
+      "evidence_quote": "The main comment for the manuscript is the justification to use hyperspectral imaging in VNIR, SWIR, MWIR, and LWIR for all drill cores which seems excessive.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Calibration and Measurement Details",
+      "description": "RC2 requests more detailed explanations on the calibration and measurement methods for MWIR and LWIR.",
+      "evidence_quote": "As the calibration of the VNIR-SWIR measurements are explained... please also explain the calibration of MWIR and LWIR measurements.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Limitations of Hyperspectral Imagery",
+      "description": "RC2 emphasizes the need to discuss limitations and alternative approaches to hyperspectral imagery.",
+      "evidence_quote": "The overall tone of this section seems overly optimistic regarding the application of hyperspectral imagery to drill core analysis...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Application of Methods",
+      "description": "Both reviewers discuss the novelty and application of the methods, but RC1 focuses on historical data compliance while RC2 questions the necessity of the methods.",
+      "evidence_quote": "Your paper is very strong based on your own research and will be used and quoted abundantly... vs. The main comment for the manuscript is the justification to use hyperspectral imaging...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-463-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:57:14.648799+00:00"
+}

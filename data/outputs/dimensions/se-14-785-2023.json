@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Novelty of Resident Experience Analysis",
+      "description": "RC1 highlights the novelty of relating wind turbine emissions to resident experiences, suggesting more emphasis on this aspect.",
+      "evidence_quote": "What is novel in the paper is on the one hand the relation to the experiences of the residents...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Significance of Coupling Transfer Coefficient",
+      "description": "RC2 questions the significance and mechanism of the coupling transfer coefficient between infrasound and ground motion.",
+      "evidence_quote": "I miss the discussion of the significance of this parameter, which is not very common in seismology.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Graphical Representation of B-values",
+      "description": "RC2 suggests adding a graphical representation of b-values for better understanding and quick overview.",
+      "evidence_quote": "I would also like to see a graphical representation, which enables a better and quick overview.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty Relative to Prior Work",
+      "description": "RC1 questions the novelty of the amplitude decay analysis, while RC2 sees value in further experiments to understand seismic emissions.",
+      "evidence_quote": "This has already been presented in numerous publications so I do not find what is novel in this discussion.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Evaluation of Seismic and Acoustic Methods",
+      "description": "RC1 finds the methods valid but not novel, whereas RC2 acknowledges the methods as not new but valuable for insights.",
+      "evidence_quote": "While the applied methods are not new, the results provide important insights...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-785-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:58:53.977003+00:00"
+}

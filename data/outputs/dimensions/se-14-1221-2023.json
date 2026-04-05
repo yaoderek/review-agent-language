@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Discussion of Alternative Models",
+      "description": "RC1 emphasizes the need for a better discussion of alternative models to the STEP fault model, which have been proposed since the late 80s.",
+      "evidence_quote": "These others proposals need to be more discussed and some data/arguments should be clarified.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Clarification of Stretching Lineations",
+      "description": "RC1 requests clarification on the stretching lineations and their orientations in different complexes, which are not properly discussed.",
+      "evidence_quote": "Which lineations are those mentioned here? In Figure 5 only those of the Nevado-Fil\u00e1bride Complex are shown.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Complexity of Crustal Thinning",
+      "description": "RC2 raises concerns about the oversimplification of crustal thinning, given the complex structure of different crustal types in the region.",
+      "evidence_quote": "Crustal thinning is approached in a too simple way... further discussion on the crustal structure is needed.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Timing of Offshore Extension",
+      "description": "RC2 suggests that the discussion on the timing of offshore extension could be improved, especially since it is a key conclusion of the manuscript.",
+      "evidence_quote": "The discussion of the timing of the extension offshore can be improved.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Support for Previous Models",
+      "description": "Both reviewers discuss the need to address how the presented data support or contradict previous models, but RC1 focuses on the lack of discussion, while RC2 emphasizes the need to strengthen conclusions.",
+      "evidence_quote": "Further discussion on how the presented data support or not previous models is needed.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1221-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:01.537304+00:00"
+}

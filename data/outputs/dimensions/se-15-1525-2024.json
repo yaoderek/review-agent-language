@@ -1,0 +1,46 @@
+{
+  "dimensions_rc1_only": [],
+  "dimensions_rc2_only": [
+    {
+      "label": "Field Evidence for Fault Inferences",
+      "description": "RC2 criticizes the lack of substantial field evidence to support inferences about Plio-Quaternary faults and their interactions with pre-existing faults.",
+      "evidence_quote": "Provide clearer and more substantial field evidence to support their inferences regarding the existence of Plio-Quaternary faults.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Pre-orogenic Paleotectonic Framework",
+      "description": "RC2 emphasizes the need for a better definition of the pre-orogenic paleotectonic and stratigraphic framework of the study area.",
+      "evidence_quote": "Better define the pre-orogenic paleotectonic and stratigraphic framework of the study area.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Seismic Hazard Assessment",
+      "description": "RC2 questions the adequacy of the data to assess the seismic hazard and potential magnitude of the faults analyzed.",
+      "evidence_quote": "The data shown and discussed in this paper are not sufficient to assume that these faults are not seismogenic.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Paleostress Evolution",
+      "description": "RC2 raises concerns about the reconstruction of extensional tensors and the chronological constraints of the identified stress orientations.",
+      "evidence_quote": "The three identified orientations of \u03c33 cannot be chronologically constrained.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of Jurassic Rift Inheritance",
+      "description": "Both reviewers discuss the influence of Jurassic rift faults, but RC2 questions the clarity and evidence supporting their role in the current fault system.",
+      "evidence_quote": "The distinction between these stages is unclear in the text.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Geological Mapping Adequacy",
+      "description": "Both reviewers address the geological mapping, but RC2 provides a detailed critique on the inadequacy of the current maps and suggests specific improvements.",
+      "evidence_quote": "The geological map reported in Figure 3 is inadequate.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1525-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:06:32.125655+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Role of Phyllosilicates",
+      "description": "RC1 emphasizes the need to discuss the role of phyllosilicates in deformation, which is not addressed by RC2.",
+      "evidence_quote": "In particular, the role of phyllosilicates in the bulk deformation needs much more attention.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Geological Context and Rock Types",
+      "description": "RC1 requests more geological context and discussion on the variety of rock types, which RC2 does not mention.",
+      "evidence_quote": "More geological context is needed... in particular for the reader to picture the relation between the different rock types.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Ultramafic Rocks",
+      "description": "RC1 asks for a discussion on the role of ultramafic rocks, which is not addressed by RC2.",
+      "evidence_quote": "And what about the role of ultramafic rocks? These are not discussed, yet present in the unit.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Shear Stress During Exhumation",
+      "description": "RC2 questions the applicability of shear stress during exhumation to rapid subduction, which RC1 does not address.",
+      "evidence_quote": "My concern is to what extent shear stress during exhumation can be applied to rapid subduction as the title suggests.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Micro-scale Heterogeneities",
+      "description": "RC2 discusses the impact of micro-scale heterogeneities on stress gradients, which RC1 does not mention.",
+      "evidence_quote": "Furthermore, heterogeneities also occur on a micro scale.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Heterogeneity of Rock Composition",
+      "description": "Both reviewers address the heterogeneity of rock composition, but RC1 focuses on the need for more discussion, while RC2 emphasizes stress gradients.",
+      "evidence_quote": "The authors focus only on the quartz-rich regions. As outlined in the geological setting, the rocks are highly heterogeneous.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Discussion of Relevant Literature",
+      "description": "Both reviewers suggest expanding the discussion with relevant literature, but RC1 provides specific references while RC2 focuses on theoretical discussion.",
+      "evidence_quote": "Expanding the discussion in this direction as well as discussing relevant literature is needed.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-143-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:04:43.806238+00:00"
+}

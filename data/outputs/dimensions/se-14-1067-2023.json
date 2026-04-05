@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Conclusion Section Absence",
+      "description": "RC1 notes the absence of a conclusion section in the manuscript.",
+      "evidence_quote": "The manuscript is well written and I have no objections with it being published except that it lacks a conclusion section.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Glaciation Naming Accuracy",
+      "description": "RC2 questions the use of 'Last Glacial Maximum' as a name for the latest major European glaciation.",
+      "evidence_quote": "The authors use the term Last Glacial Maximum (LGM) as a name for the latest major European glaciation... The LGM is a specific point in time, not a name.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Model Assumptions and Viscosity",
+      "description": "RC2 raises concerns about the assumptions of isostatic equilibrium and the viscosity values used in the GIA modeling.",
+      "evidence_quote": "There is therefore a discrepancy between the used relaxation times and the assumption of isostatic equilibrium at LGM.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Model Testing Scale",
+      "description": "RC2 questions the scale of the model testing relative to the size of the ice sheet and its impact on stress values.",
+      "evidence_quote": "It seems the model testing in the supplement is performed on a relatively small (horizontally) model in comparison to the size of the ice sheet.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Model-Data Consistency",
+      "description": "Both reviewers discuss the consistency of model-derived strain rates with GNSS observations, but RC1 finds consistency in the inner Alps while RC2 suggests additional data presentation.",
+      "evidence_quote": "They find that model derived strain rates are consistent with the GNSS observations in the inner Western Alps, both, in orientation and magnitude.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Figures and Data Presentation",
+      "description": "Both reviewers comment on figures, but RC1 focuses on style and clarity, while RC2 suggests specific improvements for better data interpretation.",
+      "evidence_quote": "The figures could be improved by using only one font style and size and a more consistent panel labeling.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1067-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:52:55.468545+00:00"
+}

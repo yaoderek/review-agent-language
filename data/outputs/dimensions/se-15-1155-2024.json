@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Reproducibility of Methods",
+      "description": "RC1 raises concerns about the lack of detailed descriptions of the PCA and image classification methods, which hinders reproducibility.",
+      "evidence_quote": "The PCA and image classification processes, provided within the ArcGIS propitiatory software, are 'black boxes' with no description of what is happening under the hood.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Thermal Image Processing Validity",
+      "description": "RC1 questions the validity of the thermal image processing method used, suggesting it may not be accurate over a wide range of values.",
+      "evidence_quote": "Owing to the non-linear behaviour of IR sensors this would seem unlikely to hold for more than a very limited range of greyscale values.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Integration with Previous Studies",
+      "description": "RC1 criticizes the manuscript for not adequately integrating and comparing its findings with previous studies on Vulcano.",
+      "evidence_quote": "I find it strange that the authors have not chosen to make the comparison with these works, particularly given the ongoing and unrest at Vulcano.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Integration of Methodologies",
+      "description": "RC2 praises the integration of high-resolution drone imagery with traditional techniques for nuanced spatial analysis.",
+      "evidence_quote": "This approach enables a nuanced spatial analysis, allowing the authors to accurately identify and characterize major active units.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Transparency and Acknowledgment of Limitations",
+      "description": "RC2 commends the authors for acknowledging potential limitations, enhancing the study's credibility.",
+      "evidence_quote": "The authors demonstrate a commendable level of transparency and rigour by acknowledging potential limitations.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution to Field",
+      "description": "RC1 questions the novelty and integration with existing literature, while RC2 praises the study's contribution to volcanic degassing research.",
+      "evidence_quote": "RC1: The manuscript uses a number of novel techniques... RC2: This paper represents a significant contribution to the field of volcanic degassing research.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1155-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:02:20.519058+00:00"
+}

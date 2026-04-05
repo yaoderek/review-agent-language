@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Uncertainty Quantification",
+      "description": "RC1 emphasizes the need for a detailed discussion on uncertainties, particularly regarding envelope misfits and error estimates for attenuation values.",
+      "evidence_quote": "There is very little discussion in the uncertainty that may be present in the results.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Discussion Structure",
+      "description": "RC1 critiques the structure of the discussion and conclusion sections, suggesting a reorganization to better highlight key outcomes.",
+      "evidence_quote": "I don't like how the discussion and conclusions section is structured.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Methodological Clarity",
+      "description": "RC2 requests a clearer explanation of the inversion process and the steps involved in the minimization problem.",
+      "evidence_quote": "I suggest briefly explaining how the optimized g* is obtained and how the minimization process works.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Figure Clarity and Consistency",
+      "description": "RC2 focuses on the need for improvements in figure labeling, color consistency, and overall clarity to enhance understanding.",
+      "evidence_quote": "The figures need some improvements.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Discussion of Results",
+      "description": "Both reviewers address the discussion of results, but RC1 focuses on restructuring for clarity, while RC2 emphasizes clearer correlation with previous studies.",
+      "evidence_quote": "The authors discuss the findings in comparison with previous results. However, in some parts, the correlation... could be made clearer.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-657-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:59.425048+00:00"
+}

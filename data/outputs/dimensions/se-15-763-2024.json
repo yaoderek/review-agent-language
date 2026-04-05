@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Impact of low matrix permeability",
+      "description": "RC1 questions the assumption of low matrix permeability and its impact on the overall bulk rock permeability.",
+      "evidence_quote": "Does it mean that fractures in the platform top have minor to negligible impact on overall bulk rock permeability if considering higher permeability for the host rock?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Assumptions on stylolites as flow conduits",
+      "description": "RC1 challenges the assumption that stylolites act as flow conduits, suggesting this assumption may lead to optimistic conclusions.",
+      "evidence_quote": "Stylolites are assumed as flow conduits despite controversy on the topic as stated in Line 297.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Constraints on input parameters",
+      "description": "RC2 expresses concern about the lack of clarity and constraints on input parameters used in the model.",
+      "evidence_quote": "The input parameters...should be clarified. The feeling I have is that the authors put a lot of efforts in building a very nice modelling, however the starting data seem to be more assumed than actually verified and constrained.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Timing of fracture formation",
+      "description": "RC2 questions the evidence relating fracture formation to specific time periods and the assumption that all fractures experienced both tectonic stress regimes.",
+      "evidence_quote": "What is the evidence that exclude very late (i.e. during exhumation) formation of some of the observed fractures?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Adequacy of stress regime assumptions",
+      "description": "Both reviewers address the assumptions about stress regimes, but RC1 focuses on the feasibility of boundary conditions, while RC2 questions the constraints and clarity of stress magnitude assumptions.",
+      "evidence_quote": "In line 475, it is mentioned that those boundary conditions are 'feasible' for modelling compressive settings. Please be more specific on what 'feasible' means here.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of fracture data",
+      "description": "Both reviewers discuss the use of fracture data, but RC1 is concerned with the justification of friction coefficients, while RC2 focuses on the lack of crosscutting relationships and proper fracture descriptions.",
+      "evidence_quote": "Authors infer the tectonic stress from fracture orientation, however no crosscutting relations nor a proper description of the fractures are presented making the assumptions on stress orientation not well constrained to me.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-763-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:27:01.891472+00:00"
+}

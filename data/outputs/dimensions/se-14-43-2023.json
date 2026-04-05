@@ -1,0 +1,29 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Synthetic Data Validity",
+      "description": "RC1 questions the validity of the synthetic magnetic data presented in the manuscript.",
+      "evidence_quote": "The synthetic magnetic data in Figure 3 look strange to me, given that magnetic measurements are only sensitive to susceptibility contrasts.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geologic Motivation Clarity",
+      "description": "RC2 highlights the lack of clarity regarding the geologic motivation for manual adaptations in the field data modeling.",
+      "evidence_quote": "The (geologic) motivation, if any, for manual adaptations in modelling of the field data remains unclear.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Method Description Clarity",
+      "description": "Both reviewers find the method description lacking, but RC1 emphasizes missing parameter values while RC2 focuses on the lack of explanation for parameter choices.",
+      "evidence_quote": "Important parameter values are not given, complex concepts are introduced through a single equation without much explanation.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-43-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:00.612863+00:00"
+}

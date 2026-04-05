@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Tectonic Implications",
+      "description": "RC1 criticizes the manuscript for unclear and contradictory tectonic implications regarding the Late Jurassic granites.",
+      "evidence_quote": "The tectonic setting of the Late Jurassic granites given by the authors is unclear.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Geological Setting Completeness",
+      "description": "RC1 suggests including more geological context, such as Precambrian granitic intrusions and mafic dikes/sills.",
+      "evidence_quote": "Except for the Liaohe Group, a lot of Precambrian granitic intrusions and mafic dikes/sills were also exposed in the Liaodong Peninsula.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geochronological Data Treatment",
+      "description": "RC2 questions the ability of the geochronological data to discriminate between zircon populations and suggests a more conservative data treatment.",
+      "evidence_quote": "I am not convinced by the geochronological data being able to discriminate between two different zircon populations.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Exclusion of Alternative Models",
+      "description": "RC2 finds the exclusion of alternative explanations simplistic and suggests a more detailed discussion.",
+      "evidence_quote": "The exclusion of other possible explanations appears slightly simplistic at times.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Temperature and fO2 Discussion",
+      "description": "RC2 suggests that the temperature and fO2 discussion needs to be more in-depth.",
+      "evidence_quote": "I struggle with the current temperature/fO2 discussion.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Data Quality and Reporting",
+      "description": "Both reviewers address data quality, but RC1 praises it while RC2 emphasizes the need for more detailed reporting of standard analyses.",
+      "evidence_quote": "Overall, the data quality is high and valuable.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Zircon Crystallization Stages",
+      "description": "Both reviewers discuss zircon crystallization stages, but RC1 questions the use of age data for different stages, while RC2 doubts the ability to resolve different zircon populations.",
+      "evidence_quote": "The 206Pb/238U ages for the ESR and LSR are undistinguished within the analytical error.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1259-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:45:25.833898+00:00"
+}

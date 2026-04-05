@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Scope of Introduction",
+      "description": "RC1 suggests that the introduction is too focused on Groningen, limiting the perceived applicability of the study.",
+      "evidence_quote": "The introduction seems unnecessarily focused on Groningen. This may confuse some readers, and it artificially limits the scope of this work.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Representation Theorem Derivation",
+      "description": "RC1 questions the necessity of including the derivation of the representation theorem for moment tensor sources.",
+      "evidence_quote": "I doubt that this well-known result needs to be repeated in a research paper.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Frequency Range and Data Limitations",
+      "description": "RC2 raises concerns about the frequency range used in the study and its implications for real-world data applicability.",
+      "evidence_quote": "The paper claims to be more effective at 'higher' frequencies, but would still require significant loss of signal through filtering.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Anisotropy in Velocity Model",
+      "description": "RC2 questions whether anisotropy is included in the Groningen velocity model and its impact on inversion results.",
+      "evidence_quote": "In the Groninegen velocity model, is anisotropy included?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Validation with Real Data",
+      "description": "Both reviewers discuss the validation of the algorithm, but RC1 focuses on the synthetic scenario while RC2 emphasizes the need for real data testing.",
+      "evidence_quote": "Without testing any real data, even for a small sample of events from Groningen, it is difficult to justify the conclusion.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1309-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:44:32.381936+00:00"
+}

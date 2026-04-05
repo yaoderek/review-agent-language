@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Validity of LFLSM and HFLSM for individual fractures",
+      "description": "RC1 questions the appropriateness of using LFLSM and HFLSM models for individual fractures, suggesting they are not valid in this context.",
+      "evidence_quote": "The use of the LFLSM and HFLSM models from Sections 2.1 and 2.2, respectively, is incorrect for individual fractures.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Modeling of connected fractures",
+      "description": "RC1 criticizes the VLSM's inability to accurately represent the seismic response of hydraulically connected fractures.",
+      "evidence_quote": "The VLSM cannot accurately represent the seismic response of connected fractures as it does not account for pressure relaxation effects between them.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Errors in equations",
+      "description": "RC2 points out specific errors in the equations presented in the manuscript.",
+      "evidence_quote": "There are errors in equations (28b) and equations (29b) in section 3.2.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Explicit use of PLSM in simulations",
+      "description": "RC2 suggests using PLSM explicitly in numerical simulations to better capture FPD effects.",
+      "evidence_quote": "I suggest the authors use the PLSM explicitly in the numerical simulation to capture the FPD effect on scattered waves.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Invisibility of slow P-wave",
+      "description": "Both reviewers address the invisibility of the slow P-wave in the modeling, but RC1 focuses on the comparison between models, while RC2 questions the phenomenon itself.",
+      "evidence_quote": "Why the slow P-wave is invisible in the snapshot of poroelastic modeling?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-535-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:07:26.016162+00:00"
+}

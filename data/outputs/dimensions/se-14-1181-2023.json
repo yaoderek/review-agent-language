@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Uncertainty Quantification",
+      "description": "RC1 raises concerns about the calibration and uncertainty quantification of the fault detection model.",
+      "evidence_quote": "Would you agree that using the fault score as a proxy can only be done if the corresponding scores can be calibrated against independent data?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Model Evaluation Metrics",
+      "description": "RC1 questions the use of accuracy as a metric for class imbalanced problems and suggests alternative metrics.",
+      "evidence_quote": "Accuracy is a metric that is not well suited for class imbalanced problems such as fault detection. Have you considered using the F1 score?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Data Processing Techniques",
+      "description": "RC1 discusses the use of Gaussian blur and thresholding in preprocessing fault score maps.",
+      "evidence_quote": "Is there a reason behind using a Gaussian blur to preprocess the fault score maps? Why would thresholding not be sufficient?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geological Insights",
+      "description": "RC2 emphasizes the need for more discussion on the geological insights provided by the study.",
+      "evidence_quote": "Minimal discussion was presented on what these new geologic results revealed or how they changed the overall understanding of the system.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Methodological Contribution",
+      "description": "RC2 questions the novelty and contribution of the method compared to previous works.",
+      "evidence_quote": "I think the contribution of this method should be discussed in more detail, whether it is an improvement on the methods that they used.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Impact",
+      "description": "Both reviewers address the novelty and impact of the study, but RC1 is more positive while RC2 questions its contribution.",
+      "evidence_quote": "RC1: I find the manuscript well written, comprehensive, and an important study... RC2: As written, it seems to be an incomplete case study of an existing method.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1181-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:54:10.770230+00:00"
+}

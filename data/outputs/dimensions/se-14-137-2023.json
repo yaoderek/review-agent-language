@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Sediment Property Representation",
+      "description": "RC1 questions the representativeness of sediment properties used in simulations, particularly P-wave and S-wave velocities, suggesting they may not reflect in-situ conditions.",
+      "evidence_quote": "The P-wave velocity measurements in the lab (< 1400 m/s; Figure S1) are probably not representative for in-situ conditions.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Frequency and Source Depth Impact",
+      "description": "RC1 raises concerns about the choice of frequency and source depth in simulations and their potential impact on results.",
+      "evidence_quote": "Why do you use a 1.1 kHz frequency for the recreated AUV acquisition, whereas you use 3.5kHz for the single-source synthetic experiment?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Model Generalization Critique",
+      "description": "RC2 criticizes the generalization of the model for MTDs, suggesting it fails to address the complexity and variability of MTDs.",
+      "evidence_quote": "The elastic models are what the authors believe the internal characteristic of an MTD is.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Core Data Utilization",
+      "description": "RC2 emphasizes the need for better integration of core data to inform the model, suggesting it could provide valuable insights into the MTD's characteristics.",
+      "evidence_quote": "The model, in my view, should benefit more from core data, which intersect and sample the MTD.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Significance of Acoustic Character",
+      "description": "Both reviewers discuss the acoustic character of MTDs, but RC1 sees the study as a valuable contribution, while RC2 finds it lacking in advancing understanding.",
+      "evidence_quote": "The authors and the method used fail to really address the actual significance of the acoustic character of MTDs.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-137-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:06.784448+00:00"
+}

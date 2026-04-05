@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Future Work on Gravity Gradients",
+      "description": "RC1 suggests that the authors should perform a similar analysis for gravity gradients, which are important due to the availability of GOCE data.",
+      "evidence_quote": "I have the only recommendation to perform a similar analysis for calculation of the gravity gradients, which are often used after appearance of the direct GOCE data.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Use of Synthetic Settings",
+      "description": "RC2 suggests considering purely synthetic settings to evaluate algorithm performance on elementary sources with controlled spatial resolution.",
+      "evidence_quote": "Maybe it could be interesting to also consider purely synthetic settings, involving localized or oscillating sources at different spatial resolutions.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Consistency in Observables",
+      "description": "RC2 questions the use of different observables for comparisons and suggests using the same observable for all comparisons.",
+      "evidence_quote": "Why not using the same observable for all the comparisons?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodological Evaluation",
+      "description": "Both reviewers discuss the evaluation of different gravity modeling methods, but RC1 emphasizes the convincing comparison and recommendations, while RC2 highlights the limitations of ASPECT.",
+      "evidence_quote": "The authors thoroughly analyze all the codes for different density configurations and formulate recommendations for their applicability.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-849-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:50:18.187388+00:00"
+}

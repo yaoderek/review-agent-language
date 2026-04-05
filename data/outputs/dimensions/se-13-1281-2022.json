@@ -1,0 +1,29 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Literature Context",
+      "description": "RC1 suggests including more papers discussing slip and slip rates in the studied area to enhance the manuscript's insights.",
+      "evidence_quote": "I am wondering if there might be further papers discussing the total amount of slip and slip rates in the areas studied and discussed by the author.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Method Comparison",
+      "description": "RC2 suggests exploring the comparison between manual restoration and the methods used in the manuscript for estimating shortening.",
+      "evidence_quote": "I think it could be interesting also to explore this issue, and compare the results of the amount of shortening obtained by the manual restoration, with the one obtained by using the methods you already explored.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodological Limitations",
+      "description": "Both reviewers discuss methodological limitations, but RC1 focuses on literature gaps while RC2 emphasizes the practical challenges of applying methods.",
+      "evidence_quote": "The novel approach introduced by the author is clearly outlined and supported by realistic assumptions, leading to interesting results and conclusions; the methodologies used are also well described.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1281-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:44:31.216652+00:00"
+}

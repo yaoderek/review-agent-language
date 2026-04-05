@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Antiskarn Recognition",
+      "description": "RC1 highlights the presence of antiskarns in the rocks, a timely research topic not recognized by the authors.",
+      "evidence_quote": "The rocks obviously contain antiskarns, a very timely research topic (currently unrecognised by the authors).",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Significant Figures Usage",
+      "description": "RC1 emphasizes the incorrect usage of significant figures in the manuscript.",
+      "evidence_quote": "Please use significant figures correctly. A number like '10301.83' is meaningless.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Reference to Relevant Literature",
+      "description": "RC1 suggests additional literature that should be referenced to support the study's claims.",
+      "evidence_quote": "The processes outlined by Anenburg et al 2021 are probably very relevant here.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Economic Viability",
+      "description": "RC2 questions the economic viability of the REE deposits, emphasizing their small size and mineralogical complexity.",
+      "evidence_quote": "The carbonatite bodies are small and discontinuous, further rendering them an economic non-starter.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Ion-Adsorption Potential",
+      "description": "RC2 suggests exploring the potential for ion-adsorption type deposits in the weathered profiles.",
+      "evidence_quote": "I am surprised that this avenue hasn\u2019t been explored.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Comparison to Existing Deposits",
+      "description": "Both reviewers discuss comparisons to existing REE deposits, but RC1 focuses on scientific context while RC2 critiques the economic implications.",
+      "evidence_quote": "Such a comparison is disingenuous, and in many deposits 1% REE would barely make the cut-off grade.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Protected Area Consideration",
+      "description": "Both reviewers mention the protected status of the area, but RC1 emphasizes environmental concerns while RC2 focuses on economic implications.",
+      "evidence_quote": "All the rocks studied appear to be located in a protected area.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-639-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:54.613060+00:00"
+}

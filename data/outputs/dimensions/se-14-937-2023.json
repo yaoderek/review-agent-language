@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Parameter Selection Critique",
+      "description": "RC1 criticizes the choice of parameters, particularly the constant lithosphere thickness, as inadequate for capturing regional dynamics.",
+      "evidence_quote": "The authors prescribe a constant lithosphere thickness of 100 km. This essential parameter must be taken into account in the modeling.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Introduction and Justification",
+      "description": "RC1 finds the introduction lacking in regional geological knowledge and justification for the study.",
+      "evidence_quote": "The introduction is terrible and demonstrates the poor knowledge of the geology of the region.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Alternative Methods Discussion",
+      "description": "RC2 suggests discussing alternative methods like seismic anisotropy for understanding deformation.",
+      "evidence_quote": "I feel authors must discuss this seismological method.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Regional Model Comparison",
+      "description": "RC2 recommends using regional or local tomography models for better result estimation.",
+      "evidence_quote": "They may consider any regional or local scale geophysical/tomography models for better estimation of the results.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "RC1 questions the novelty and contribution of the study, while RC2 sees potential for new findings.",
+      "evidence_quote": "Currently, it reads as a copy and paste of the Ghosh et al. 2013 approach applied to the Zagros.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Model Adequacy",
+      "description": "RC1 criticizes the model's adequacy due to parameter choices, while RC2 suggests minor corrections for improvement.",
+      "evidence_quote": "This is a good work with possibility of new findings and may be considered for publication after some minor corrections.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-937-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:08.349633+00:00"
+}

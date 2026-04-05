@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Explanation of Machine Learning Concepts",
+      "description": "RC1 emphasizes the need for clear explanations of machine learning concepts like supervised deep learning and hyper-parameters for non-expert readers.",
+      "evidence_quote": "What is a supervised deep learning method? How does it differ from an unsupervised one?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Applicability Without Prior Knowledge",
+      "description": "RC1 questions how the workflow's accuracy can be verified in scenarios lacking prior knowledge or theoretical curves.",
+      "evidence_quote": "How do the authors propose to check their workflow in those instances?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Manual Segmentation Limitations",
+      "description": "RC2 highlights issues with manual segmentation, particularly for phases with small dimensions, affecting repeatability and accuracy.",
+      "evidence_quote": "The segmentation of the porosity in Fig. 3e is very chunky in comparison to how the porosity really is.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Calibration of CT Values",
+      "description": "RC2 suggests an alternative method for calibrating CT values using grayscale measurements from images instead of external calibration.",
+      "evidence_quote": "The calibration of CT values does not necessarily need to rely on external calibration.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Robustness and Validity of Workflow",
+      "description": "Both reviewers discuss the robustness and validity of the proposed workflow, but RC1 is more positive while RC2 points out specific limitations.",
+      "evidence_quote": "I believe the proposed workflow is quite robust and valid... (RC1); This method seems to work quite well... However, it relies on manual segmentation... (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-493-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:07:06.415945+00:00"
+}

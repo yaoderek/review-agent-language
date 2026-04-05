@@ -1,0 +1,34 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Mechanisms of Magnetic Fabric Development",
+      "description": "RC1 requests a detailed explanation of the mechanisms that produce the detected magnetic fabric, including grain rotation and its dependence on grain shape.",
+      "evidence_quote": "The introduction could benefit from some description of the mechanisms that produce the detected magnetic fabric.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Uncertainty of AMS Measurements",
+      "description": "RC1 questions the uncertainty of AMS measurements and suggests conveying this uncertainty in the figures.",
+      "evidence_quote": "What is the uncertainty of the AMS measurements? Can this uncertainty be conveyed on the stereonets and on Figure 3?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Initial Fabric from Sieving",
+      "description": "RC1 suggests explaining the development of initial fabric from sieving in the methods section for better understanding of results.",
+      "evidence_quote": "Following from the previous point, the developing of initial fabric from sieving should be explained in the methods section.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [],
+  "dimensions_both_different": [
+    {
+      "label": "Clarity and Presentation",
+      "description": "Both reviewers comment on the clarity of the manuscript, but RC1 provides detailed suggestions for improvement, while RC2 finds it well-written and organized.",
+      "evidence_quote": "The paper is generally very clearly written and presented. I have a few suggestions that can strengthen the interpretations and clarify the presentations.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-447-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:57:01.156989+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Microstructural Analysis",
+      "description": "RC1 emphasizes the lack of microstructural analysis in field examples to establish deformation mechanisms.",
+      "evidence_quote": "The second problem of the manuscript lies in the lack of microstructural analysis in the field examples.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Terminology Confusion",
+      "description": "RC1 highlights confusion in the use of terms like 'plastic' and 'ductile' and suggests clear definitions.",
+      "evidence_quote": "Large parts of the discussion suffer from this confusion of terms.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Numerical Model Appropriateness",
+      "description": "RC2 questions the appropriateness of the numerical model setup to describe natural fabrics.",
+      "evidence_quote": "The numerical model setup seems inappropriate to describe the natural fabrics.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Novelty of Numerical Results",
+      "description": "RC2 doubts the novelty of the numerical results presented in the manuscript.",
+      "evidence_quote": "I am not convinced that the numerical results are specifically new.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Visco-Plastic Rheology",
+      "description": "Both reviewers discuss the use of visco-plastic rheology, but RC1 focuses on terminology while RC2 questions its adequacy for explaining natural fabrics.",
+      "evidence_quote": "RC1: The terms viscous and plastic appear to be used in a strictly continuum mechanics rheological sense here. RC2: How those patterns can be link to the natural fabrics not!",
+      "reviewer": "both"
+    },
+    {
+      "label": "Ductile Shear Zones Terminology",
+      "description": "Both reviewers address the term 'ductile shear zones', but RC1 focuses on its geological implications while RC2 questions its use given the model's limitations.",
+      "evidence_quote": "RC1: Probably, this term should be avoided altogether. RC2: I find the term 'ductile shear zones' a little misleading.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1281-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:03:27.590975+00:00"
+}

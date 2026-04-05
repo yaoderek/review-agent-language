@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Data Integration and Resolution",
+      "description": "RC1 raises concerns about how different scales and resolutions of datasets are integrated without introducing artifacts.",
+      "evidence_quote": "The scale and resolution of the primary data is quite wide-ranging, therefore one question that arises is how these were integrated together while maintaining adequate balance...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Repetition of Predictor Maps",
+      "description": "RC1 questions the use of the same predictor maps multiple times in the modeling process and its potential influence on results.",
+      "evidence_quote": "Several predictor maps are used more than once in the modelling procedure as shown in Table 5 and Table 6. Will this not increase the influence of such predictor maps in the results?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Manuscript Structure and Clarity",
+      "description": "RC2 emphasizes the need for restructuring the manuscript to improve clarity and reduce redundancy in tables.",
+      "evidence_quote": "The manuscript contains an excessive amount of tables... I would strongly suggest to re-structure the document...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Description of Fuzzy Inference System",
+      "description": "RC2 highlights the lack of detailed description of the fuzzy inference system approach, making it difficult to understand and reproduce.",
+      "evidence_quote": "What is missing is a description of the approach itself (the fuzzy inference system).",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Open Science and Reproducibility",
+      "description": "RC2 suggests making processing scripts available in an open repository to enhance reproducibility.",
+      "evidence_quote": "In the interest of open science... it would also be very beneficial to make the processing scripts available on an open repository...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Uncertainty Quantification",
+      "description": "Both reviewers address uncertainty quantification, but RC1 focuses on stochastic uncertainties from data integration, while RC2 discusses systemic uncertainties in prediction maps.",
+      "evidence_quote": "RC1: ...keeping a non-subjective and quantitative check on introduction of stochastic uncertainties. RC2: ...the analysed systemic uncertainties only address a small part of the overall set of uncertainties...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-497-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:48:55.137847+00:00"
+}

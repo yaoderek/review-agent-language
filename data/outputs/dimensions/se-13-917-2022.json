@@ -1,0 +1,34 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Geological Interpretation",
+      "description": "RC1 emphasizes the need for a geological interpretation of the seismic results, which is currently lacking in the manuscript.",
+      "evidence_quote": "The paper lacks of (1) a lithological column, and (2) a geological interpretation of the results.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Introduction Content",
+      "description": "RC1 criticizes the introduction for containing too much detail on methodology and results, suggesting it should focus more on background and problems.",
+      "evidence_quote": "There is too much detail on the methodology used and the results obtained in the introduction.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Quantification of Image Comparison",
+      "description": "RC2 suggests quantifying the comparison between the two imaging methods, possibly through signal-to-noise ratio estimates.",
+      "evidence_quote": "Can the comparison of the resulting images between both methods can be quantified some how (perhaps giving an estimate of the resulting signal-to-noise ratio)?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Reflectivity Explanation",
+      "description": "RC2 requests an explanation for why the structures are reflective, suggesting the inclusion of borehole log data.",
+      "evidence_quote": "But why are they reflective structures, including perhaps a log of a borehole in the area intersecting the 'known' mineralizations would certainly increase the interest of the reader.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [],
+  "paper_id": "se-13-917-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:50:17.577641+00:00"
+}

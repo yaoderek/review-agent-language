@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Algorithm performance evaluation",
+      "description": "RC1 suggests evaluating the algorithm's performance relative to fuzzy logic classification, referencing specific literature.",
+      "evidence_quote": "Finally, although the algorithm performance evaluation can not be conducted with direct observations, it could be evaluated as a relative performance with respect to fuzzy logic classification.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Justification for grid choice",
+      "description": "RC2 requests more references and justification for not using a Cartesian grid, suggesting additional literature.",
+      "evidence_quote": "Adding more references/justification for not using a cartesian grid would be helpful here (ex. Trapp and Doswell 2000).",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Discussion on computational resources",
+      "description": "RC2 asks for more discussion on the use of CPUs vs. GPUs, including benchmarks or literature references.",
+      "evidence_quote": "More of a discussion and explanation should be adding around line 201 where the author mentions using CPUs vs. GPUs.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Handling of noise and data smoothing",
+      "description": "Both reviewers discuss noise and data smoothing, but RC1 focuses on rephrasing and specific terminology, while RC2 suggests a comparison with Cartesian grids.",
+      "evidence_quote": "Smoothing these fields is one of the options, usually due to noisy retrieval (e.g. poor sampling), but is not a consequence of gridding.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-181-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:05.419149+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Regional Tectonic Comparisons",
+      "description": "RC1 suggests adding a discussion on the similarities between the Zagros and Sistan foreland basins to support the findings.",
+      "evidence_quote": "I think the brief discussion of similarities between Zagros and the Sistan Foreland Basin (Karvandar Basin) would further support the author's findings.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Afar Plume Hypothesis",
+      "description": "RC2 questions the evidence for the northward flow of the Afar plume and suggests additional evidence is needed.",
+      "evidence_quote": "The evidence supporting this northward flow remains uncertain.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Timing of Continental Collision",
+      "description": "Both reviewers discuss the timing of the Arabia-Eurasia collision, but RC1 suggests citing recent papers supporting a Late Oligocene collision, while RC2 requests a comprehensive summary of proposed collision times.",
+      "evidence_quote": "Some recent papers about the timing of the collision support the Late Oligocene Arabia-Eurasia continental collision.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1365-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:03:26.053154+00:00"
+}

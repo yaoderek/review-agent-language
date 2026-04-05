@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Thermal Overprinting Discussion",
+      "description": "RC1 requests a more in-depth discussion on the preservation of Aquitanian ages and the potential thermal overprinting by the Porto Azzurro Pluton.",
+      "evidence_quote": "This is quite astonishing due to the location and geological evolution of the area, and I think it would need a more in-depth discussion.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Middle Miocene Extensional Phase",
+      "description": "RC1 suggests discussing the effects of the middle Miocene extensional phase and its potential reactivation of pre-existing thrusts.",
+      "evidence_quote": "It would be useful to try to insert in the discussion... the effects of the middle Miocene extensional phase.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Magmatic Bodies Emplacement",
+      "description": "RC1 recommends discussing the implications of magmatic body emplacement during shortening in southern Tuscany.",
+      "evidence_quote": "The proposed reconstruction once again brings attention to the possible emplacement of magmatic bodies during shortening in southern Tuscany.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Depth of Pluton Emplacement",
+      "description": "RC2 asks for more information on the depth of emplacement of the Porto Azzurro pluton.",
+      "evidence_quote": "Line 241: Is there any information related to the depth of emplacement of the Porto Azzurro pluton",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Calanchiole Shear Zone Description",
+      "description": "RC2 requests a brief description of the Calanchiole Shear Zone.",
+      "evidence_quote": "Line 388: Please add a brief description of the Calanchiole Shear Zone",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Relationship with Porto Azzurro Pluton",
+      "description": "Both reviewers discuss the relationship between fault activity and the intrusion of the Porto Azzurro pluton, but RC1 focuses on thermal overprinting while RC2 emphasizes the need for a detailed description in the figures.",
+      "evidence_quote": "The provided interpretation is quite well supported by presented data but I feel that it needs a more detailed description of the relationships among fault activity and the intrusion of the Porto Azzurro pluton.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1327-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:44:52.656091+00:00"
+}

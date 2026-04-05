@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Error in Seismic b-value Trends",
+      "description": "RC1 raises concerns about the scatter and fit of seismic b-value trends, questioning the error and overlap between experiments.",
+      "evidence_quote": "Do the authors have any sense for the error of the -b value trends presented here?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Need for Compositional Data",
+      "description": "RC2 emphasizes the necessity of detailed compositional data, including mineralogy and phase chemistry, to understand the results.",
+      "evidence_quote": "The rock composition is likely very important to the results presented and I think better compositional data is necessary.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Clarification of Experimental Procedures",
+      "description": "RC2 requests more detail about the experimental procedures, including fluid composition and termination criteria.",
+      "evidence_quote": "More detail about the experimental procedure is needed to really understand what was done and how best to analyze the results.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Interpretation of Ultimate Strength",
+      "description": "RC2 questions the interpretation of 'ultimate strength' and suggests using a different term to clarify its significance.",
+      "evidence_quote": "The authors should clarify the meaning and significance of \u2018ultimate strength\u2019 and I recommend using a different term.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Carbonation Products Description",
+      "description": "RC2 notes the lack of description of carbonation products, which is crucial given the study's goals.",
+      "evidence_quote": "There is almost no mention or description of carbonation products in these samples or their abundance.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers acknowledge the novelty of the study, but RC1 praises it while RC2 has concerns about data interpretation.",
+      "evidence_quote": "It is a novel contribution to the literature and pertinent to the study of CO2 sequestration.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Data Interpretation",
+      "description": "RC1 finds the paper comprehensive, while RC2 raises concerns about data interpretation detracting from the bigger picture.",
+      "evidence_quote": "However, there are some issues with data interpretation that are detracting from this bigger picture.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-137-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:45:30.854275+00:00"
+}

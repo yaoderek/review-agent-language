@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Carboniferous-Permian boundary definition",
+      "description": "RC1 raises concerns about the difficulty in constraining the tectonic-stratigraphic contact between the Rotliegend and subjacent sediments, affecting basin architecture definition.",
+      "evidence_quote": "Seismically the tectonic-stratigraphic contact between the Rotliegend and the subjacent ST sediments and metamorphics cannot be easily constrained in most of the seismic sections.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Basement Seismic Facies (BSF) interpretation",
+      "description": "RC1 questions the interpretation of BSF reflections as shear zones without drillhole validation, suggesting alternative interpretations.",
+      "evidence_quote": "So, are these reflections necessarily images of shear zones? They may be, or may be not, and without ground-truthing by drillholes this is a difficult conclusion.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Relationship between shear zones and faults",
+      "description": "RC2 suggests elaboration on the relationship between Variscan shear zones and younger faults, questioning the geometrical and mechanical explanations.",
+      "evidence_quote": "You should elaborate somewhat on the interpreted relationship of the Variscan shear zone(s) and younger faults.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Reverse fault mechanics",
+      "description": "RC2 questions the mechanical explanation for the localization of reverse faults and their relationship with older normal faults.",
+      "evidence_quote": "Any idea how this can be explained mechanically?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Seismic data interpretation",
+      "description": "Both reviewers discuss the interpretation of seismic data, but RC1 focuses on the lack of novelty and potential misinterpretations, while RC2 praises the documentation and suggests improvements.",
+      "evidence_quote": "The interpretation in terms of seismic facies is generally well done, but not in any way novel or original.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Integration of drillhole data",
+      "description": "RC1 emphasizes the lack of drillhole data for validation, while RC2 suggests adding a map for better visualization of borehole data.",
+      "evidence_quote": "It would be helpful to have a map of the boreholes that encountered Rotliegend with thicknesses and interpreted subbasins.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-393-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:47:57.693042+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Complexity of Model Setup",
+      "description": "RC1 discusses the complexity of the model setup and its relevance to Earth-like conditions, suggesting simpler models might be preferable for clarity.",
+      "evidence_quote": "While my preference goes to simpler models when trying to unravel such systematic trends, one can argue that the current set-up is relevant for an Earth-like case, and I think it is fair.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Organization of Parameter Space Exploration",
+      "description": "RC1 criticizes the lack of organization in exploring the parameter space, suggesting a more systematic approach.",
+      "evidence_quote": "The main weakness of the paper in its current state is the lack of apparent organization in its exploration of the parameter space.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Meaningfulness of Instability Onset Time",
+      "description": "RC2 questions the significance of the onset time of instability, suggesting it may not be a good measure due to the lack of consideration for extrinsic factors.",
+      "evidence_quote": "I am not well convinced of the meaningfulness of the onset time of 'instability' from the initial layer of dense materials.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Exaggerated Claims on Thermal Conductivity Profiles",
+      "description": "RC2 criticizes the authors for making exaggerated claims about the thermal conductivity profiles, which are seen as obvious from their assumptions.",
+      "evidence_quote": "I felt quite odd with the authors' exaggerated claim on the overall profiles of thermal conductivity.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Exclusion of Phase Change",
+      "description": "RC2 questions the exclusion of the phase change from perovskite to post-perovskite in the model and requests justification.",
+      "evidence_quote": "In Section 2.1 the authors should state the reason why the phase change from perovskite (pv) to post-perovskite (ppv) is ignored.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Clarity and Organization of Manuscript",
+      "description": "Both reviewers find the manuscript hard to follow due to poor organization, but RC1 focuses on the narrative and interpretation, while RC2 emphasizes the need for clearer motivation and description of main issues.",
+      "evidence_quote": "The manuscript is very hard to follow because of its poor organization and description from the reasons summarized below.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Introduction and Background Information",
+      "description": "Both reviewers suggest expanding the introduction, but RC1 emphasizes the need for more background on thermal conductivity dependencies, while RC2 focuses on clarifying the study's main issues and motivations.",
+      "evidence_quote": "One of my major criticism is that the main issues in this study were not well described either in the abstract or introduction section.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-119-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:54:35.174344+00:00"
+}

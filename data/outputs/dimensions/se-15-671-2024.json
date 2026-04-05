@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Volcanic Intrusive Features",
+      "description": "RC1 questions the validity of the inferred curvilinear volcanic intrusive features in the Laccadive Basin based on limited seismic data.",
+      "evidence_quote": "This inference is put forward only based on two seismic sections, and such signatures are not clearly visible either in the crustal Bouguer anomaly map, or in the depth to the basement map.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Contextualization and Global Relevance",
+      "description": "RC2 emphasizes the need for better contextualization of the study area and its tectonic events to make the paper accessible to a global audience.",
+      "evidence_quote": "The text is written to people familiarized with the local names and the tectonics of the area. To make it of global interest, I suggest to expand chapter 2 and do some rewriting of the introduction.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Organization and Clarity of Manuscript",
+      "description": "RC2 criticizes the organization of the manuscript, suggesting that the results and discussion sections need restructuring for clarity.",
+      "evidence_quote": "The manuscript is not well organized and needs focusing on giving a complete and clear message.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of Seismic Data",
+      "description": "Both reviewers discuss the interpretation of seismic data, but RC1 focuses on the inadequacy of data for certain inferences, while RC2 suggests separating description from interpretation.",
+      "evidence_quote": "Result item describes events instead of structures\u2026i suggest that the authors separate description from interpretation when presenting results.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of Figures and Maps",
+      "description": "Both reviewers comment on the figures and maps, but RC1 focuses on the lack of evidence for certain features, while RC2 suggests improvements for clarity and context.",
+      "evidence_quote": "The maps in figures 3 and 4 are not extensively described and discussed.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-671-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:26:11.196111+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Salt Flow Dynamics",
+      "description": "RC1 discusses the interplay of active and passive salt flow during deformation stages, which RC2 does not address.",
+      "evidence_quote": "In my opinion, lines 308-312 demonstrate, that salt flow occurs in an active and passive fashion at different deformation stages.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Introduction and Research Questions",
+      "description": "RC2 emphasizes the need for a better-framed introduction and clear research questions, which RC1 does not mention.",
+      "evidence_quote": "The Introduction is quite poor and some simple revisions should help better frame the study as well as stating what the research questions are.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Comparison with Older Studies",
+      "description": "RC2 highlights the lack of comparison with structural styles from older studies, which RC1 does not address.",
+      "evidence_quote": "There is also a lack of comparison of structural styles seen in these models and those from older studies and lack of citing in this section.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Discussion Clarity and Structure",
+      "description": "Both reviewers comment on the need for improved clarity and structure in the discussion, but RC1 focuses on restructuring paragraphs while RC2 suggests aligning it with research questions.",
+      "evidence_quote": "The discussion needs work in terms of how it flows and for clarity. Answering questions posed in the Introduction might be the way forward here.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Figure Annotations",
+      "description": "Both reviewers mention the need for better figure annotations, but RC1 focuses on specific figures while RC2 provides a general comment.",
+      "evidence_quote": "The figures are all of good quality and necessary but some additional information on some of these figures is needed \u00e2\u0080\u0093 keys to fault colors, annotations etc.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-571-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:58:12.335972+00:00"
+}

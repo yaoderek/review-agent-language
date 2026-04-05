@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Quantitative clarity of measurements",
+      "description": "RC1 emphasizes the need for precise numbers of good and fair measurements for clarity.",
+      "evidence_quote": "The precise number of good and fair measurements should be provided quantitatively for clarity.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Back-azimuthal variations",
+      "description": "RC1 suggests plotting back-azimuthal variations of FPD and DT parameters to interpret complex anisotropy.",
+      "evidence_quote": "It would be beneficial to plot the back-azimuthal variations of the collected FPD and DT parameters.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Reliability of splitting intensity measurements",
+      "description": "RC1 questions the reliability of splitting intensity measurements and suggests additional data presentation.",
+      "evidence_quote": "The reliability of these measurements should be provided to the reader.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Depth estimation of anisotropic source",
+      "description": "RC2 suggests performing an estimation of the depth of the anisotropic source.",
+      "evidence_quote": "I might suggest that the authors first perform an estimation of the depth of the anisotropic source.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Consideration of crustal anisotropy",
+      "description": "RC2 recommends comparing results with studies of crustal anisotropy to assess contributions.",
+      "evidence_quote": "I would suggest that the authors make a comparison with related studies of crustal anisotropy.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of anisotropy",
+      "description": "Both reviewers discuss anisotropy interpretation, but RC1 focuses on plotting null measurements, while RC2 emphasizes single-layered anisotropy.",
+      "evidence_quote": "RC1: It is necessary to plot all back azimuths of the null measurements... RC2: Monolayer anisotropy is the preferred interpretation and the authors should emphasize it further.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-827-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:27:59.337116+00:00"
+}

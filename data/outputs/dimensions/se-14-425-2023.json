@@ -1,0 +1,40 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Use of outdated datasets",
+      "description": "RC1 criticizes the use of outdated datasets, suggesting more recent alternatives should be used.",
+      "evidence_quote": "The data used are, in fact, somewhat dated: Kopp et al. (2014) has been supplanted by the IPCC AR6 sea-level rise projection data set.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Questionable distribution assumption",
+      "description": "RC1 questions the assumption that storm tides are Gumbel-distributed, which is not suitable for tropical cyclone-influenced regions.",
+      "evidence_quote": "The authors assume extreme sea levels are Gumbel distribution... This is well known not to be the case in tropical cyclone-influenced regions.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Potential corporate bias",
+      "description": "RC1 expresses concern that the paper may be an attempt to use peer review for corporate marketing purposes.",
+      "evidence_quote": "I am concerned that this paper represents an attempt at 'peer-review washing' of an internal, private sector model.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty of contribution",
+      "description": "Both reviewers question the novelty of the paper, but RC1 is more critical, suggesting it offers no new insights, while RC2 is open to a clearer presentation of novelty.",
+      "evidence_quote": "This contribution is deeply buried, and to the extent I can make out hints of it, it does not seem substantially different than other... approaches.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Compliance with open science norms",
+      "description": "Both reviewers emphasize the need for compliance with open science norms, but RC1 is more critical about the lack of code and data availability.",
+      "evidence_quote": "Please include a statement of Code Availability when you revise the manuscript.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-425-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:02.767585+00:00"
+}

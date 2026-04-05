@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comparison with literature data",
+      "description": "RC1 suggests comparing the study's Mg isotope data with existing literature visually through figures.",
+      "evidence_quote": "I would suggest the authors to make a comparison with the literature data visually through figures.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Fluid leaching details",
+      "description": "RC1 requests clarification on the amount and method of fluid leached from serpentinite dissolution experiments.",
+      "evidence_quote": "The amount of fluid leached from the bulk serpentinite dissolution experiment is not shown.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Chemical weathering impact",
+      "description": "RC2 raises concerns about the role of chemical weathering in Mg isotope variations in serpentinites.",
+      "evidence_quote": "Do they indeed reflect high degrees of chemical weathering? Please discuss this in the context of petrology and other geochemical data.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Mg isotope fractionation debate",
+      "description": "RC2 questions the Mg isotope fractionation between serpentine and brucite and suggests direct measurement.",
+      "evidence_quote": "There is large debate on the Mg isotope fractionation between serpentine and brucite.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of Mg isotope data",
+      "description": "Both reviewers discuss the interpretation of Mg isotope data, but RC1 focuses on the novelty while RC2 questions the interpretations.",
+      "evidence_quote": "Based on these results, they discussed the implications of serpentinite subduction for the generation of arc magmas with heavy Mg isotope compositions.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1143-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:52.152237+00:00"
+}

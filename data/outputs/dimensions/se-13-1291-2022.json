@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Purpose and Scope Clarification",
+      "description": "RC1 requests clarification on whether the paper focuses on DAS, processing, or interpretation, and suggests explicitly stating the questions addressed.",
+      "evidence_quote": "I recoment that the authors clarify the overall purpose of the paper: Is it a DAS paper, a processing paper, or interpretation paper.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Geothermal Exploration Recommendations",
+      "description": "RC1 suggests the authors provide recommendations for future geothermal exploration sites in similar and different geological settings.",
+      "evidence_quote": "Also, what are recommendations for future sites, both in similar and different geological settings.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Faults and Reservoir Integrity",
+      "description": "RC1 raises concerns about faults in the area and their implications for reservoir integrity and geothermal production risks.",
+      "evidence_quote": "What is known about faults in the area and can you in this paper help to comment on risks for geothermal production?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Synthetic Seismogram Suggestion",
+      "description": "RC2 suggests adding a synthetic seismogram using well logs to enhance the manuscript.",
+      "evidence_quote": "I would suggest also adding a synthetic seismogram using well logs if possible.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Literature Overview Enhancement",
+      "description": "RC2 recommends expanding the literature review to include previous research using DAS in geothermal sites.",
+      "evidence_quote": "More work is needed in the literature overview to describe the previous research using DAS in geothermal sites and their achievements.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Introduction and Objectives Clarity",
+      "description": "Both reviewers emphasize the need for clearer objectives in the introduction, but RC1 focuses on the purpose and questions, while RC2 emphasizes outcomes and claims.",
+      "evidence_quote": "The introduction should contain clear objectives, the claim and main manuscript outcomes.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1291-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:44:33.155932+00:00"
+}

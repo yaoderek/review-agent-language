@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comprehensive Diagenetic History",
+      "description": "RC1 criticizes the lack of a comprehensive debate about the paragenetic diagenetic history of the studied rocks.",
+      "evidence_quote": "The study only covers the mechanism of pore system alteration by fracture-induced diagenesis, but misses a comprehensive debate about the paragenetic diagenetic history.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Discussion Section Improvement",
+      "description": "RC1 emphasizes the need for a more critical discussion in the manuscript's discussion section.",
+      "evidence_quote": "Most of the discussion is a repetition of findings already presented in 'Chapter 4: Results'.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Petrographic-Diagenetic Analysis",
+      "description": "RC2 highlights the lack of a thorough petrographic-diagenetic analysis and paragenetic sequences.",
+      "evidence_quote": "This paper lacks a thorough petrographic-diagenetic analysis, and as such lacks paragenetic sequences through time.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Lithology and Fracture Abundance",
+      "description": "RC2 questions the relationship between lithology and fracture abundance, which is not addressed by RC1.",
+      "evidence_quote": "Does fracture abundance also change based on lithology?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Cement Morphologies and Textures",
+      "description": "RC2 requests detailed information on cement morphologies and textures, which is not mentioned by RC1.",
+      "evidence_quote": "What are the cement morphologies and textures?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Focus on Structural vs. Diagenetic Processes",
+      "description": "Both reviewers note an imbalance in focus, but RC1 emphasizes structural diagenesis while RC2 emphasizes missing diagenetic analysis.",
+      "evidence_quote": "This paper claims to have done a comprehensive structural diagenetic study, but it appears they focused more on the structure and less on the diagenesis.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Role of Fracture-Induced Diagenesis",
+      "description": "Both reviewers discuss fracture-induced diagenesis, but RC1 questions its dominance while RC2 questions its timing and role.",
+      "evidence_quote": "Did fracturing occur throughout diagenesis, e.g. did fracturing stop before the late-stage calcite infilled primary porosity?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-975-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:52:24.651926+00:00"
+}

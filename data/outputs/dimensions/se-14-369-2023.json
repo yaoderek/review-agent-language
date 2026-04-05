@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Model Setup Motivation",
+      "description": "RC1 suggests that the model setup should be better motivated with natural examples and mentions specific parameters that need clarification.",
+      "evidence_quote": "It would be good to motivate the model setup a bit more with the natural example.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Fault Network Shape",
+      "description": "RC2 raises concerns about the hourglass shape of the fault network and requests comments on this feature.",
+      "evidence_quote": "You don\u2019t seem to discuss the hourglass shape of the fault network with a neck in the Weak domain. Any comment on this?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Strain Measurement Clarification",
+      "description": "RC2 requests clarification on the type of strain being measured and its implications for the model.",
+      "evidence_quote": "\"measure strain\", again is this the frictional plastic or total strain?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Model Novelty and Improvement",
+      "description": "Both reviewers acknowledge the novelty of the model, but RC2 emphasizes the improvements from a previous version, while RC1 focuses on the integration with geological observations.",
+      "evidence_quote": "I reviewed an earlier version of this work... and I am pleased to write that this version is substantially improved.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Vertical Exaggeration in Figures",
+      "description": "Both reviewers mention the vertical exaggeration in figures, but RC1 suggests noting the exaggeration in captions, while RC2 discusses its impact on interpreting dip angles.",
+      "evidence_quote": "Because of the strong vertical exaggeration of the sections in Fig 4B) I find it difficult to assess the dip angle of the structures.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-369-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:02.765563+00:00"
+}

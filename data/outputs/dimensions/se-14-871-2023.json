@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Consistency of seismic data analysis",
+      "description": "RC1 raises concerns about the consistency of seismic data analysis across different subareas and methods.",
+      "evidence_quote": "Could you focus on the same area and apply the different seismic data analytic methods for a consistent evaluation?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Clarity of discussion and conclusion",
+      "description": "RC1 suggests rewriting the discussion and shortening the conclusion for clarity and focus on main findings and limitations.",
+      "evidence_quote": "Please rewrite the discussion section... It is also for the conclusion which is too long. Please shorten it.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Explanation of neural network classification",
+      "description": "RC2 suggests extending the explanation of the neural network-based classification with more technical details.",
+      "evidence_quote": "I suggest to extend a bit the explanation of the neural network-based classification.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Critical discussion of seismic attributes",
+      "description": "RC2 commends the critical discussion of seismic attributes and suggests clarifying the nature of seismic attributes versus rock physical properties.",
+      "evidence_quote": "Commendable for me in this manuscript is the critical discussion of seismic attributes as given in the discussion chapter.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Neural network structure and details",
+      "description": "Both reviewers address the neural network used in the study, but RC1 asks for the network structure while RC2 requests more technical details.",
+      "evidence_quote": "For the supervised neural network, what is the network structure used in the study?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-871-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:59:51.758373+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Neglect of Previous Research",
+      "description": "RC1 criticizes the authors for ignoring several decades of research related to provenance and paleoclimatic reconstructions in the area.",
+      "evidence_quote": "The authors ignore several decades of research done in the area related to provenance and paleoclimatic reconstructions.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Inadequate Sample Representation",
+      "description": "RC1 questions the adequacy of using 16 samples to represent complex tectonic and paleoclimatic processes.",
+      "evidence_quote": "I have a very hard time understand the purpose of this contribution and the authors ignore several decades of research.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Lack of Geological Complexity Discussion",
+      "description": "RC1 points out the lack of discussion on the geological complexity and previous findings about provenance.",
+      "evidence_quote": "The geological complexity is not discussed and they don\u2019t compare the results to those published in the past about provenance.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Sample Type Clarification",
+      "description": "RC2 requests clarification on the distribution of mudstones in relation to sandstones.",
+      "evidence_quote": "The distribution of mudstones in relation to sandstones needs to be added by the authors.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Figure and Terminology Adjustments",
+      "description": "RC2 suggests adjustments to figures and terminology for clarity and international understanding.",
+      "evidence_quote": "Fig. 8 needs to add a legend, Fig. 11 needs to be adjusted.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Provenance Analysis",
+      "description": "Both reviewers discuss provenance analysis, but RC1 questions its novelty and comparison to past work, while RC2 finds the results credible.",
+      "evidence_quote": "RC1: What is the novelty and how do these results compare to what has been speculated for the area before? RC2: The manuscript has a reasonable content setting and credible results.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Discussion of Paleoclimate",
+      "description": "RC1 criticizes the minimal discussion on paleoclimate, while RC2 does not mention this as a concern.",
+      "evidence_quote": "RC1: Very minimal discussion on paleoclimate in general for the entire region.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1031-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:51:41.950301+00:00"
+}

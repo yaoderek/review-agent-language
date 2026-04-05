@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Quality of Geological Model",
+      "description": "RC1 raises concerns about the robustness of the geological model and its ability to correct errors in the reference model.",
+      "evidence_quote": "The quality of the geological model is a critical aspect of the framework presented in the manuscript.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Definition of Rock Unit",
+      "description": "RC1 requests clarification on the definition of 'rock unit' and its implications for the framework.",
+      "evidence_quote": "Further clarifications regarding the definition of rock unit are required to enhance the understanding of the framework.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Impact of Density Values",
+      "description": "RC1 discusses the impact of assigned density values on model recovery and suggests including numerical results.",
+      "evidence_quote": "It would be valuable to include numerical results reflecting the impact of the assigned density values.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Starting Model Dependency",
+      "description": "RC2 suggests a detailed analysis of how the method depends on the starting model.",
+      "evidence_quote": "A more detailed analysis on how the proposed method depends on the starting model would be insightful.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Measurement Error and Data Weights",
+      "description": "RC2 emphasizes the importance of addressing measurement error and data weights in the inversion process.",
+      "evidence_quote": "The very important topic of measurement error and data weights during the inversion should deserve more attention.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Contextual Literature Discussion",
+      "description": "RC2 suggests discussing existing literature with similar motivations to provide context for the presented method.",
+      "evidence_quote": "Putting these into context is in my view much more valuable for the readers.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Uncertainty Quantification",
+      "description": "Both reviewers address uncertainty quantification, but RC1 suggests experimental results while RC2 focuses on noise and data error estimates.",
+      "evidence_quote": "Have you done any experimental results regarding uncertainty quantification? I would suggest mentioning UQ in Discussion.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-63-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:55.331952+00:00"
+}

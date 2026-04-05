@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Poroelasticity Discussion",
+      "description": "RC1 suggests that poroelasticity deserves wider discussion as it may be key to understanding induced seismicity.",
+      "evidence_quote": "Infact I think poroelasticity deserves wider discussion here and elsewhere because it may be the key to understanding the unpredictability of induced seismicity.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Slip Tendency Explanation",
+      "description": "RC1 requests a more detailed explanation of the difference between slip tendency and friction coefficient.",
+      "evidence_quote": "I would find it useful if this point could be explained in slightly more detail.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geological Data Integration",
+      "description": "RC2 criticizes the paper for poorly integrating geological data with statistical analysis.",
+      "evidence_quote": "However, the geological data seems to be, in my opinion, poorly exposed here and the statistics are sometimes completely detached from the geological data...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Methodology Testing and Verification",
+      "description": "RC2 emphasizes the need for testing and verifying the new methodology in well-constrained areas.",
+      "evidence_quote": "As far as I can see the methodology is new and for this it must be tested and verified yet.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Sensitivity Analysis",
+      "description": "RC2 suggests organizing a sensitivity analysis of the involved parameters to facilitate understanding.",
+      "evidence_quote": "Try to organize a sort of sensitivity analysis of the involved parameters in a more structured and ordered way...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodological Clarity",
+      "description": "RC1 finds the method well explained, while RC2 finds it confusing and suggests simplification.",
+      "evidence_quote": "RC1: ...carefully explained, thoughtful. RC2: ...making this paper quite difficult to be read...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Case Study Evaluation",
+      "description": "RC1 suggests cutting one case study for brevity, while RC2 criticizes the lack of constraint in the case studies.",
+      "evidence_quote": "RC1: ...consider cutting one of the two synthetic case studies. RC2: ...the two cases are not very well constrained...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-15-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:45:47.425495+00:00"
+}

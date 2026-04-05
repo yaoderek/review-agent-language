@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Bromide impurity content discussion",
+      "description": "RC1 criticizes the inclusion of a discussion on Bromide impurity content due to lack of supporting data.",
+      "evidence_quote": "The Bromide impurity content discussion is redundant as no Br content data from this study or earlier studies is indicated.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Quantitative dataset omission",
+      "description": "RC1 notes the omission of quantitative datasets, particularly grain sizes, from the discussion and results sections.",
+      "evidence_quote": "The quantitative datasets - grain sizes presented in Figure 7 are completely omitted in the description (Results section).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Dynamic recrystallization clarification",
+      "description": "RC2 requests clarification on the role of dynamic recrystallization in the matrix and its implications for deformation mechanisms.",
+      "evidence_quote": "I propose that the authors are more clear on the observations regarding rex in the matrix.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of grain size",
+      "description": "Both reviewers discuss the role of grain size, but RC1 focuses on its omission in the results, while RC2 emphasizes its importance in interpreting deformation mechanisms.",
+      "evidence_quote": "The main message, the role of grain size, comes across well.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-271-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:43.423061+00:00"
+}

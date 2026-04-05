@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Clarification of Mathematical Definitions",
+      "description": "RC1 requests detailed mathematical definitions and assumptions for various parameters and equations used in the study.",
+      "evidence_quote": "Can you define mathematically how you define the initial state based on your main equations?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Explanation of Observed Anomalies",
+      "description": "RC1 asks for a more quantitative explanation of how the model explains observed temperature anomalies.",
+      "evidence_quote": "Can you state something certain about what is needed for such explanation?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Fluid Density Law Specification",
+      "description": "RC2 emphasizes the need to specify the fluid density law used in the numerical model.",
+      "evidence_quote": "The chosen fluid density law must be specified.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Basal Thermal Condition Justification",
+      "description": "RC2 questions the choice of basal heat flux and suggests discussing its implications.",
+      "evidence_quote": "This choice of 0.1 W/m2 must be discussed.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Use of Peclet Number",
+      "description": "Both reviewers discuss the Peclet number, but RC1 requests a definition while RC2 questions its application depth.",
+      "evidence_quote": "What does mean 'median Peclet number'? At what depth is the Peclet number estimated?",
+      "reviewer": "both"
+    },
+    {
+      "label": "Rayleigh Number Definition",
+      "description": "Both reviewers mention the Rayleigh number, but RC1 asks for its definition and importance, while RC2 asks for its expression related to fault geometry.",
+      "evidence_quote": "It would be interesting to detail how the critical Rayleigh number is expressed as a function of the fault geometry.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-293-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:44.536094+00:00"
+}

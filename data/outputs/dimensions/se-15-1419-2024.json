@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Data Pre-processing and Processing Details",
+      "description": "RC1 emphasizes the need for more detailed information on the pre-processing and processing of potential field data.",
+      "evidence_quote": "The data and methods chapter is not yet well elaborated and needs substantially more details about the actual pre-processing and processing of the potential field data.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Magnetic Anomalies Source",
+      "description": "RC1 questions the assumption that only the lower crust is considered as a source for magnetic anomalies.",
+      "evidence_quote": "I wonder a bit that only the lower crust is considered as a source for magnetic anomalies.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Discussion on Metamorphic Processes",
+      "description": "RC1 finds the discussion on metamorphic processes unconvincing and suggests improvements.",
+      "evidence_quote": "In my opinion, you are not yet convincing in the discussion about the metamorphic processes.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Terminology Clarification",
+      "description": "RC2 requests clarification on specific terminologies used in the manuscript.",
+      "evidence_quote": "For me it\u00e2\u0080\u0099s not clear what are the \u00e2\u0080\u009csources\u00e2\u0080\u009d, and how they can change.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Schematic Figures for Processes",
+      "description": "RC2 suggests adding schematic figures to better illustrate potential processes discussed in the manuscript.",
+      "evidence_quote": "Can you provide a schematic figure of these potential TNDR-B processes?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Modeling and Inversion Techniques",
+      "description": "Both reviewers discuss the modeling and inversion techniques, but RC1 questions the constraints and assumptions, while RC2 finds them consistent.",
+      "evidence_quote": "For your modelling and inversion, you only allow changes to values within one standard deviation. Is that meaningful at all?",
+      "reviewer": "both"
+    },
+    {
+      "label": "Interpretation of Results",
+      "description": "Both reviewers address the interpretation of results, but RC1 questions specific interpretations, while RC2 finds them generally consistent.",
+      "evidence_quote": "Regarding your results, why TNDR 3 and TNDR5 are that different?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1419-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:04:35.210052+00:00"
+}

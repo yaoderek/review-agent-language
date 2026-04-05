@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Scientific Motivation Clarity",
+      "description": "RC1 emphasizes the need for a clearer explanation of the scientific motivation and importance of the study in the introduction.",
+      "evidence_quote": "Why is it necessary to learn this M6.0 earthquake sequence? How does it imply to the occurrence of great earthquakes in this area?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Seismic Cycle Stage Importance",
+      "description": "RC1 questions the importance of the earthquake sequence being in a fault zone early in its seismic cycle and how it differs from other moderate magnitude earthquakes.",
+      "evidence_quote": "Both the title and the conclusion emphasize that this earthquake sequence is in a fault zone early in its seismic cycle. why it is important?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Significance of Seismicity Increase",
+      "description": "RC2 questions the significance of the observed increase in background seismicity on the Karadere fault and whether it could be aftershocks of the 1999 sequence.",
+      "evidence_quote": "I believe that the total number of events is too small to consider this increase significant.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Fault Zone Seismic Cycle Clarification",
+      "description": "RC2 seeks clarification on the concept of a 'fault zone early in its seismic cycle' and its implications for the 2022 events.",
+      "evidence_quote": "I am little bit confused by the title and by all the time the authors refer to a 'fault zone early in its seismic cycle'.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Introduction Motivation",
+      "description": "Both reviewers note the lack of motivation in the introduction, but RC1 focuses on the need for a clear scientific question, while RC2 emphasizes the importance of highlighting the fault segment that did not rupture in 1999.",
+      "evidence_quote": "I think that the authors should emphasize a little bit more the importance of this work in the Intro.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1103-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:54:05.409481+00:00"
+}

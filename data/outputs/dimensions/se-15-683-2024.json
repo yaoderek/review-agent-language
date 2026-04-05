@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Methodology Clarity",
+      "description": "RC1 emphasizes the need for a clear methodology section to explain how interpretations of basement and mantle types were derived.",
+      "evidence_quote": "Given that the present contribution aims to provide a coherent synthesis, the best may be to use one and the same methodology to do all the interpretations.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Non-uniqueness of Velocity Models",
+      "description": "RC1 highlights the issue of non-unique solutions in velocity models and suggests discussing this aspect further.",
+      "evidence_quote": "Velocity models do not bear only one solution with respect to the petrological nature of the rocks.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Role of Lithospheric Inheritance",
+      "description": "RC2 suggests considering the role of lithospheric mantle evolution and inheritance in the study.",
+      "evidence_quote": "I also suggest to consider the role of inheritance in its broader sense, that is considering the lithosphere mantle evolution.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Geological Mapping Consistency",
+      "description": "RC2 points out inconsistencies in geological mapping, particularly regarding terranes and cratons.",
+      "evidence_quote": "I note that there are several inconsistencies and relationships regarding the boundary between terranes/cratons.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of Seismic Data",
+      "description": "Both reviewers discuss the interpretation of seismic data, but RC1 focuses on methodological clarity while RC2 emphasizes the presentation of results and geological context.",
+      "evidence_quote": "It is not clear how each of these 'basement type' and 'mantle type' domains is defined. (RC1) / I have other comments on the way RWAR results are presented. (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of Figures and Data Presentation",
+      "description": "Both reviewers comment on figures, but RC1 is concerned with methodological consistency, while RC2 focuses on geological accuracy and clarity.",
+      "evidence_quote": "It is convenient to have all the velocity models... (RC1) / Regarding Figure 8 which synthesises geometries... (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-683-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:26:35.530660+00:00"
+}

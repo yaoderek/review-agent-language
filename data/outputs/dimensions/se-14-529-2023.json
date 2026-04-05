@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Reliability of strong motion sensors",
+      "description": "RC1 highlights the reliability of using strong motion sensors for monitoring local deformation, which is not addressed by RC2.",
+      "evidence_quote": "They demonstrated the reliability of utilizing strong motion sensors for monitoring local deformation.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Methodology transparency",
+      "description": "RC2 emphasizes the transparency of the methodology and assumptions used in the study, which is not mentioned by RC1.",
+      "evidence_quote": "The authors are transparent with their methodology and assumptions...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Use of previous observations",
+      "description": "RC2 notes the authors' use of previous observations to create site-specific sensitivity kernels, a point not raised by RC1.",
+      "evidence_quote": "...build on the wealth of previous observations (e.g., of shallow 1-D velocity structure to create site-specific sensitivity kernels)...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Presentation and clarity",
+      "description": "Both reviewers comment on the presentation and clarity of the paper, but RC1 finds it clear and well-organized, while RC2 suggests improvements in figure presentation.",
+      "evidence_quote": "In general, the graphs are clear and well-organized...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-529-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:56:41.697415+00:00"
+}

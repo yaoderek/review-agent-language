@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Correlation Methodology",
+      "description": "RC1 questions the choice of correlation coefficients and the impact of uncertainty on these correlations.",
+      "evidence_quote": "What is the reason to use Pearson and Spearman correlation coefficients for the comparisons between healing rate/friction/cohesion and the qualitative properties?",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Implications for Fault Models",
+      "description": "RC1 suggests expanding the discussion on the broader applicability of findings to various fault models.",
+      "evidence_quote": "The authors introduce potential implications in the introduction that could be addressed in the discussion section to further emphasize the impact of the findings on a range of analogue models.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Material Testing Clarification",
+      "description": "RC2 emphasizes the need for clarity on which materials were tested and which data were reanalyzed.",
+      "evidence_quote": "Does this mean that data from the other papers cited in this table were not considered in this study?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodology Clarity",
+      "description": "Both reviewers note the need for clarity in the methodology, but RC1 focuses on the correlation methods while RC2 emphasizes the testing and data sources.",
+      "evidence_quote": "The paper is not clear about whether new tests were performed for this study or results from previous studies were used.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Discussion on Healing Impact",
+      "description": "Both reviewers suggest expanding the discussion on healing impact, but RC1 provides specific examples while RC2 focuses on general importance.",
+      "evidence_quote": "The introduction section mentions the impact of healing time on the repeatability of the experiments, which is a crucial aspect for modellers working with analog materials.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-311-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:57.440717+00:00"
+}

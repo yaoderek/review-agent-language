@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Closure Depth Calculation",
+      "description": "RC1 raises concerns about the unclear calculation of closure depths and their impact on erosion rate modeling.",
+      "evidence_quote": "In the text it not very clear how closure depth is calculated line 237).",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Along-Strike Variation",
+      "description": "RC1 notes the lack of discussion on along-strike variation in regional data sets, which is interpreted as a tectonic control.",
+      "evidence_quote": "In the manuscript this along strike variation is never discussed, although has been interpreted in literature as a first-order tectonic control.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geothermal Gradient Assumptions",
+      "description": "RC2 questions the assumption of a uniform initial geothermal gradient across different tectonic settings.",
+      "evidence_quote": "They have adopted the same initial geothermal gradient for samples located in the frontal and in the rear part of the orogen.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Monotonic Cooling Histories",
+      "description": "RC2 is concerned about the assumptions regarding monotonic cooling histories and their impact on results.",
+      "evidence_quote": "The authors should better describe the strategy they have adopted to check that their results are not compromised by cooling histories that are not monotonical.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Strike-Slip Component",
+      "description": "RC2 highlights the omission of a major strike-slip component in the model, which could affect results.",
+      "evidence_quote": "The evolution of the Northern Apennines in the past 10 Ma includes a major strike-slip component that was not considered by the authors.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Erosion Rate Modeling",
+      "description": "Both reviewers discuss erosion rate modeling but differ in their focus; RC1 on closure depth impact, RC2 on assumptions like uniform erosion initiation.",
+      "evidence_quote": "The change in trajectory in the retrowedge seems the first order raison to explain a decrease in erosion rate with time. (RC1) / Their model assumes that erosion initiated over the entire region at 10 Ma. (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Data Integration and Implications",
+      "description": "Both reviewers address data integration but differ in emphasis; RC1 praises the data quality, RC2 questions the implications of new detrital data.",
+      "evidence_quote": "The new data are of high quality. (RC1) / It is not clear to me what are the main implications revealed by this new detrital data set. (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-347-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:47:02.806710+00:00"
+}

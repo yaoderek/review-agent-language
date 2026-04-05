@@ -1,0 +1,46 @@
+{
+  "dimensions_rc1_only": [],
+  "dimensions_rc2_only": [
+    {
+      "label": "Cross-cutting relationships",
+      "description": "RC2 emphasizes the need for a more detailed and convincing presentation of cross-cutting relationships among lineaments, suggesting the use of high-resolution DTM images.",
+      "evidence_quote": "more detailed and more convincing presentation of cross-cutting relationships of lineaments, preferentially with high-resolution DTM pictures",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Structural field measurements",
+      "description": "RC2 highlights the need for a better introduction and presentation of structural field measurements, including stereoplots showing strike orientations, dip values, and kinematic data.",
+      "evidence_quote": "better introduction and presentation of the structural field measurements (a stereoplot showing both strike orientations and dip values, as well as lineation and kinematic data is a minimum)",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Systematic K-Ar results presentation",
+      "description": "RC2 calls for a more systematic presentation and interpretation of K-Ar results on a sample-by-sample basis.",
+      "evidence_quote": "a more systematic presentation and interpretation of the K-Ar results sample for sample",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Interpretation of brittle tectonic evolution",
+      "description": "RC2 suggests an interpretation of the brittle tectonic evolution considering dip values and the orientation of lineations and kinematic indicators.",
+      "evidence_quote": "An interpretation of the brittle tectonic evolution taking into account the dip-values of your features and the orientation of lineations and kinematic indicators",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Text clarity and conciseness",
+      "description": "Both reviewers comment on the need to streamline the text, but RC1 focuses on verbosity and abstract length, while RC2 emphasizes removing repetitions and ensuring paragraphs are appropriately categorized.",
+      "evidence_quote": "The manuscript's sentences are excessively verbose, making it challenging to follow.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Abstract content",
+      "description": "RC1 criticizes the abstract for being too long and resembling an introduction, while RC2 suggests shortening the introduction and removing superfluous parts.",
+      "evidence_quote": "The abstract is lengthy and resembles an introduction rather than summarising the study's quantitative results.",
+      "reviewer": "RC1"
+    }
+  ],
+  "paper_id": "se-15-589-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:45.090386+00:00"
+}

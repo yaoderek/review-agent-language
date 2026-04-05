@@ -1,0 +1,21 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Order of Information Presentation",
+      "description": "RC1 raises concerns about the order of information, suggesting that some results read like methods and some results read like conclusions.",
+      "evidence_quote": "At numerous points, information was provided, but out of the order the reader might expect.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Repetition of Information",
+      "description": "RC1 notes that repetition of information might cause readers to skip sections and miss important pieces of information.",
+      "evidence_quote": "The repetition of information might cause a reader to skip sections and miss important pieces of information.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [],
+  "dimensions_both_different": [],
+  "paper_id": "se-13-301-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:46:32.446073+00:00"
+}

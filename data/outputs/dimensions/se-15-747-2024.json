@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Model Testing Adequacy",
+      "description": "RC1 questions the adequacy of the synthetic model tests and suggests additional tests for anomalies not included.",
+      "evidence_quote": "For example, in Fig 5 in the sections b, f and j there are anomalies that you do not use in your tests.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Discussion Section Development",
+      "description": "RC1 suggests that the discussion section is underdeveloped and lacks comparisons with other rifts and discussion on fluids.",
+      "evidence_quote": "The discussion section could be further developed. In my opinion there are two missing discussions.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Fluid Migration Impact",
+      "description": "RC2 emphasizes the need for a rigorous analysis of fluid migration's impact on rift propagation.",
+      "evidence_quote": "I think a rigorous analysis on the impact of fluid migration in assisting the linkage enhances the impact of their study.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Seismicity and Fault Distribution",
+      "description": "RC2 discusses the importance of analyzing seismicity distribution and fault penetration for understanding rift propagation.",
+      "evidence_quote": "This hypothesis has to be tested by looking at the swarm activity... of the earthquakes.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Fluid Influence on Rift Propagation",
+      "description": "Both reviewers discuss fluid influence, but RC1 focuses on missing discussion, while RC2 emphasizes testing the hypothesis.",
+      "evidence_quote": "Can you comment on this with your new results? Does it bring another hypothesis for rift propagation?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-747-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:26:54.109223+00:00"
+}

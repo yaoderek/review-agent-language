@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Reproducibility of Method",
+      "description": "RC1 emphasizes the need for detailed descriptions to ensure reproducibility of the study's methods and results.",
+      "evidence_quote": "The goal of our work in peer-review research is reproducibility. There should enough detail should be provided so one could reproduce the results.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Validation of GRMB Dataset",
+      "description": "RC1 questions the lack of detailed description and validation of the GRMB dataset used for manuscript validation.",
+      "evidence_quote": "Without a detailed description of GRMB and its validation the reader doesn\u2019t know the fidelity of that data set.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Topological Configuration of Magnetopause",
+      "description": "RC2 suggests including a description of the magnetopause's topology to aid understanding of the study's results.",
+      "evidence_quote": "A short description in the introduction of the topology of the actual magnetopause would make the following results easier to understand.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Explanation of Methodology",
+      "description": "RC2 requests a clearer explanation of the methodology, including the machine learning approach and its metrics.",
+      "evidence_quote": "This reviewer recommends adding a short description of what input the MPC identification method takes, what it outputs, and what the precision score and crossing probability mean.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Use of Acronyms",
+      "description": "Both reviewers comment on the use of acronyms, but RC1 suggests reducing them for readability, while RC2 focuses on replacing them with regular words.",
+      "evidence_quote": "The following comment is not a requirement for publication, but as a suggestion for readability and interpretation it is recommended to use fewer acronyms.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Comparison with Shue Model",
+      "description": "Both reviewers discuss the comparison with the Shue model, but RC1 focuses on the confusion caused by variable definitions, while RC2 questions the transformation to standoff distance.",
+      "evidence_quote": "Throughout the manuscript, the comparisons between the Shue model and the observed MPCs are done in terms of the magnetopause standoff distance R0.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1087-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:02:47.059061+00:00"
+}

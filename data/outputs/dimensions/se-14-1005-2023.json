@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Non-uniqueness in fracture analysis",
+      "description": "RC1 emphasizes the non-uniqueness problem in fracture analysis, which complicates the interpretation of structural history from outcrop fractures.",
+      "evidence_quote": "The non-uniqueness problem of fracture analysis should be mentioned.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Equifinality in fracture formation",
+      "description": "RC1 discusses equifinality, where different processes can lead to similar fracture patterns, complicating the determination of fracture origins.",
+      "evidence_quote": "This is issue of equifinality and the research directions needed to overcome it is described in a recent review.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Petrology and microstructure omission",
+      "description": "RC1 notes the absence of petrology or microstructure analysis in the study, which could provide insights into fracture formation.",
+      "evidence_quote": "So, no petrology or microstructure of fractures? Seems like a gap in the analysis protocol.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Impact of vegetation and erosion",
+      "description": "RC2 highlights the need to address how vegetation cover and erosion might affect the interpretation of fracture patterns.",
+      "evidence_quote": "I suggest including an early cautionary note in the manuscript addressing the limitations posed by vegetation cover and erosion.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Hinge trace mapping methodology",
+      "description": "RC2 requests clarification on the methodology used for mapping the hinge trace, such as the use of 3D curvature maps.",
+      "evidence_quote": "It would be beneficial for the authors to elaborate on how the hinge trace was mapped.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Scaling terminology and implications",
+      "description": "Both reviewers discuss scaling, but RC1 questions the clarity and implications of the term, while RC2 focuses on the resolution and scale of datasets.",
+      "evidence_quote": "The use of the \u00e2\u0080\u0098scaling\u00e2\u0080\u0099 terminology needs some clarification.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Fracture intensity and orientation analysis",
+      "description": "Both reviewers address fracture intensity and orientation, but RC1 questions the assumptions about fold-related variability, while RC2 seeks clarity on data handling and orientation analysis.",
+      "evidence_quote": "Intensity variations and 1d and 2D clustering can occur in the absence of folding.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1005-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:52:03.909475+00:00"
+}

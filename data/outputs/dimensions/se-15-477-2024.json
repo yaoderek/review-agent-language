@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Importance of Contribution",
+      "description": "RC1 questions the significance of the paper's contribution to the discussion on the structure of highly extended margins.",
+      "evidence_quote": "Most importantly, you need to describe why this is an important (or at least useful) contribution to the discussion on the structure of highly extended margins.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Seismic Data Integration",
+      "description": "RC1 emphasizes the need for more seismic data to ground the computer modeling results.",
+      "evidence_quote": "In my opinion, there isn't enough actual seismic in this paper. It's almost all computer output, with nothing to tie it to.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Model Simplification and Assumptions",
+      "description": "RC2 discusses the omission of sedimentation in the model and suggests addressing this simplification.",
+      "evidence_quote": "I think this simplification of the model should be addressed.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Fault Angle Variations",
+      "description": "RC2 suggests exploring the effects of different starting fault angles, including lower angles, on the model outcomes.",
+      "evidence_quote": "I think it would be interesting to look at normal faults with lower starting angles (20-30 degrees) as well.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Use of Seismic Data",
+      "description": "Both reviewers mention the use of seismic data, but RC1 focuses on the lack of seismic data, while RC2 suggests adding a regional seismic line for clarity.",
+      "evidence_quote": "While Fig. 1 is a useful summary, it would be good to have at least one regional seismic line that illustrates the full regional picture of what you are modelling.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-477-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:07:15.878154+00:00"
+}

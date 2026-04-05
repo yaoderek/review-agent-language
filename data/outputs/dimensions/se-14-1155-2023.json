@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Parameter Independence",
+      "description": "RC1 questions the independence of temperature at Moho and heat production in the crust, suggesting they should be treated as dependent parameters.",
+      "evidence_quote": "The authors systematically tested variations in temperature at moho and heat production in the crust, but I think the two types of parameters are not independent.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Title Appropriateness",
+      "description": "RC2 suggests that the manuscript title is misleading and recommends a change to better reflect the study's focus on 2D modeling.",
+      "evidence_quote": "My only main point is that the current title of the manuscript...is somewhat misleading, as one might expect full 3D modelling rather than 2D exploration.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "3D Geometry Consideration",
+      "description": "RC2 suggests considering the role of 3D geometry of the subducting plate in the study.",
+      "evidence_quote": "See also the role of the geometry of the subducting plate, which may be curved in 3D.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Discussion of Slab Break-off",
+      "description": "Both reviewers discuss slab break-off, but RC1 suggests adding more discussion on factors controlling it, while RC2 is satisfied with a discussion without additional experiments.",
+      "evidence_quote": "I suggest the authors to add some discussions about the factors controlling slab break off, comparing with previous studies.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Parameter Effects on Slab Break-off",
+      "description": "Both reviewers mention the effects of parameters like oceanic plate age and convergence velocity on slab break-off, but RC1 suggests more discussion, while RC2 finds the current discussion sufficient.",
+      "evidence_quote": "As for the effects of other parameters...I do not think additional experiments are necessary \u00e2\u0080\u0093 a proper discussion with references to previous studies would suffice.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1155-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:53:17.797989+00:00"
+}

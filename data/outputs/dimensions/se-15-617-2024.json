@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Novelty of TPW impact",
+      "description": "RC1 highlights the novel contribution of the study in showing that TPW should be considered when determining CMB heat flux variations.",
+      "evidence_quote": "I believe it to be a novel contribution and have a few minor comments that only help to add clarity for the reader.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Potential for high-frequency excursions",
+      "description": "RC1 notes that TPW can potentially explain high-frequency excursions in the paleomagnetic record.",
+      "evidence_quote": "TPW provides faster variation than would be expected from the convecting mantle alone and can thus potentially explain high frequency excursions in the paleomagnetic record.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geoid computation discrepancies",
+      "description": "RC2 is concerned about the discrepancies in geoid results and their differences from the real Earth, suggesting potential errors in computations.",
+      "evidence_quote": "My main problem is that the geoid results shown are very different from the real Earth, and also very different from each other.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Lack of method clarity",
+      "description": "RC2 emphasizes the need for better description of methods, particularly regarding rheological models and boundary conditions.",
+      "evidence_quote": "The methods would also have to be better described. It may be possible to extract these from the literature given, but at least some essentials need to be discussed.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Correlation with continents",
+      "description": "RC2 questions the strong correlation between geoid and continents in one model, which is not observed in reality.",
+      "evidence_quote": "Regarding results, why the geoid in case MC has such high amplitude and is such strongly correlated with continents?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Realism of mantle convection models",
+      "description": "Both reviewers address the realism of the mantle convection models, but RC1 acknowledges the limitations while RC2 questions the validity due to discrepancies.",
+      "evidence_quote": "While there are shortcomings in whether the mantle convection models reflect a realistic Earth given their large geoid misfit -- which the authors both acknowledge...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Impact of TPW on CMB heat flux",
+      "description": "Both reviewers discuss the impact of TPW on CMB heat flux, but RC1 sees it as a novel insight, while RC2 finds it obvious and questions the paper's contribution.",
+      "evidence_quote": "What I am not convinced of is that this paper is a useful contribution to the literature. This is perhaps because to me the impact of TPW on heat flux patterns at the CMB is obvious...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-617-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:15.324230+00:00"
+}

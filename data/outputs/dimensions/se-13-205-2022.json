@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Fragmentation of Manuscript",
+      "description": "RC1 criticizes the manuscript for being highly fragmented and lacking a unified scientific story.",
+      "evidence_quote": "The manuscript is highly fragmented, and the unified scientific overall story and implication are quite weak for the journal publication.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Inconsistent Explanations",
+      "description": "RC1 points out that there are inconsistent explanations at different scales that are hard to understand quantitatively.",
+      "evidence_quote": "There are lots of inconsistent explanations with different scales that are hard to understand quantitatively.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Integration of Data Types",
+      "description": "RC2 appreciates the integration of surface field data with hypocentres at depth as a valuable approach to solving seismotectonic problems.",
+      "evidence_quote": "The idea of join surface field data with hypocentres at depth is of great interest in solving seismotectonic problems.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Manuscript Organization",
+      "description": "Both reviewers suggest reorganization but RC1 focuses on making the manuscript more concise, while RC2 emphasizes separating literature from new results and interpretations.",
+      "evidence_quote": "RC1: ...make the revised manuscript more concise, focused, and scientifically significant. RC2: ...separate literature data from new results, and the latter from interpretation.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-205-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:45:37.252776+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Rheological behavior critique",
+      "description": "RC1 questions the assumption of a time-independent rheological behavior for sand and microbeads, citing studies that propose different behaviors.",
+      "evidence_quote": "However, this statement has been questioned long ago by two works, those of Lhornamm et al. 2003 and Adam et al. 2005 that propose behaviours that depart from the typically adscribed to coulomb materials.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Comparison with natural case studies",
+      "description": "RC1 critiques the choice of natural case studies used for comparison, suggesting alternative references that better suit the modeling.",
+      "evidence_quote": "Inverted and transported half-grabens are better outcropping in the French Western Alps. I have provided additional references that could suit better to your work.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Analytical expectation appreciation",
+      "description": "RC2 appreciates the section on analytical expectations, highlighting its clarity and contribution to understanding the modeling intents and results.",
+      "evidence_quote": "I particularly appreciated the presence of section 3- \u00e2\u0080\u009cAnalytical expectation\u00e2\u0080\u009d, that makes clear which are the intents of the modelling and the expected results.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Illustration of extensional stages",
+      "description": "Both reviewers comment on the need for illustrations of extensional stages, but RC1 emphasizes the need for raw model images, while RC2 suggests including extensional stages in specific figures.",
+      "evidence_quote": "I also miss the results of the extensional phases, along with their differential and cummulative strains overlapped.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-213-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:18.836267+00:00"
+}

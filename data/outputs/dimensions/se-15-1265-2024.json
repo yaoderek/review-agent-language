@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "clarity of figures",
+      "description": "RC1 comments on the clarity and aesthetic quality of the figures, suggesting potential improvements.",
+      "evidence_quote": "The figures are clear (and look nice!).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "differentiation of crust types",
+      "description": "RC2 emphasizes the need for clear differentiation between oceanic and continental crust in the study.",
+      "evidence_quote": "Throughout the study there is no clear differentiation of basement and no discrimination between oceanic and continental crust.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "SDR formation discussion",
+      "description": "RC2 requests a more comprehensive discussion on SDR formation and its implications for margin interpretation.",
+      "evidence_quote": "I also think more coverage of SDR formation could be included.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "backstripping methodology",
+      "description": "RC2 questions the compatibility of backstripping results with SDR emplacement and suggests a discussion on its appropriateness.",
+      "evidence_quote": "Current SDRs models invoke emplacement at sealevel; the backstripping suggests significant water depth when backstripped.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "sediment supply and paleogeography",
+      "description": "RC2 highlights the lack of discussion on sediment supply and paleogeography in relation to margin control.",
+      "evidence_quote": "In addition there is no discussion of the role of paleogeography and sediment supply.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "novelty and significance",
+      "description": "Both reviewers acknowledge the novelty and significance of the manuscript but with different emphases on its implications.",
+      "evidence_quote": "Overall, the manuscript is novel, of clear scientific significance, useful for the community and well argued.",
+      "reviewer": "both"
+    },
+    {
+      "label": "methodological precision",
+      "description": "Both reviewers discuss the need for methodological precision, but RC2 provides more specific critiques on crustal characterization.",
+      "evidence_quote": "Some precisions seem to be needed for some methods.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1265-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:02:52.775837+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Validity of Study Design",
+      "description": "RC1 questions the validity of the study design due to the lack of baseline data and inappropriate control comparisons.",
+      "evidence_quote": "The design of the study is not valid as the authors compare different approaches with a 'control' (unaltered natural vegetation)...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Appropriateness of References",
+      "description": "RC1 criticizes the choice of references, stating they are random and not relevant to the study's context.",
+      "evidence_quote": "The choice of references seems completely random (see details below for the Introduction).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Depth of Discussion",
+      "description": "RC2 suggests that the discussion on the relationship between soil properties and plant diversity lacks depth.",
+      "evidence_quote": "The 'Discussion: 4.3 Coupling relationship between plant diversity and soil properties' lack of depth...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Language and Grammar",
+      "description": "Both reviewers note issues with language and grammar, but RC1 finds it severely impacts comprehension, while RC2 notes it as a minor issue.",
+      "evidence_quote": "The quality of the English is not sufficient... the meaning of sentences is several times hard to understand.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Detail in Methods Description",
+      "description": "Both reviewers agree that the methods section lacks detail, but RC1 emphasizes the need for more references and precision.",
+      "evidence_quote": "The applied methods need to be described in more details, more references (and fitting ones) are needed.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-305-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:06:37.069381+00:00"
+}

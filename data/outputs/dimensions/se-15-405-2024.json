@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Manuscript Structure",
+      "description": "RC1 suggests restructuring the manuscript to include more figures from the appendix in the main body to aid reader comprehension.",
+      "evidence_quote": "Please add several of them in the main body of the manuscript and not only the many maps with outcrop locations.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Initial Assumptions and Justifications",
+      "description": "RC2 emphasizes the need for better description and justification of initial assumptions and interpretations.",
+      "evidence_quote": "Authors should better describe their initial assumption and improve the description and interpretation, which are now quite poorly justified or vague.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Lahar Deposit Textures",
+      "description": "RC2 criticizes the poor description of lahar deposit textures and suggests adding figures to illustrate the main facies.",
+      "evidence_quote": "Lahar deposit textures are poorly described, please add a figure illustrating the main facies here described.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Componentry and Stratigraphic Relationships",
+      "description": "RC2 requests a better description of the componentry of eruptions and how they were used to discriminate syn-eruptive lahars.",
+      "evidence_quote": "Authors should better describe the componentry of both Pollena and 1631 eruptions, their differences, and how they were used to discriminate syn-eruptive lahars.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Lahar Volume Estimation",
+      "description": "RC2 questions how lahar volumes are estimated and suggests including more detailed information on distribution maps.",
+      "evidence_quote": "Authors should better explain how the lahar volume is here estimated as the map distribution only shows their outcrops.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Terminology Definition",
+      "description": "Both reviewers address the need for clearer definitions of terms like syn- and post-eruptive lahars, but RC2 provides a more detailed critique and suggestions.",
+      "evidence_quote": "I consider that authors should better define the terminology here used, especially for syn- post and inter-eruptive lahar.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-405-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:06:37.140235+00:00"
+}

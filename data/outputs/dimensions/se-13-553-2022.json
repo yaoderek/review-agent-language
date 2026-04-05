@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Clarity of Data Presentation",
+      "description": "RC1 emphasizes the need for clearer distinction between new and existing data and suggests restructuring sections for better clarity.",
+      "evidence_quote": "It is not clear what are the new and the already available data/information.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Use of Figures",
+      "description": "RC1 points out that some figures are not adequately discussed in the text, potentially misleading their relevance.",
+      "evidence_quote": "The data presented in some figures (e.g., Fig. 11b-c) are barely discussed in the main text.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Detailed Methodological Explanation",
+      "description": "RC1 requests more detailed explanations of the methodologies used, particularly in dating techniques.",
+      "evidence_quote": "An eventual, detailed and more technical description of the dating techniques could be provided.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Stratigraphic Arguments",
+      "description": "RC2 highlights the need to address simple stratigraphic arguments that preclude fault offset.",
+      "evidence_quote": "The simple stratigraphic arguments precluding fault offset, shown on the cross sections, will have to be addressed.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Reorganization of Results and Discussion",
+      "description": "Both reviewers suggest reorganization of the Results and Discussion sections, but RC1 provides more detailed guidance on how to achieve this.",
+      "evidence_quote": "The Results and Discussion section, which should be more clearly distinguished.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-553-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:49:09.274941+00:00"
+}

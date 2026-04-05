@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Contradictory Gravity Modeling Results",
+      "description": "RC1 highlights contradictions in the results obtained from different gravity modeling approaches, questioning the consistency of the Moho depth undulations.",
+      "evidence_quote": "I have serious reservation on the contradictory results obtained from the two approaches of the gravity modeling.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Methodological Clarifications and Sensitivity Tests",
+      "description": "RC2 requests detailed explanations and sensitivity tests for methodological choices, such as the elevation for upward continuation and parameters for 3D inversion.",
+      "evidence_quote": "Please, provide a sensitivity test for these parameters, and a resolution test for the inversion algorithm application.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "2D vs 3D Modeling Concerns",
+      "description": "RC2 questions the choice of 2D modeling over 3D and suggests testing different profiles to ensure accurate interpretation.",
+      "evidence_quote": "Would the results, and hence interpretation, change along a different profile than AA\u2019?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Upward Continuation Rationale",
+      "description": "Both reviewers question the rationale for choosing 30 km for upward continuation, but RC1 focuses on the oversimplification of conclusions, while RC2 seeks methodological clarification.",
+      "evidence_quote": "What is the rationale for upward continuing the gravity data to a 30 km height?",
+      "reviewer": "both"
+    },
+    {
+      "label": "Interpretation of Gravity Anomalies",
+      "description": "RC1 and RC2 both discuss the interpretation of gravity anomalies, but RC1 emphasizes caution due to loose constraints, while RC2 focuses on the need for methodological support.",
+      "evidence_quote": "Gravity modeling is loosely constrained with only limited information.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-711-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:26:18.838225+00:00"
+}

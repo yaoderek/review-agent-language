@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Mantle vs. Crustal Folding",
+      "description": "RC1 questions the interpretation of large-scale folds as crustal rather than mantle phenomena, suggesting a need to discuss the role of mantle processes.",
+      "evidence_quote": "This would put them in the realm of mantle (not crustal) folding as modelled by, e.g., Cloetingh et al. 2005, implying that they should be seen to affect the Moho.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Role of Salt Tectonics",
+      "description": "RC2 suggests considering the influence of salt tectonics in the deformation of the Sudetes, particularly in the Fore-Sudetic Homocline.",
+      "evidence_quote": "The possible role of salt tectonics especially in the north-eastern margin of the Sudetes in the transition zone to the Fore-Sudetic Homocline.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Historical Concepts of Synclinorium Development",
+      "description": "RC2 emphasizes the need to acknowledge historical concepts and previous interpretations of the North Sudetic Synclinorium's development.",
+      "evidence_quote": "It would be nice to mention, that the author\u2019s new concept confirms ideas of Solecki (1986, 1994).",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of Joint Patterns",
+      "description": "Both reviewers discuss the genetic relationship of joint patterns with tectonic events, but RC1 finds the mechanical explanation problematic, while RC2 supports it.",
+      "evidence_quote": "The paragraph on joints relies entirely on matching orientations but is mechanically problematic.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1219-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:43:45.329495+00:00"
+}

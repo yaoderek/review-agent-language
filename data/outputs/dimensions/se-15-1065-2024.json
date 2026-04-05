@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Data Completeness",
+      "description": "RC1 questions the completeness of the data, noting the limited number of analyses and samples used in the study.",
+      "evidence_quote": "The article heavily relies on the previous work... and provides only (as new data) about 30 microprobe analyses and 15 XANES data, obtained on 2 samples.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Sample Representativeness",
+      "description": "RC1 questions the representativeness of the samples used for drawing conclusions.",
+      "evidence_quote": "Line 182: 'Two representative samples were selected'. In what way are they representative and, on their own (2), allow solid conclusions to be drawn?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geothermometry Methodology Clarity",
+      "description": "RC2 highlights confusion in the presentation and explanation of geothermometry results and methods.",
+      "evidence_quote": "The presentation of the geothermometry results is confusing and lacks significant explanations.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Evaluation of Fe3+ Impact",
+      "description": "RC2 emphasizes the need to evaluate the impact of Fe3+ knowledge on chlorite geothermometers more thoroughly.",
+      "evidence_quote": "The opportunity to evaluate the effect of the lack of knowledge of Fe3+ on chlorite geothermometers is one of the strengths of this paper, but it has not been sufficiently developed.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers address the novelty of the study, but RC1 questions its originality due to reliance on previous work, while RC2 acknowledges the novelty in the direct determination of redox properties.",
+      "evidence_quote": "RC1: 'It's hard to identify truly new conclusions from those already formulated by Trincal et al 2015 and Abd Elmola et al 2017.' RC2: 'The novelty of the study is the direct determination of the redox properties and their variation with time.'",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of XANES Spectroscopy",
+      "description": "Both reviewers discuss the use of XANES spectroscopy, but RC1 questions the lack of EMP mapping and presentation of spectra, while RC2 focuses on its necessity and complexity.",
+      "evidence_quote": "RC1: 'Why no EMP mapping? Why not present XANES spectra representative of each 'area'?' RC2: 'The authors have used complex, expensive, and difficult-to-access XANES spectroscopy, which is one of the very few possibilities for solving this problem.'",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1065-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:47.340352+00:00"
+}

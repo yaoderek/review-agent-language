@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Adaptive mesh resolution",
+      "description": "RC1 emphasizes the need for more information on how the adaptive mesh resolution changes over time and space in the model.",
+      "evidence_quote": "It would be useful to include a bit more information about how the resolution changes over time and space.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "2D model limitations",
+      "description": "RC1 discusses the limitations of using a 2D model, particularly in relation to poloidal and toroidal mantle flow.",
+      "evidence_quote": "I think the authors should better reflect on the limitation of using a 2D setup.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Subduction interface rheology",
+      "description": "RC1 requests a discussion on the rheology of the subduction interface and its comparison with previous studies.",
+      "evidence_quote": "Please discuss your subduction interface rheology, viscosity and compare it with previous studies.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Upper plate rheological properties",
+      "description": "RC2 highlights the need for justification and testing of the rheological properties of the upper plate.",
+      "evidence_quote": "There\u2019s a lack of justification/testing for the rheological properties of the upper plate.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Model velocity concerns",
+      "description": "RC2 raises concerns about the high model velocities and their impact on the results.",
+      "evidence_quote": "These velocities are likely very important in setting the stress in your models.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Extension mechanism",
+      "description": "Both reviewers discuss the mechanism of extension, but RC1 focuses on the role of horizontal extensional force, while RC2 critiques the framing of extension mechanisms.",
+      "evidence_quote": "Horizontal extensional force can be ignored as a cause of Extension in our models.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Role of volcanic arc",
+      "description": "Both reviewers address the role of the volcanic arc, but RC1 questions the fixed hot region assumption, while RC2 focuses on the arc's parameterization.",
+      "evidence_quote": "How realistic is it to assume a fixed hot region for representing the volcanic arc?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1113-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:01:54.714472+00:00"
+}

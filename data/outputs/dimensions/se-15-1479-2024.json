@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Implications for Cross-Section Construction",
+      "description": "RC1 discusses how the study's findings could improve geological cross-section interpretations, particularly regarding crustal detachment zones.",
+      "evidence_quote": "I would have like to see how this work can help drawing better balanced cross-section sections.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Comparison with Previous Studies",
+      "description": "RC1 emphasizes the need to compare the study's results with previous quantitative estimates and models.",
+      "evidence_quote": "Perhaps compare with the newtonian salt viscosity we modelled in our 2006 paper.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Modeling Aspects and Parameters",
+      "description": "RC2 focuses on the technical aspects of the modeling, such as parameter choices and the exclusion of certain heat contributions.",
+      "evidence_quote": "Why are contributions from viscous dissipation and radiogenic heat excluded?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Importance of Rifting Phase",
+      "description": "RC2 highlights the novelty of including a rifting phase before collision in the models and its implications.",
+      "evidence_quote": "One novel aspect of the models presented here seems to be that rifting is modeled prior to collision.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "Both reviewers discuss the novelty of the study, but RC1 questions its implications while RC2 suggests clearer presentation of its contributions.",
+      "evidence_quote": "The research question and main contribution of the study could be presented in a clearer way.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Discussion of Previous Work",
+      "description": "Both reviewers mention the need to discuss previous studies, but RC1 focuses on specific references while RC2 suggests broader context.",
+      "evidence_quote": "The work of Kiss et al. 2020, Spitz et al. 2020, and Humair et al. 2020 could be introduced here as well.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1479-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:05:35.458754+00:00"
+}

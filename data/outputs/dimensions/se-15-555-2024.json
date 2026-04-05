@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comparison with Fitzgerald and Stump (1991)",
+      "description": "RC1 discusses how the new results provide an older age for the uplift of the Ellsworth Mountains compared to Fitzgerald and Stump (1991), suggesting a Jurassic/Weddell Sea breakup origin.",
+      "evidence_quote": "I think the authors could reasonably argue that their results provide an older, but not inconsistent, age for the uplift of the Ellsworth Mountains compared to Fitzgerald and Stump (1991).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Geothermal Gradient Assumption",
+      "description": "RC2 questions the reliability of the assumed geothermal gradient and its impact on the study's conclusions, given the complex heat flux pattern in West Antarctica.",
+      "evidence_quote": "How reliable is the assumed thermal gradient and how spatial variability of the heat flux would caveat major assumption?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Tectonic Setting and Mechanisms",
+      "description": "RC2 emphasizes the need for a clearer delineation of the tectonic structures responsible for the uplift and suggests including a figure to illustrate this.",
+      "evidence_quote": "The paper text and the figures fail to highlight a possible set of structures responsible for such a mechanism.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Methodological Details",
+      "description": "RC2 requests additional methodological details, such as parameters for helium extraction and statistical treatment of data, which are crucial for interpreting the results.",
+      "evidence_quote": "Overall, the method section could benefit from additional information, such as the specific parameters used during the helium extraction.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Diachronous Exhumation Model",
+      "description": "Both reviewers address the diachronous exhumation model, but RC1 is skeptical about its likelihood, while RC2 accepts it as a plausible explanation.",
+      "evidence_quote": "A diachronous event moving in the opposite direction, although not possible to totally rule out, seems less likely.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-555-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:04.647120+00:00"
+}

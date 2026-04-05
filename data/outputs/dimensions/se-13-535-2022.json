@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Rheological Relationships Interpretation",
+      "description": "RC1 requests more clarity on the interpretation of rheological relationships, particularly the spatial distribution of viscous and brittle deformation.",
+      "evidence_quote": "I am wondering how the Authors interpret these rheological relationships.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Back-thrust Formation Explanation",
+      "description": "RC1 asks for additional explanation regarding the processes or conditions that favor the formation of back-thrusts in the brittle-viscous transition zone.",
+      "evidence_quote": "The Authors could consider providing some clarity and additional explanation regarding the processes or conditions that favour the formation of back-thrusts at this part of the wedge.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Model Base Flatness Impact",
+      "description": "RC2 raises concerns about the flat base of the model and its impact on the dynamics of the prism, suggesting it might overestimate the topographic slope.",
+      "evidence_quote": "Because here the basal decollement is flat... the simulated surface topography should be overestimated.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Shear Heating Clarification",
+      "description": "RC2 requests clarification on the units and explanation of shear heating as it is a critical factor in the study.",
+      "evidence_quote": "Now, the unit for the heat production by shear heating doesn't make sense to me... How?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Boundary Conditions Influence",
+      "description": "RC2 discusses the influence of boundary conditions on the model, particularly the fixed left wall's impact on fault development and exhumation patterns.",
+      "evidence_quote": "The fixed left wall certainly has a strong influence on the development of the normal fault described by the authors.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Brittle-Ductile Transition Description",
+      "description": "Both reviewers discuss the brittle-ductile transition, but RC1 focuses on its spatial distribution and RC2 on its specific topographic slope correspondence.",
+      "evidence_quote": "The brittle-ductile transition is present in almost the half length of the model.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-535-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:49:34.258504+00:00"
+}

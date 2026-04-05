@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Inclusivity and Accessibility",
+      "description": "RC1 highlights the inclusivity of the virtual course, making field geology more accessible to those unable to attend residential trips for health reasons.",
+      "evidence_quote": "Importantly, virtual field courses make field geology more accessible to those unable to attend residential trips for health reasons.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Use of Existing Geological Knowledge",
+      "description": "RC1 emphasizes the importance of the authors' detailed geological knowledge of the area for the successful delivery of the course.",
+      "evidence_quote": "Another important point made in the paper is that the authors\u2019 detailed geological knowledge of the area... was key to the successful delivery of course.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Critique of Student Preparedness",
+      "description": "RC2 criticizes the virtual field trip for not adequately preparing students for real-world mapping projects, as evidenced by low student ratings.",
+      "evidence_quote": "When they asked the students to rate how well the Virtual Field Trip prepared them to face a real mapping project on their own, and their answer was 3.7/10.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Alternative Educational Approaches",
+      "description": "RC2 suggests alternative approaches to virtual field trips, such as teaching students to use professional tools for remote geological problem-solving.",
+      "evidence_quote": "I think the preferable approach is not do a virtual field trip but to teach the students how to use the tools that a professional would use to solve a real geological problem remotely.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Evaluation of Learning Outcomes",
+      "description": "Both reviewers discuss the learning outcomes of the virtual field trip, but RC1 views it as largely successful while RC2 sees it as limited and not comparable to real fieldwork.",
+      "evidence_quote": "Ultimately the authors conclude that while the virtual course was successful in training several field geology skills, other key skills... cannot be learnt in a virtual environment.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Methodological Value",
+      "description": "Both reviewers address the methodological value of the virtual course, with RC1 praising its design and RC2 criticizing it as a 'cookbook exercise'.",
+      "evidence_quote": "The problem with the virtual field trip approach is that it becomes fundamentally a cookbook exercise, an artificial puzzle.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:43:00.583241+00:00"
+}

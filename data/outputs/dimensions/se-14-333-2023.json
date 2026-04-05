@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Classification of sinkholes",
+      "description": "RC1 questions the classification of sinkholes used in the manuscript, suggesting a different categorization based on recent literature.",
+      "evidence_quote": "Suffosion sinkholes do not belong to the category of collapse sinkholes but are formed by different processes.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Hypotheses on sinkhole formation",
+      "description": "RC1 challenges the assumption of an underground void as the cause of sinkholes and suggests considering alternative hypotheses.",
+      "evidence_quote": "What if the void was not present, and the sinkholes are not of collapse origin?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Previous geophysical measurements",
+      "description": "RC2 emphasizes the need for a detailed account of previous geophysical measurements and their influence on the study.",
+      "evidence_quote": "A table with the measurements carried out so far with reference to literature should be added.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Forward modeling assumptions",
+      "description": "RC2 critiques the simplification in forward modeling and the consistency of rock physical parameters used.",
+      "evidence_quote": "Two overly simplified model calculations for the detectability of cavities by means of gravimetry and geoelectrics are presented.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Groundwater level impact",
+      "description": "Both reviewers discuss the impact of groundwater level changes, but RC1 focuses on the depth and fluctuations, while RC2 questions the realism of the modeled drop.",
+      "evidence_quote": "The drop of the groundwater surface causes the formation of earth falls.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-333-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:55:31.940811+00:00"
+}

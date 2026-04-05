@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Tectonic Framework Emphasis",
+      "description": "RC1 suggests more emphasis on the tectonic framework in which the veins formed, including comparisons with other settings.",
+      "evidence_quote": "More emphasis could be put on the tectonic framework in which the veins formed.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Clarification of Descriptive Part",
+      "description": "RC1 emphasizes the need for a clearer descriptive section, including schematic figures to illustrate vein types.",
+      "evidence_quote": "Include a figure that clearly shows the different vein types.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Reorganization of Discussion",
+      "description": "RC1 suggests reorganizing the discussion to enhance comprehensibility by stating observations before interpretations.",
+      "evidence_quote": "The observations should be stated in a short phrase and then discussed, not vice versa.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Mineralogy Determination Techniques",
+      "description": "RC2 questions the techniques used for determining carbonate minerals and suggests additional methods like Raman spectroscopy.",
+      "evidence_quote": "Were the different carbonate minerals only determined using the SEM?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Mineral Replacement Mechanisms",
+      "description": "RC2 requests more detail on the mechanisms driving mineral replacement and carbonation processes.",
+      "evidence_quote": "What would drive mineral dissolution and replacement in these veins?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Data Presentation and Clarity",
+      "description": "RC1 finds the manuscript difficult to understand without additional figures, while RC2 praises the clarity and structure of the data presentation.",
+      "evidence_quote": "The text can be followed well and distinctions between different groups of vein formation are clearly highlighted.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Novelty and Implications",
+      "description": "RC1 suggests highlighting the manuscript's novelty in terms of reactive interfaces, while RC2 focuses on comparing findings with previous studies.",
+      "evidence_quote": "This probably represents an important point by which this manuscript stands out from other recent publications.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1191-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:43:09.639541+00:00"
+}

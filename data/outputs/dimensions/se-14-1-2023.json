@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Controversy on Valais Ocean",
+      "description": "RC1 raises concerns about the authors ignoring the controversy regarding the nature and timing of the Valais oceanic domain.",
+      "evidence_quote": "The authors can not ignore that it is still a highly controversial topic, and should report and comment on this.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Evidence of Metamorphism",
+      "description": "RC1 questions the lack of metamorphic evidence despite high temperatures reported in a non-metamorphic domain.",
+      "evidence_quote": "I would expect that sedimentary rocks affected by temperatures above 300\u00b0C... would be transformed in metamorphic rocks.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Impact of Fluid Circulation",
+      "description": "RC2 suggests that hot fluid circulations could explain the thermal reset observed in the study.",
+      "evidence_quote": "Maybe the impact of (hot) fluid circulations could explain some relatively short-lived thermal reset.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "RSCM Data Interpretation",
+      "description": "Both reviewers discuss the interpretation of RSCM data, but RC1 questions its reliability while RC2 finds the proposed explanations interesting.",
+      "evidence_quote": "RC1: Some problems and doubts remain concerning the reliability and accuracy of the applied RSCM geothermometer... RC2: I found especially interesting the position of the authors in not considering raman temperatures as just a result of Alpine thickening...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Modelling Approach",
+      "description": "RC1 finds the modelling explanations unclear, while RC2 appreciates the modelling approach and finds it well presented.",
+      "evidence_quote": "RC1: This is not convincing at all!... RC2: I found this part well presented and understandable at least from the results.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-1-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:51:28.404108+00:00"
+}

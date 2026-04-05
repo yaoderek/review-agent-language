@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Inverse Modelling Constraints",
+      "description": "RC1 raises concerns about the number of unknowns and constraints in the inverse modelling, questioning the possibility of obtaining realistic parameter distributions.",
+      "evidence_quote": "I would like to see a comment on the number of unknowns and constrains on unknowns... in relation to the possibility of obtaining realistic distributions of parameters.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Parameter Range in Stochastic Modelling",
+      "description": "RC2 criticizes the restrictive parameter range used in stochastic modelling, suggesting it needs to be extended for better fitting.",
+      "evidence_quote": "The standard deviations from the MCMC runs are very small... this indicates to me that the range needs to be extended.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Uncertainty in Lithospheric Thickness",
+      "description": "RC2 suggests considering uncertainty in lithospheric thickness data from LithoRef18 and ArcCrust to improve model fit.",
+      "evidence_quote": "I wonder whether the authors could consider some degree of uncertainty in each of these datasets...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Thermal Parameter Values",
+      "description": "Both reviewers address the issue of unrealistically high thermal parameter values for oceanic crust, but RC1 suggests including supplementary material in the main text, while RC2 recommends replacing initial results with those including qD as a free parameter.",
+      "evidence_quote": "The modelled values for thermal conductivity and heat production in the crust seem unrealistically high... (RC1) / The range of crustal heat production rates in oceanic crust is unreasonably high... (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Modeling Approach for Oceanic Lithosphere",
+      "description": "Both reviewers discuss the inadequacy of the steady-state model for oceanic lithosphere, but RC1 suggests including half-space cooling model results in the main text, while RC2 suggests considering a plate model of lithospheric cooling.",
+      "evidence_quote": "The half-space cooling model is a much better model... (RC1) / Perhaps a plate model of lithospheric cooling would be more apt... (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-513-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:07:41.672501+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comparison with previous methodologies",
+      "description": "RC1 suggests a comparison with traditional field studies and previous probabilistic studies to enhance the discussion on the novel methodology.",
+      "evidence_quote": "it would be interesting to compare with a) traditional (field studies) methodologies for lahar hazards, how the quantitative probabilities given in this work can translate (or not) to the typical high, medium, low quantitative probabilities of hazard maps b) similar previous studies, in particular with Tierz et al, 2017.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Inclusion of specific lahar metrics",
+      "description": "RC1 recommends including specific metrics like discharge rate and volume to facilitate comparison with other lahar studies.",
+      "evidence_quote": "some numbers regarding the range of discharge rate (Q, m3/s) and initial or total volume (V) of the simulated lahars should be given.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "International relevance",
+      "description": "RC2 criticizes the manuscript for lacking context on how the analysis is relevant internationally.",
+      "evidence_quote": "this particular manuscript is focussed on such a localised issue that the manuscript does not provide any indication on how this analysis may be of relevance internationally.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Referencing and self-citation",
+      "description": "RC2 raises concerns about limited referencing and excessive self-citation, which hinders the assessment of the manuscript.",
+      "evidence_quote": "referencing throughout the manuscript seems very limited. the biggest annoyance in this aspect is the amount of self-citation to unpublished work ('this issue').",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Uncertainty quantification",
+      "description": "RC2 points out the lack of clarity on how uncertainty in initial flow conditions is addressed in the manuscript.",
+      "evidence_quote": "it seems to be hard to find how this was accounted or in the body of the manuscript over than line 194-196 which does not address uncertainty.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and methodology",
+      "description": "Both reviewers discuss the novelty of the methodology, but RC1 is more positive while RC2 questions its distinctiveness and improvement over existing models.",
+      "evidence_quote": "RC1: this is a novel methodology for probabilistic lahar hazard assessment... RC2: In many respects the simulation strategy does not differ from other Voellmy-Salm based simulations.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-459-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:07:06.853652+00:00"
+}

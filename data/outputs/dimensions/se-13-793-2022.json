@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Reference model constraints",
+      "description": "RC1 questions the constraints of the reference model used for magnetic inversion, suggesting the need for more depth information.",
+      "evidence_quote": "The reference model generated for the MVI is not convincing. The base/thickness of the magmatic body is constrained by a single borehole.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Magnetic survey area coverage",
+      "description": "RC1 questions the coverage of the magnetic survey area in relation to the main target body.",
+      "evidence_quote": "In L585, the main target body is about 7.5 km2, however, the magnetic survey is about 6.8 km2. How do you fill the gap?",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Magnetic noise source",
+      "description": "RC2 requests clarification on the source of magnetic noise in the raw data.",
+      "evidence_quote": "What was this 1-5 nT magnetic noise in the raw data mainly from\u00e2\u0080\u00a6 platform electromagnetic interference, sensor motion?",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Depth slide anomalies",
+      "description": "RC2 questions the consistency of magnetization anomalies at different depths and their implications.",
+      "evidence_quote": "Why is this the case? If they are assumed to be blocks of the main sill that slide down the hillside...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Integration of multiple data sources",
+      "description": "Both reviewers discuss the integration of various data sources, but RC1 questions the depth resolution while RC2 focuses on the combination of methods.",
+      "evidence_quote": "The magnetic data don't well resolve the structure at the depth. And the depth of investigation from the inversion is limited...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-793-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:49:38.455330+00:00"
+}

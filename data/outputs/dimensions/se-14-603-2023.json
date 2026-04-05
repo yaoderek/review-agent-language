@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Clarity of Research Aim",
+      "description": "RC1 emphasizes the lack of a clearly stated research aim, which affects the significance and implications of the study.",
+      "evidence_quote": "The aim of the research is not clearly stated and thus it is not clear if the presented methods and results are significant.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Discrepancy in Results and Conclusions",
+      "description": "RC1 points out a discrepancy between the results and conclusions reported in the introduction and the final conclusions of the paper.",
+      "evidence_quote": "There is a discrepancy between the 'results and conclusions' (sparsely) reported in the introduction section and the final Conclusions of the paper.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Length Distribution Analysis",
+      "description": "RC2 questions the analysis of length distribution and suggests additional tests for exponential and lognormal distributions.",
+      "evidence_quote": "I would like to see also the goodness of fit for exponential and lognormal distributions calculated for the whole data set.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Introduction Length and Structure",
+      "description": "RC2 suggests reorganizing and shortening the introduction to better highlight the main aim of the work.",
+      "evidence_quote": "I suggest reorganizing the Introduction section into subsections and, if possible, reducing its length.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodological Robustness",
+      "description": "Both reviewers discuss the robustness of the methods, but RC1 calls for more discussion on reliability, while RC2 praises the robustness.",
+      "evidence_quote": "The methods are adequately described, the limitation discussed and their reliability and representativeness of the obtained results considered as well.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Cut-off Issue",
+      "description": "Both reviewers address the cut-off issue, but RC1 questions its statistical significance, while RC2 focuses on the representation of data below the cut-off.",
+      "evidence_quote": "What is the statistical significance of a results based on the analysis of only the 3% of the total dataset?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-603-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:58:47.935485+00:00"
+}

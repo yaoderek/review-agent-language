@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Comparison of Results from Different Scales",
+      "description": "RC1 raises concerns about the relevance of comparing results from different scales, such as regional and outcrop scales, for interpreting geothermal circulations in a deep reservoir.",
+      "evidence_quote": "The main issue of this interdisciplinary study is the comparison of results from different scales that sometimes is not relevant.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Integration with URG Observations",
+      "description": "RC1 criticizes the manuscript for not adequately confronting its results with observations made in the Upper Rhine Graben (URG) when defining ideal targets for geothermal projects.",
+      "evidence_quote": "However, they forgot to really confront their results to observations made in the URG when they define the ideal targets for geothermal projects.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Consideration of Thermal Data",
+      "description": "RC1 points out the omission of thermal data in the study, which is crucial for geothermal prospection.",
+      "evidence_quote": "Moreover, when you conduct a geothermal prospection, you cannot ignore the thermal data of the area, that is not even mentioned in the study.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Novelty and Innovation",
+      "description": "RC2 questions the novelty and innovation of the study, suggesting that the work lacks new technical or methodological contributions.",
+      "evidence_quote": "My overall concern is the lack of novelty of this work (and similar studies).",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Sensitivity Analysis",
+      "description": "RC2 notes the absence of a sensitivity analysis, which is necessary to judge the robustness of the conclusions.",
+      "evidence_quote": "i miss a sensitivity analysis and cannot therefore judge how robust are the conclusions.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of Gravity and Radon Studies",
+      "description": "Both reviewers address the role of gravity and radon studies, but RC1 questions their interpretation in terms of permeability, while RC2 questions their correlation with fractures.",
+      "evidence_quote": "it is unclear to me what the role of gravity and radon studies; i did not see a link with the fractures.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-935-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:50:47.985759+00:00"
+}

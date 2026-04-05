@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Focus on Ductile Lower Crust",
+      "description": "RC1 emphasizes the study's unique focus on the behavior of the ductile lower crust during basin inversion.",
+      "evidence_quote": "The focus of this study on the behavior of the ductile lower crust in basin inversion helps us to understand the dynamics behind basin inversion at crustal scale.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Novelty and Contribution",
+      "description": "RC1 highlights the novelty and substantial contribution of the study to understanding tectonic stress fields.",
+      "evidence_quote": "The focus of their study is unique and the conclusions reached are substantial and lead to more detailed questions beyond the scope of this paper.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Model Setup and Scaling Issues",
+      "description": "RC2 raises concerns about the clarity and correctness of the model setup, scaling, and description.",
+      "evidence_quote": "The main problem I found with this paper is that it is -at least in some parts- not always clear.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Lack of Internal Deformation Analysis",
+      "description": "RC2 criticizes the lack of detailed analysis of internal deformation, such as cross-sections of the models.",
+      "evidence_quote": "This work lacks a detailed analysis of internal deformation, i.e. cross-sections of the models.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Discussion on Brittle/Ductile Coupling",
+      "description": "RC2 suggests the need for more discussion on mechanical brittle/ductile coupling in the models.",
+      "evidence_quote": "Brittle/ductile coupling should be introduced (and maybe calculated?) here.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Clarity and Structure",
+      "description": "While RC1 finds the paper well-written and structured, RC2 finds it unclear and suggests restructuring.",
+      "evidence_quote": "I think the paper is well-written and well-structured... / The main problem I found with this paper is that it is -at least in some parts- not always clear.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Methodological Rigor",
+      "description": "RC1 praises the well-established methods, whereas RC2 questions the methodological rigor due to multiple parameter changes.",
+      "evidence_quote": "The methods used are well-established. / This is not strictly correct for a parametric analysis and should be somehow explained and justified.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-909-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:00:40.066204+00:00"
+}

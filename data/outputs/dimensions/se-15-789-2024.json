@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Classification Criteria Clarity",
+      "description": "RC1 questions the clarity and justification of the criteria used to classify the deformation patterns in the experiments.",
+      "evidence_quote": "Regarding the classification of the observed behaviours... it is not always clear to me what exact criteria were used to classify the individual experiments.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Thermal Equilibrium Concerns",
+      "description": "RC1 raises concerns about whether the lithospheric blocks are in thermal equilibrium at the start of the experiments and its effects on evolution.",
+      "evidence_quote": "It is also unclear for me from the discussion of the methods whether the lithospheric blocks are in thermal equilibrium at the start of the experiments or not...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Limitations Section",
+      "description": "RC1 emphasizes the need for a limitations section, especially regarding the influence of inherited structural weaknesses.",
+      "evidence_quote": "The manuscript is also missing a limitations section. This is always useful to present in modelling studies...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Horizontal vs. Vertical Rheological Variation",
+      "description": "RC2 focuses on the need to discuss the dominant role of horizontal versus vertical rheological variations in collisional dynamics.",
+      "evidence_quote": "Vertical rheological structures are highlighted in figure 1. But it seems that the horizontal rheological variation is a main feature of the model setup...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Model Setup Justification",
+      "description": "RC2 questions the connection between the model setup and the study's motivation, particularly the choice of multiple-terrane setup.",
+      "evidence_quote": "Horizontal rheological variation due to the presence of the weak terrane is a big feature in the model setup. In my opinion, the setup does not link to the motivation...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of Results",
+      "description": "Both reviewers discuss the interpretation of results, but RC1 questions the validity and clarity of the classification system, while RC2 focuses on the robustness of the modeling results.",
+      "evidence_quote": "I do have a number of concerns about the study, and especially about the classification and interpretation of the results. I would argue that the interpretation needs at least a strong second-look.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Natural System Comparisons",
+      "description": "Both reviewers address the comparison to natural systems, but RC1 questions the balance and detail of these comparisons, while RC2 does not.",
+      "evidence_quote": "Regarding the natural examples: I am not an expert on any of these systems so I do not feel particularly competent at commenting on the appropriateness of the comparisons.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-789-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:27:55.520956+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Reliance on outdated structural models",
+      "description": "RC1 criticizes the use of outdated structural models based on coarse satellite imagery, lacking seismic and geodetic data.",
+      "evidence_quote": "My major concern with the paper is the reliance on outdated structural models based on coarse satellite imagery, and lacking information from seismicity and geodesy.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Exclusion of certain geological processes",
+      "description": "RC1 notes the omission of processes like magmatism and gravitational potential energy (GPE) in the models.",
+      "evidence_quote": "The comparisons with data in Section 4.15 as well as model constraints need to be re-thought, and omission of processes (e.g., magmatism, GPE, etc) need to be clearly articulated.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Consideration of mantle plumes and topography",
+      "description": "RC1 raises concerns about the lack of consideration for mantle plumes and significant topographic relief in the study area.",
+      "evidence_quote": "The EAR formed above one or more mantle plumes, and topographic relief within the region is > 1000 km.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Crustal nature differentiation",
+      "description": "RC2 suggests discussing the impact of different crustal compositions (continental vs oceanic) on the region's evolution.",
+      "evidence_quote": "I believe the manuscript would benefit from a discussion on how the difference in the nature of the crust (continental vs oceanic), would affect the evolution of the region.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Omission of Davie Fracture Zone",
+      "description": "RC2 points out the absence of the Davie Fracture Zone in the model setup and suggests discussing its potential impact.",
+      "evidence_quote": "Further to the previous comment, part of the key pre-existing structural fabric is missing (such as the Davie Fracture Zone).",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty of the approach",
+      "description": "RC1 questions the novelty due to reliance on outdated models, while RC2 praises the novel analogue modeling approach.",
+      "evidence_quote": "RC1: The authors have published earlier papers considering rift models... RC2: A particularly novel part of this work is that the authors do a direct comparison...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Model setup and assumptions",
+      "description": "RC1 criticizes the choice of models and assumptions, while RC2 suggests minor additions to improve the model setup.",
+      "evidence_quote": "RC1: On what basis did the authors choose these models? RC2: Why do you not consider this to be a major issue?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-823-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:00:19.173520+00:00"
+}

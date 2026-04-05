@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Model Comparison Accuracy",
+      "description": "RC1 questions the accuracy of the model comparison, suggesting that the reported improvements in precision/recall/F1 scores are not significant.",
+      "evidence_quote": "The reported improvements in precision/recall/F1 scores are not significant, so the performance of DynaPicker may become even worse if choosing a slightly different threshold.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "False Positive Rate",
+      "description": "RC1 raises concerns about the high false positive rate of the DynaPicker model based on selected examples.",
+      "evidence_quote": "Based on the selected examples shown in the paper, the false positive rate of the new model could be very high.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Standard Deviations of Time Residuals",
+      "description": "RC1 highlights the large time error for both P and S phases in DynaPicker, questioning its improvement over current models.",
+      "evidence_quote": "Based on the standard deviations of the time residuals, we can see clearly DynaPicker has a very large time error for both P and S phase.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Real-time Monitoring Claim",
+      "description": "RC2 challenges the manuscript's claim of real-time monitoring, suggesting it should be modified to 'efficient' due to a lack of real-time processing evidence.",
+      "evidence_quote": "I suggest the authors modify their claim from \u2018Real-time\u2019 to \u2018efficient\u2019 and emphasize more on the performance of the proposed deep-learning picker.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Event Location Information",
+      "description": "RC2 points out the lack of event location information in the current workflow, which is crucial for earthquake monitoring.",
+      "evidence_quote": "The event's location is one key information in earthquake monitoring and yet not resolved by the current workflow.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Adaptability to Input Lengths",
+      "description": "Both reviewers discuss the adaptability of the model to different input lengths, but RC1 questions its claimed advantage while RC2 asks for clarification on its importance.",
+      "evidence_quote": "Why is being adaptive to different input lengths important? Is that because in the real-time earthquake monitoring scenario that the authors are dealing with, the input lengths of data chunks can be significantly different?",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-197-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:05:55.391184+00:00"
+}

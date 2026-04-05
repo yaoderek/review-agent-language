@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Research Questions and Motivation",
+      "description": "RC1 criticizes the manuscript for lacking specific research questions and motivation, which are essential for framing the study.",
+      "evidence_quote": "The study is not motivated as no specific research questions have been stated.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Presentation of Input Data",
+      "description": "RC1 highlights the lack of detailed presentation of input data, including spatial location and coverage of observations and drill-hole data.",
+      "evidence_quote": "The presented structural interpretation...is not backed up by the description of the used data.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Quality of Figures",
+      "description": "RC2 points out the low quality of figures, particularly photos illustrating meso and microstructures, which hinders comparison with the text.",
+      "evidence_quote": "The photos in figure 4 illustrating the meso and microstructures are of very low quality.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Structural Terms and Descriptions",
+      "description": "RC2 criticizes the inappropriate use of structural terms and inadequate descriptions of tectonic structures.",
+      "evidence_quote": "Some structural terms are cited inappropriately or not proven (e.g. mylonitic).",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Structural Interpretation",
+      "description": "Both reviewers address structural interpretation but differ in their emphasis on specific issues, such as the validity of interpretations and the description of faults and shear zones.",
+      "evidence_quote": "The interpretation of the stereonets...does not seem exact; It should be revised and discussed in more detail.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Discussion Section",
+      "description": "Both reviewers critique the discussion section, but RC1 focuses on its repetitiveness and lack of focus, while RC2 finds it speculative.",
+      "evidence_quote": "Several statements in the 'Discussion section' seem speculative.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-763-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:59:06.676099+00:00"
+}

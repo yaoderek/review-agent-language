@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Plate Tectonic Reconstruction",
+      "description": "RC1 emphasizes the need for the paper to include its own plate tectonic reconstruction to clarify the alternative model proposed.",
+      "evidence_quote": "The paper badly needs its own plate tectonic reconstruction (not just the one that is being challenged, Fig. 2).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Lateral Continuity of Thrust Systems",
+      "description": "RC2 questions the evidence for a laterally continuous system of Timanian thrust faults and suggests additional analyses to support this claim.",
+      "evidence_quote": "I am not convinced that the authors' interpretations...comprise compelling evidence for the lateral continuity of these...Timanian thrusts.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Evidence for Timanian Thrusts",
+      "description": "RC2 is skeptical about the evidence provided for the existence of Timanian thrust systems and suggests that the paper does not provide definitive evidence.",
+      "evidence_quote": "On its own, this paper doesn't really provide definitive evidence of the presence of hundreds-thousands of kilometers long Timanian thrust systems.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Interpretation of Seismic Data",
+      "description": "Both reviewers discuss the interpretation of seismic data, but RC1 is skeptical about the detailed interpretations, while RC2 questions the sufficiency of the data coverage.",
+      "evidence_quote": "My first reaction on seeing the seismic lines in Fig. 3 was scepticism...RC2: I do not think the spatial coverage of the data...is sufficient.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Onshore Expression of Timanian Structures",
+      "description": "Both reviewers address the lack of onshore evidence for Timanian structures, but RC1 focuses on the absence despite seismic expectations, while RC2 questions the explanation of overprinting.",
+      "evidence_quote": "You would really think such a pervasive and dominant tectonic regime...would be expressed onshore...RC2: I would expect to see more exposures of the Timanian thrusts onshore.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-85-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:51:17.783061+00:00"
+}

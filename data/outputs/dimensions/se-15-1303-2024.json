@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Methodological Strength",
+      "description": "RC1 highlights the methodological strength of the study, particularly the inversion of coda wave traces across twelve frequency ranges.",
+      "evidence_quote": "The inversion of coda wave traces across twelve frequency ranges is a noteworthy methodological strength.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Empirical Relationship Utility",
+      "description": "RC1 emphasizes the utility of the empirical relationship between local magnitude and coda-derived moment magnitude for future applications.",
+      "evidence_quote": "The introduction of an empirical relationship between local magnitude and coda-derived moment magnitude is particularly valuable for future applications.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Self-Similarity Breakdown",
+      "description": "RC2 raises concerns about the reported breakdown in self-similarity of earthquakes, suggesting it may be an artifact.",
+      "evidence_quote": "Unfortunately, I have strong concerns about the reported breakdown in the self-similarity of the earthquakes for this region.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Regional Context and Interpretation",
+      "description": "RC2 criticizes the lack of connection between the regional introduction and the results, suggesting more context is needed.",
+      "evidence_quote": "These two parts of the paper seem somewhat disconnected.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Contribution",
+      "description": "While RC1 praises the study's contribution to seismology, RC2 questions the novelty of the results, particularly the self-similarity breakdown.",
+      "evidence_quote": "This study makes a significant contribution to the field of seismology... (RC1) / Unfortunately, I have strong concerns about the reported breakdown... (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Data and Methodology Explanation",
+      "description": "RC1 requests more explanation on data choices, while RC2 questions the necessity of certain methodological steps.",
+      "evidence_quote": "The authors may explain why the central frequencies chosen as these. (RC1) / Why there is a need to restitute if these are broadband stations? (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1303-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:03:54.754735+00:00"
+}

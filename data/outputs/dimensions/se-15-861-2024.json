@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Relation to prior mantle mixing studies",
+      "description": "RC1 suggests the manuscript should better relate its findings to the extensive body of existing mantle mixing literature.",
+      "evidence_quote": "The contribution could have taken the opportunity discuss how the work here relates to the wider body of mantle mixing studies.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Simulation duration adequacy",
+      "description": "RC2 questions whether the 1 Gy simulation duration is sufficient for studying mixing and preservation of heterogeneities.",
+      "evidence_quote": "There is an issue I think with the duration of the simulation. They are 1Gy long. It seems long, but it is not for a mixing study...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Relation to Lyapunov exponent studies",
+      "description": "RC2 emphasizes the need to relate configurational entropy to Lyapunov exponent studies in the context of mantle convection.",
+      "evidence_quote": "It is also important to relate this measure to the Lyapunov exponent studies.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and innovation",
+      "description": "RC1 acknowledges the extension of configurational entropy to more than two types of particles as potentially useful, while RC2 questions the novelty due to prior similar studies.",
+      "evidence_quote": "Where this extends on earlier work is that it extends the equations to cases where one has more than two types of objects / particles.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Inclusion of existing literature",
+      "description": "Both reviewers note the lack of integration with existing literature, but RC1 suggests a succinct acknowledgment while RC2 calls for a more extensive integration.",
+      "evidence_quote": "It is fundamental to acknowledge the literature more extensively here and situate the innovation of the study.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-861-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:28:18.558177+00:00"
+}

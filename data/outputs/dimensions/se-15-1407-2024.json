@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Presentation Quality",
+      "description": "RC1 praises the manuscript's structure, figures, and language quality, noting only minor language issues in specific sections.",
+      "evidence_quote": "The presentation quality is superb as the manuscript is very well structured and filled with visually pleasing and comprehensible figures.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Reference Consistency",
+      "description": "RC1 highlights the need for revision in the list of references due to inconsistency and errors.",
+      "evidence_quote": "The list of references is inconsistent and contains errors, please rewrite.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Equation Completeness",
+      "description": "RC2 criticizes the manuscript for an incomplete equation that neglects the effect of vertical stress change on horizontal stress.",
+      "evidence_quote": "Equation 1 has only relation between horizontal stress and pore pressure.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Scientific Quality",
+      "description": "RC1 praises the scientific quality, while RC2 points out a significant deficiency in the analytical assessment.",
+      "evidence_quote": "The scientific quality is high as well. Abundant and relevant references are included, established methods are applied, results are discussed and put into context.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Methodological Approach",
+      "description": "RC1 appreciates the use of field, lab, and modeling techniques, whereas RC2 questions the assumptions and completeness of the analytical approach.",
+      "evidence_quote": "The assessment is based on assumption of oedometer conditions and using analytical expression based on poroelastic relationships.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1407-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:04:35.325091+00:00"
+}

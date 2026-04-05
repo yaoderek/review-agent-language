@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Definition of inversion tectonics",
+      "description": "RC1 raises concerns about the manuscript's departure from the standard definition of inversion tectonics, suggesting it should be emphasized more strongly.",
+      "evidence_quote": "The manuscript suggests a very important departure from the standard definition of inversion tectonics which requires basement involvement and excludes mobile substratums such as salt or shale.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Negative inversion terminology",
+      "description": "RC1 discusses the usefulness of the term 'negative inversion' and suggests adding a discussion on this topic.",
+      "evidence_quote": "Personally, I think negative inversion is a useful term and it should be kept.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Speculation on extensional reactivation",
+      "description": "RC1 questions the speculative nature of extensional reactivation of Caledonian thrust planes and suggests providing more evidence.",
+      "evidence_quote": "If there is a convincing subsurface example for this proposition anywhere in NW Europe, it would be worth to show it... with a seismic line and/or wells.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Overall quality and readiness for publication",
+      "description": "RC2 praises the overall quality of the paper and expresses no concerns about its readiness for publication.",
+      "evidence_quote": "This is an excellent paper and I have no concerns with seeing it published essentially as is.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Discussion on positive vs negative inversion",
+      "description": "Both reviewers address the discussion on positive versus negative inversion, but RC1 suggests expanding the discussion, while RC2 agrees with the authors' opinion.",
+      "evidence_quote": "We expended a bit section with discussion of positive versus negative inversion in order to... better clarify our point of view.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-639-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:48:36.915081+00:00"
+}

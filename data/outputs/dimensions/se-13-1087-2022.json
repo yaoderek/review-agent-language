@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Justification of vertical fault assumption",
+      "description": "RC1 questions the assumption of vertical faults and requests geological justification or caveats regarding its impact on slip tendency results.",
+      "evidence_quote": "This vertical-fault assumption needs to be (i) justified by providing the geological basis for assuming the faults are vertical...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Comparison with seismicity",
+      "description": "RC2 raises concerns about the comparison between slip tendency and seismicity, suggesting improvements for confidence in the conclusions.",
+      "evidence_quote": "I am not yet entirely convinced by the comparison between slip tendency and seismicity...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Regional tectonic context",
+      "description": "RC2 suggests improving the manuscript by including a better description of the regional tectonic and geological context.",
+      "evidence_quote": "I feel that it could be improved by including a better description regional tectonic/geological context...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Illustration of stress states",
+      "description": "Both reviewers discuss the need for better illustration of stress states, but RC1 emphasizes the need for representative slip tendency plots, while RC2 focuses on a regional map.",
+      "evidence_quote": "The manuscript would be greatly improved by illustrating the stress states by providing a map with representative slip tendency plots...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1087-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:42:55.408415+00:00"
+}

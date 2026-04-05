@@ -1,0 +1,152 @@
+[
+  {
+    "axis_id": "axis_00",
+    "name": "Methodological Rigor and Clarity",
+    "definition": "This axis captures the extent to which a study provides detailed and clear methodological information, allowing for reproducibility and accurate interpretation of results. It assesses the completeness of experimental procedures, data analysis techniques, and the alignment between stated objectives and presented findings.",
+    "high_score_description": "A score of 3 indicates that the review highlights comprehensive and transparent methodological details, with clear explanations of experimental procedures, data analysis, and alignment between the study's objectives and results.",
+    "low_score_description": "A score of 0 suggests that the review points out significant gaps in methodological details, lack of clarity in experimental procedures, and a disconnect between the study's stated focus and the results presented.",
+    "positive_exemplar": "The initial compaction was 9 to 18%, but the starting porosity of the samples is quite different.",
+    "negative_exemplar": "",
+    "cluster_id": 0
+  },
+  {
+    "axis_id": "axis_01",
+    "name": "Thermal Dynamics in Geoscience",
+    "definition": "This axis captures the extent to which a study addresses thermal processes and their implications in geoscience research. It includes considerations of thermal equilibrium, geothermal gradients, and the realism of thermal models in understanding geological phenomena.",
+    "high_score_description": "A score of 3 indicates that the review thoroughly evaluates the study's treatment of thermal dynamics, including detailed discussions on geothermal gradients, thermal equilibrium, and the implications of thermal models on the study's conclusions.",
+    "low_score_description": "A score of 0 indicates that the review does not address thermal dynamics, lacking any mention of geothermal gradients, thermal equilibrium, or the role of thermal processes in the study's context.",
+    "positive_exemplar": "RC1: Given that the locations and strength of mantle upwelling is modelled... RC2: Would be great to see thermal evolution here in the results...",
+    "negative_exemplar": "",
+    "cluster_id": 1
+  },
+  {
+    "axis_id": "axis_02",
+    "name": "Manuscript Clarity and Structure",
+    "definition": "This axis captures the clarity and structural organization of a manuscript, focusing on how well the content is presented and understood. It evaluates the coherence of the narrative, the logical flow of sections, and the alignment of the manuscript with research questions and previous studies.",
+    "high_score_description": "A score of 3 indicates that the manuscript is well-organized and clearly written, with a logical flow that enhances understanding. The introduction effectively frames the research questions, and the discussion section critically engages with previous studies, providing a coherent narrative throughout.",
+    "low_score_description": "A score of 0 indicates that the manuscript lacks clarity and is poorly structured, making it difficult to follow. The introduction may be unfocused, research questions unclear, and the discussion section disconnected from previous studies, resulting in a disjointed narrative.",
+    "positive_exemplar": "The paper is generally very clearly written and presented. I have a few suggestions that can strengthen the interpretations and clarify the presentations.",
+    "negative_exemplar": "",
+    "cluster_id": 2
+  },
+  {
+    "axis_id": "axis_03",
+    "name": "Geological Context and Integration",
+    "definition": "This axis captures the extent to which a manuscript effectively presents and integrates geological data and context with other study elements. It assesses the clarity, depth, and relevance of geological insights and their integration with models and references.",
+    "high_score_description": "A score of 3 indicates that the manuscript provides a comprehensive and clear presentation of geological data, effectively integrates it with seismic results and models, and includes a thorough discussion of regional tectonic context supported by relevant references.",
+    "low_score_description": "A score of 0 indicates that the manuscript lacks a clear presentation of geological data, fails to integrate geological insights with other study elements, and provides insufficient background or references to support the geological context.",
+    "positive_exemplar": "There is a strong deficiency and/or inaccuracy in the presentation of the basic geological-structural elements.",
+    "negative_exemplar": "",
+    "cluster_id": 3
+  },
+  {
+    "axis_id": "axis_04",
+    "name": "Model Accuracy and Validation",
+    "definition": "This axis captures the extent to which the manuscript addresses the accuracy and validation of its models and results. It includes considerations of calibration, error measures, benchmarking, and the physical interpretation of results.",
+    "high_score_description": "The review focuses centrally on the manuscript's thorough approach to model accuracy and validation, highlighting detailed calibration processes, comprehensive error analysis, and robust benchmarking against known standards.",
+    "low_score_description": "The review lacks any mention of model accuracy or validation, with no discussion of calibration, error measures, or benchmarking, leaving the reliability of the results unaddressed.",
+    "positive_exemplar": "The disagreement arises from an apparent anti-correlation of the two proposed calibrations, the reasons for which are unfortunately not discussed in the manuscript.",
+    "negative_exemplar": "",
+    "cluster_id": 4
+  },
+  {
+    "axis_id": "axis_05",
+    "name": "Model Setup and Evaluation",
+    "definition": "This axis captures the clarity, justification, and evaluation of the model setup and its parameters. It assesses how well the model is presented, the rationale behind its design, and the thoroughness of its quantitative analysis.",
+    "high_score_description": "A score of 3 indicates that the review highlights a well-structured model setup with clear explanations and justifications for all parameters. The review appreciates the comprehensive quantitative analysis and systematic comparison of models, demonstrating a deep understanding of the modeling approach.",
+    "low_score_description": "A score of 0 suggests that the review finds the model setup poorly explained, with no justification for parameter choices or boundary conditions. The review criticizes the lack of quantitative evaluation and systematic analysis, indicating a significant gap in the presentation and understanding of the modeling approach.",
+    "positive_exemplar": "RC1: On what basis did the authors choose these models? RC2: Why do you not consider this to be a major issue?",
+    "negative_exemplar": "",
+    "cluster_id": 5
+  },
+  {
+    "axis_id": "axis_06",
+    "name": "Data Interpretation and Clarity",
+    "definition": "This axis captures the effectiveness and clarity with which data is interpreted and presented in the manuscript. It assesses whether the data interpretation supports the overall conclusions and how clearly the data is communicated to the reader.",
+    "high_score_description": "A score of 3 indicates that the manuscript provides a clear and comprehensive interpretation of the data, effectively linking it to the broader research context. The data presentation is structured and detailed, facilitating easy understanding and supporting robust conclusions.",
+    "low_score_description": "A score of 0 indicates that the manuscript lacks clear interpretation of the data, with significant gaps in linking data to conclusions. The presentation is confusing or incomplete, making it difficult for readers to follow the argument or assess the validity of the findings.",
+    "positive_exemplar": "However, there are some issues with data interpretation that are detracting from this bigger picture.",
+    "negative_exemplar": "",
+    "cluster_id": 6
+  },
+  {
+    "axis_id": "axis_07",
+    "name": "Fault System Analysis and Interpretation",
+    "definition": "This axis captures the depth and clarity of analysis regarding fault systems, including their seismic activity, mechanical behavior, and geological context. It assesses how well the manuscript integrates seismic data, mechanical modeling, and geological interpretations to provide a comprehensive understanding of fault dynamics.",
+    "high_score_description": "A score of 3 indicates that the review thoroughly addresses the seismic cycle, fault distribution, and mechanical modeling, providing clear interpretations and justifications for fault activity and relationships with geological features. The review also suggests improvements or clarifications that enhance the manuscript's integration of these elements.",
+    "low_score_description": "A score of 0 indicates that the review lacks any discussion or critique of the fault systems' analysis, failing to address key aspects such as seismic activity, mechanical modeling, or geological interpretation. The review does not provide any insights or suggestions for improving the manuscript's treatment of fault dynamics.",
+    "positive_exemplar": "I am little bit confused by the title and by all the time the authors refer to a 'fault zone early in its seismic cycle'.",
+    "negative_exemplar": "",
+    "cluster_id": 7
+  },
+  {
+    "axis_id": "axis_08",
+    "name": "Deformation Mechanism Analysis",
+    "definition": "This axis captures the thoroughness and depth of analysis regarding deformation mechanisms in geological studies. It includes considerations of microstructural analysis, experimental procedures, and the role of factors such as grain size and lithology in interpreting deformation processes.",
+    "high_score_description": "A score of 3 indicates a review that thoroughly evaluates the study's analysis of deformation mechanisms, including detailed microstructural analysis, clear justification of experimental procedures, and comprehensive discussion of factors like grain size and lithology.",
+    "low_score_description": "A score of 0 indicates a review that lacks any discussion or critique of the study's approach to analyzing deformation mechanisms, with no mention of microstructural analysis, experimental procedures, or relevant geological factors.",
+    "positive_exemplar": "The second problem of the manuscript lies in the lack of microstructural analysis in the field examples.",
+    "negative_exemplar": "",
+    "cluster_id": 8
+  },
+  {
+    "axis_id": "axis_09",
+    "name": "Methodological Uncertainty and Sensitivity",
+    "definition": "This axis captures the extent to which a study addresses and quantifies uncertainties and conducts sensitivity analyses to ensure methodological robustness. It evaluates the clarity and adequacy of discussions on error sources, parameter sensitivity, and the reliability of conclusions drawn from the data.",
+    "high_score_description": "A score of 3 indicates that the review thoroughly discusses uncertainty quantification and sensitivity analysis, providing clear and detailed evaluations of error sources, parameter impacts, and methodological robustness. The review highlights the study's comprehensive approach to addressing potential uncertainties and its use of sensitivity analyses to validate conclusions.",
+    "low_score_description": "A score of 0 indicates that the review lacks any mention of uncertainty quantification or sensitivity analysis. There is no discussion on the sources of errors, parameter impacts, or the robustness of the methods, leaving the reliability of the study's conclusions unexamined.",
+    "positive_exemplar": "In its present state, the authors have not addressed the important question, 'what are the sources of errors in each method?'",
+    "negative_exemplar": "",
+    "cluster_id": 9
+  },
+  {
+    "axis_id": "axis_10",
+    "name": "Novelty and Contribution Assessment",
+    "definition": "This axis evaluates the originality and significance of a study within its field. It captures both the innovative aspects of the research and its potential impact on advancing knowledge or practice.",
+    "high_score_description": "A score of 3 indicates that the study is recognized for its groundbreaking insights and substantial contributions, with reviewers highlighting its potential to significantly influence future research or applications.",
+    "low_score_description": "A score of 0 suggests that the study lacks originality and fails to offer new insights or contributions, with reviewers expressing skepticism about its relevance or value compared to existing work.",
+    "positive_exemplar": "This study and its results are original and important for the regional geological context with broader implications for similar setting worldwide.",
+    "negative_exemplar": "",
+    "cluster_id": 10
+  },
+  {
+    "axis_id": "axis_11",
+    "name": "Figure Clarity and Presentation",
+    "definition": "This axis captures the clarity, accuracy, and organization of figures in a manuscript. It assesses how well figures are prepared, labeled, and integrated with the text to support data interpretation and understanding.",
+    "high_score_description": "A score of 3 indicates that the figures are clear, accurately labeled, and well-organized, effectively supporting the manuscript's narrative and aiding in data interpretation without causing confusion.",
+    "low_score_description": "A score of 0 indicates that the figures are unclear, poorly labeled, or disorganized, leading to potential misinterpretations and failing to support the manuscript's narrative.",
+    "positive_exemplar": "The figures are usually well drawn and assist readers to understand the topics covered.",
+    "negative_exemplar": "",
+    "cluster_id": 11
+  },
+  {
+    "axis_id": "axis_12",
+    "name": "Inversion Methodology Clarity",
+    "definition": "This axis captures the clarity and comprehensiveness of the inversion methodology presented in the study. It evaluates how well the authors explain the inversion techniques, assumptions, and constraints, as well as the novelty and necessity of the methods used.",
+    "high_score_description": "A score of 3 indicates that the review highlights a clear and detailed explanation of the inversion methodology, including comprehensive descriptions of the procedures, assumptions, and constraints. The review acknowledges the novelty and necessity of the techniques used, with well-supported arguments and references.",
+    "low_score_description": "A score of 0 suggests that the review finds the inversion methodology to be poorly explained or lacking in detail. The review may point out missing information on the procedures, assumptions, or constraints, and question the novelty or necessity of the methods without adequate justification.",
+    "positive_exemplar": "For your modelling and inversion, you only allow changes to values within one standard deviation. Is that meaningful at all?",
+    "negative_exemplar": "",
+    "cluster_id": 12
+  },
+  {
+    "axis_id": "axis_13",
+    "name": "Seismic Data Interpretation and Integration",
+    "definition": "This axis captures the quality and clarity of seismic data interpretation and its integration with other geological data. It assesses the novelty, methodological rigor, and contextual relevance of the interpretations presented in the study.",
+    "high_score_description": "A score of 3 indicates that the review highlights a well-documented and methodologically sound interpretation of seismic data, with clear integration into the broader geological context and innovative insights that contribute significantly to the field.",
+    "low_score_description": "A score of 0 suggests that the review finds the seismic data interpretation lacking in clarity, novelty, or methodological rigor, with insufficient integration into the geological context and potential misinterpretations or inconsistencies.",
+    "positive_exemplar": "The interpretation in terms of seismic facies is generally well done, but not in any way novel or original.",
+    "negative_exemplar": "",
+    "cluster_id": 13
+  },
+  {
+    "axis_id": "axis_14",
+    "name": "Methodological Clarity and Rigor",
+    "definition": "This axis captures the clarity, reproducibility, and rigor of the methodology described in a study. It assesses how well the methods are explained, their originality, and their practical application in the context of the research.",
+    "high_score_description": "A score of 3 indicates that the methodology is clearly described, with detailed explanations of all techniques and data sources, ensuring reproducibility. The methods are original, well-organized, and effectively applied to the research question.",
+    "low_score_description": "A score of 0 indicates that the methodology is poorly described, lacking clarity and detail, which hinders reproducibility. The methods may appear unoriginal, disorganized, or inadequately applied to the research question.",
+    "positive_exemplar": "The description of the method, and particularly the uncertainty estimates, is a bit confusing.",
+    "negative_exemplar": "",
+    "cluster_id": 14
+  }
+]

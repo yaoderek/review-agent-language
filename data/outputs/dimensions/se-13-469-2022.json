@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Spatial Distribution Bias",
+      "description": "RC1 raises concerns about potential biases in the spatial distribution of intensity observations and their impact on results.",
+      "evidence_quote": "The authors should begin this section by noting whether or not the spatial distribution of intensity observations is adequate in number and is spatially unbiased.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Historical Seismicity Context",
+      "description": "RC1 suggests discussing the onset of seismicity and local seismicity prior to mining to support conclusions about mining-induced seismicity.",
+      "evidence_quote": "However, nowhere in the article it is discussed when this seismicity began AND what was the local seismicity prior to the start of mining for the period in question.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "International Relevance",
+      "description": "RC2 questions the international relevance of the study, suggesting it may be more suitable as a local report.",
+      "evidence_quote": "This paper is 40 pages long in the preprint version, and it is questionable what interest it has for an international audience such as the readership of Solid Earth.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "PSHA Implications",
+      "description": "RC2 emphasizes the need to discuss the implications of removing mining-related events from the earthquake catalogue for probabilistic seismic hazard assessment (PSHA).",
+      "evidence_quote": "What is the likely effect on the PGA hazard to be expected from deleting all these non-tectonic events?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Attenuation Model Evaluation",
+      "description": "Both reviewers discuss the attenuation models, but RC1 focuses on comparing with other regions, while RC2 critiques the terminology and suggests broader implications.",
+      "evidence_quote": "It might be useful to consider the decay of intensity from other induced events outside the Hainault area.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Focus of the Paper",
+      "description": "Both reviewers suggest changes to the paper's focus, but RC1 suggests moving detailed case discussions to supplementary material, while RC2 suggests shifting focus to broader topics like mining seismicity and hazard.",
+      "evidence_quote": "To make this paper of interest, the focus should be shifted away from the detailed data on these earthquakes.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-469-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:48:15.651699+00:00"
+}

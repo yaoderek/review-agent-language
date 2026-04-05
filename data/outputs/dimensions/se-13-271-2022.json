@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Mechanisms of Ore Precipitation",
+      "description": "RC1 criticizes the lack of discussion on the mechanisms of ore precipitation, despite multiple mentions in the manuscript.",
+      "evidence_quote": "You do not discuss at all, the mechanisms of ore precipitation despite you quote it several times along the paper.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Albitization and Sedimentary Brines",
+      "description": "RC1 questions the claim that albitization is caused by sedimentary brines during diagenesis and suggests expanding the discussion.",
+      "evidence_quote": "I am a bit surprised that you state that albitization is caused by sedimentary brines during diagenesis.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "S-Isotope Calibration Range",
+      "description": "RC2 raises concerns about the narrow range of internal standards used for S-isotope analysis calibration, which may affect reliability.",
+      "evidence_quote": "The \u03b434S values found during the sample analyses range outside the range of the standards.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Hydrogen Reaction Cell in LA-ICP-MS",
+      "description": "RC2 questions whether a hydrogen reaction cell was used in LA-ICP-MS analysis to remove selenium analysis interferences.",
+      "evidence_quote": "Was a hydrogen reaction cell utilised in the LA-ICP-MS analysis, to remove selenium analysis interferences?",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Repetition and Length of Manuscript",
+      "description": "Both reviewers comment on the manuscript's length and repetition, but RC1 focuses on synthesis while RC2 emphasizes avoiding unnecessary background.",
+      "evidence_quote": "The paper is rather long and sometimes reiterative so I would suggest the authors to try to synthesize it.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Principal Component Analysis (PCA)",
+      "description": "Both reviewers address PCA, with RC1 questioning specific terms and RC2 focusing on repetition and clarity in PCA discussions.",
+      "evidence_quote": "They should also avoid repetition, particularly in relation to principal component analysis discussions.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-271-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:47:32.327800+00:00"
+}

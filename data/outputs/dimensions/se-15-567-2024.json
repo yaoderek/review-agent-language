@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Role of Non-Newtonian Creep Laws",
+      "description": "RC1 emphasizes the insufficient exploration of non-Newtonian creep laws on subduction dynamics, particularly in the upper mantle.",
+      "evidence_quote": "Overall, there are two sets of issues here that are not sufficiently explored: 1) the role of non-Newtonian creep laws on subduction dynamics in an upper mantle, and not just slab, sense.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Implementation of Realistic Creep Laws",
+      "description": "RC1 highlights the need for discussing the implementation of realistic laboratory-derived creep laws and plasticity.",
+      "evidence_quote": "Now, as to the implementation of 'realistic' laboratory-derived creep laws and plasticity, the key study by Garel et al. needs to be discussed.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Comparison of Models with Similar Stiffness",
+      "description": "RC2 suggests comparing models with different rheological laws but similar effective viscosity or slab stiffness.",
+      "evidence_quote": "I am wondering, the more interesting result may be the comparison of models with different rheological laws... but have similar effective viscosity or slab stiffness.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Effective Viscosity at Bending Zone",
+      "description": "RC2 discusses the importance of effective viscosity at the outer-rise bending zone in controlling subduction dynamics.",
+      "evidence_quote": "I think the effective viscosity of the outer-rise bending zone, rather than that of the horizontal plate or subducted slab, controls the force balance of subduction.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Subduction Velocity and Slab Stiffness",
+      "description": "Both reviewers discuss subduction velocity in relation to slab stiffness, but RC1 questions the novelty of the findings, while RC2 suggests further exploration of stiffness effects.",
+      "evidence_quote": "I am not sure what the current study adds, honestly... There is some argument that the weak slab tip due to lab-derived creep laws matters for the dynamics.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Role of Slab Weakening Mechanisms",
+      "description": "Both reviewers address slab weakening mechanisms, but RC1 focuses on the need for more exploration, while RC2 emphasizes the importance of these mechanisms in realistic modeling.",
+      "evidence_quote": "If your focus is to explore how different laboratory-derived creep laws... then you need to show the range of predictions and explore uncertainties and robustness there.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-567-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:25:08.962287+00:00"
+}

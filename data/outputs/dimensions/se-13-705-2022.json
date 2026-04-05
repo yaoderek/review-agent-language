@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Result traceability",
+      "description": "RC1 emphasizes the traceability of results despite the use of complex methods unfamiliar to the reviewer.",
+      "evidence_quote": "this does not negatively impact the article's 'result traceability'",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Interpretation of statistical results",
+      "description": "RC2 criticizes the manuscript for lacking robust interpretation of statistical results and not providing significant conclusions.",
+      "evidence_quote": "I was not able to take away any new ideas or significant conclusions from their data interpretation and discussion.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Appropriateness of analyses",
+      "description": "RC2 questions the appropriateness of some analyses, suggesting they should be removed or redone.",
+      "evidence_quote": "some of the analyses are not entirely appropriate (i.e. the MixSIAR analysis)",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Integration into Earth system models",
+      "description": "RC2 suggests the authors should provide a framework for integrating statistical results into Earth system models.",
+      "evidence_quote": "provide a framework for integrating their statistical results into Earth system models.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and contribution to the field",
+      "description": "RC1 and RC2 both acknowledge the novelty and contribution of the study, but RC2 emphasizes the need for more significant conclusions.",
+      "evidence_quote": "The main dataset and introduction of statistical approaches are a great contribution to the field.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-705-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:49:37.944404+00:00"
+}

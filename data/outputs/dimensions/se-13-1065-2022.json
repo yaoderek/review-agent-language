@@ -1,0 +1,71 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Justification of FWI Method",
+      "description": "RC1 questions the justification for using the expensive FWI method without benchmarking against other methodologies.",
+      "evidence_quote": "FWI is an expensive imaging tool. Its use should be justified only of other methodologies fail or are not available.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Acoustic Approximation Concerns",
+      "description": "RC1 raises concerns about the use of acoustic, constant-density FWI for onshore data and its limitations.",
+      "evidence_quote": "The authors choose to use acoustic, constant-density FWI for onshore data. This is rather hard to understand...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Shallow Model and Static Corrections",
+      "description": "RC1 notes the lack of attention to shallow model heterogeneities and static corrections.",
+      "evidence_quote": "No static corrections seem to be applied in the present case, which seems like a good idea...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Resolution Test",
+      "description": "RC1 suggests a resolution test to determine which parts of the models can be resolved under optimal conditions.",
+      "evidence_quote": "I believe that a resolution test would help in determining which parts of the models can we expect to resolve...",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Quality Control Prior to Inversion",
+      "description": "RC1 emphasizes the need for quality control measures before inversion to avoid cycle skipping.",
+      "evidence_quote": "Another aspect that seems lacking is QC prior to the inversion. Several traces seem prone to cycle skip...",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Introduction Completeness",
+      "description": "RC2 suggests adding references to studies from other research groups to complement the introduction.",
+      "evidence_quote": "You should complement the introduction with references to studies from other research groups...",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Raypath Coverage Map",
+      "description": "RC2 recommends including a map of raypath coverage to indicate areas of higher or lower uncertainty.",
+      "evidence_quote": "It would be useful to show a map of the raypath coverage, to give a hint of the areas with higher or lower uncertainty.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Reference Completeness",
+      "description": "RC2 points out that many references are incomplete and need to be checked and amended.",
+      "evidence_quote": "Many of the references are incomplete (e.g. lacking the journal name), please check and amend them.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodological Clarity",
+      "description": "Both reviewers address the clarity of the methodology, but RC1 finds several concepts obscure while RC2 focuses on specific clarifications.",
+      "evidence_quote": "Several concepts are a bit obscure and may need clarification by the authors.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Use of Long Offsets",
+      "description": "Both reviewers discuss the use of long offsets, but RC1 questions their contribution to FWI while RC2 does not address this.",
+      "evidence_quote": "Regarding the long offsets, it seems like a lot of computational effort is used in keeping full offsets...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-1065-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:42:58.384940+00:00"
+}

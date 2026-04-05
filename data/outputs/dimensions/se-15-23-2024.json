@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Explanation of Porosity Greater Than 1",
+      "description": "RC1 questions the occurrence of porosity values greater than 1 and requests an explanation, as porosity should not exceed 1 by definition.",
+      "evidence_quote": "Since the porosity can not exceed 1 by definition, perhaps some explanation is needed here.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Impact of Mesh Resolution on Error",
+      "description": "RC1 challenges the claim that increasing mesh resolution does not significantly reduce error and requests additional examples to substantiate this.",
+      "evidence_quote": "Please run some examples to either show whether this is the case.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Implementation of Capping in Comsol",
+      "description": "RC2 requests a detailed explanation of how the capping of porosity is implemented in Comsol, which is not addressed by RC1.",
+      "evidence_quote": "Also, how is the capping implemented in Comsol? Both of these questions need to be addressed.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Consideration of Additional Error Measures",
+      "description": "RC2 suggests considering additional error measures beyond liquid volume conservation, such as global balances from other governing equations.",
+      "evidence_quote": "Including these additional balances would significantly increase the level of interest in this paper.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Capping Methodology and Its Implications",
+      "description": "Both reviewers discuss the capping methodology, but RC1 focuses on its impact on results, while RC2 emphasizes the need for a detailed description and comparison with other methods.",
+      "evidence_quote": "The main purpose of the paper is to compare the behaviour of 'capped' and 'uncapped' solutions. However, the authors do not describe in the paper how they 'cap' the solutions.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Reasonableness of Capping Conclusion",
+      "description": "Both reviewers address the conclusion about the reasonableness of capping, but RC1 questions its strength, while RC2 seems more accepting of the conclusion.",
+      "evidence_quote": "However, they conclude that the general behaviour of the capped and uncapped solutions is similar and that capped solutions are generally reasonable.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-23-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:05:48.601456+00:00"
+}

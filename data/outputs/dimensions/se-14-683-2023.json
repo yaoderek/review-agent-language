@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Realism of Model Geometry",
+      "description": "RC1 criticizes the overly simplified model geometry and suggests using a more realistic subduction zone geometry.",
+      "evidence_quote": "I would say the model geometry and parameter assumptions are overly simplified and very far away from a \u2018generic\u2019 subduction zone.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Computational Efficiency",
+      "description": "RC1 questions the computational efficiency of the model and suggests that the approach is unnecessarily resource-intensive.",
+      "evidence_quote": "Your code appears to be highly inefficient... you appear to need to use Arc4 and German supercomputing resources.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Shear Heating Neglect",
+      "description": "RC2 points out the neglect of shear heating, which could significantly affect the thermal structure.",
+      "evidence_quote": "You neglect shear heating. Including that shear heating alone has been reported to increase the temperature by > 200 deg C.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Convergence Robustness",
+      "description": "RC2 questions the robustness of the convergence criteria used in the model.",
+      "evidence_quote": "Your stopping condition... doesn\u2019t monitor the convergence of the solution to the nonlinear problem.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Significance of Temperature Dependence",
+      "description": "Both reviewers address the significance of temperature-dependent parameters, but RC1 sees them as secondary while RC2 finds the claims about their importance unsupported.",
+      "evidence_quote": "Clearly, the T-dependent variations in k, c_p, and rho are secondary... to other subduction zone parameters such as slab age.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Support for Conclusions",
+      "description": "Both reviewers criticize the support for the paper's conclusions, but RC1 focuses on mischaracterization while RC2 emphasizes contradictions.",
+      "evidence_quote": "The conclusions and numerous statements made in the paper are not supported by the results shown.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-14-683-2023",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:59:06.673723+00:00"
+}

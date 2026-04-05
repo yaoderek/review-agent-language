@@ -1,0 +1,29 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Originality of Methodology",
+      "description": "RC1 emphasizes the originality of the semi-automatic workflow for surface wave tomography as a novel contribution.",
+      "evidence_quote": "The work has a certain originality, since there are few similar works published until the moment.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Application to Phosphorus-bearing Reserves",
+      "description": "RC2 highlights the specific application of the methodology to estimate phosphorus-bearing reserves as a critical point for management decisions.",
+      "evidence_quote": "especially about the estimation of phosphorus-bearing reserves, which is a critical point from which important management decision are relied on.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Methodology Evaluation",
+      "description": "Both reviewers discuss the methodology, but RC1 focuses on its originality, while RC2 emphasizes its practical application and effectiveness.",
+      "evidence_quote": "RC1: The work presents a very interesting methodology... RC2: So that makes this methodology too promising for other mining areas...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-417-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:47:35.686544+00:00"
+}

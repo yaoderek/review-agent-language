@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Site Selection Criteria",
+      "description": "RC1 requests clarification on the criteria used for selecting borehole locations.",
+      "evidence_quote": "In addition, it would be useful to know how the location of the boreholes was selected (which criteria guided the site selection and identification).",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Scientific Novelty",
+      "description": "RC2 questions the scientific novelty of the dataset and suggests it may be more suitable for a data journal.",
+      "evidence_quote": "My overall impression is that as it stands, the manuscript presents a valuable collection of data, which reconfirms the knowledge already established in the literature but is a bit lacking in scientific novelty.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Comparison of Deep and Shallow Boreholes",
+      "description": "RC2 suggests a more detailed discussion on the differences and similarities between deep and shallow borehole data.",
+      "evidence_quote": "Actually, it would be worth discussing differences and similarities of deep and surface boreholes in more detail.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Relevance of Borehole Data",
+      "description": "Both reviewers acknowledge the relevance of the borehole data, but RC1 emphasizes its contribution to understanding seismicity, while RC2 questions its novelty.",
+      "evidence_quote": "The new data provide insights into the petrophysical properties and tectonic structure orientation at shallow depth... (RC1) / The well-described and well-presented dataset is, however, a standard dataset, with no elements of technological innovation. (RC2)",
+      "reviewer": "both"
+    },
+    {
+      "label": "Stress Field Analysis",
+      "description": "Both reviewers discuss the stress field analysis, but RC1 focuses on its consistency across depths, while RC2 questions the lack of breakout data in shallow wells.",
+      "evidence_quote": "The analysis of the orientation of the tectonic structures from the boreholes shows that they are favorably oriented... (RC1) / The stress field inferred from breakout data in deep and shallow wells seems to remain the same. This is an important result. (RC2)",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-1385-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:04:28.652988+00:00"
+}

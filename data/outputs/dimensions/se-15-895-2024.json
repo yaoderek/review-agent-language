@@ -1,0 +1,41 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "3D Reservoir Model Quality",
+      "description": "RC1 praises the quality and coherence of the 3D model of the reservoir, stating it is the best produced so far for the Imouraren uranium deposit.",
+      "evidence_quote": "This 3D model is from far the best one has been produced up to now of the Imouraren uranium deposit.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Methodology Section Detail",
+      "description": "RC2 criticizes the lack of detail in the methodology section and suggests it requires major extension and appropriate citations.",
+      "evidence_quote": "The methodology section requires a major extension and the authors need to make sure all presented methods are introduced there, with sufficient detail and with appropriate citation.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Multi-Scale Analysis Validity",
+      "description": "RC2 questions the validity of the study's claim to be multi-scale, suggesting the analysis of basin scale lineaments is lacking.",
+      "evidence_quote": "The manuscript claims to be a multi-scale study but I find the analysis of 'basin scale' lineaments lacking.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Role of Tectonic Structures",
+      "description": "Both reviewers discuss the role of tectonic structures, but RC1 emphasizes their impact on permeability anisotropy, while RC2 focuses on the need for clearer terminology and methodology.",
+      "evidence_quote": "The manuscript emphasizes the role of various types of tectonic structures on the anisotropy of the permeability of the Imouraren uranium reservoir.",
+      "reviewer": "both"
+    },
+    {
+      "label": "Terminology Consistency",
+      "description": "RC1 does not mention terminology issues, while RC2 highlights inconsistencies in the use of terms related to fractures and suggests simplification.",
+      "evidence_quote": "In terms of terminology, I think you should critically review terms related to fractures.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-895-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:29:31.909260+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Dynamic Pressure Influence",
+      "description": "RC1 suggests examining the influence of flow thickness on dynamic pressure, which is not addressed by RC2.",
+      "evidence_quote": "It might be instructive\u00e2\u0080\u0094though not imperative\u00e2\u0080\u0094to scrutinize the influence on dynamic pressure.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Stochastic Variability Exploration",
+      "description": "RC2 proposes exploring the stochastic variability of historical lahars using the improved model, which is not mentioned by RC1.",
+      "evidence_quote": "It would be interesting to explore the stochastic variability of significant historical lahars.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Counterfactual Risk Analysis",
+      "description": "RC2 suggests a counterfactual analysis of the 1631 events for lahar risk analysis, which RC1 does not discuss.",
+      "evidence_quote": "This counterfactual analysis would be very insightful and instructive for lahar risk analysis.",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Novelty and Advancement",
+      "description": "Both reviewers acknowledge the novelty of the study, but RC1 focuses on the clarity and importance of objectives and conclusions, while RC2 emphasizes the advancement in computational modeling.",
+      "evidence_quote": "This is a notable advance in the computational modelling of lahars, and merits publication.",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-15-437-2024",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T07:06:35.419360+00:00"
+}

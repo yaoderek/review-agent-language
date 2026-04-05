@@ -1,0 +1,47 @@
+{
+  "dimensions_rc1_only": [
+    {
+      "label": "Dataset Completeness",
+      "description": "RC1 criticizes the lack of S-wave readings in the dataset, suggesting it could affect the final velocity models.",
+      "evidence_quote": "The main criticism to this work is the use of a dataset lacking of S-wave readings.",
+      "reviewer": "RC1"
+    },
+    {
+      "label": "Selection Criteria for Arrival Times",
+      "description": "RC1 suggests additional criteria for selecting arrival times, including the absolute residual of each observation.",
+      "evidence_quote": "I suggest to select the arrival time not only by using the reading class... but also including... the absolute residual of each observation.",
+      "reviewer": "RC1"
+    }
+  ],
+  "dimensions_rc2_only": [
+    {
+      "label": "Seismicity Depth Discrepancy",
+      "description": "RC2 questions the lack of seismicity above 8 km depth in the NW part of the region, contrasting with other studies.",
+      "evidence_quote": "The other main point on which to think about is the lack of seismicity above 8 km depth in the NW part of the region.",
+      "reviewer": "RC2"
+    },
+    {
+      "label": "Literature Completeness",
+      "description": "RC2 suggests the inclusion of additional seminal papers and references related to the Adria microplate and other models.",
+      "evidence_quote": "I think that some seminal papers about the Adria microplate are lacking...",
+      "reviewer": "RC2"
+    }
+  ],
+  "dimensions_both_different": [
+    {
+      "label": "Inclusion of S-Wave Data",
+      "description": "Both reviewers mention the inclusion of S-wave data, but RC1 emphasizes its absence as a major flaw, while RC2 suggests it as an improvement.",
+      "evidence_quote": "The first thing is to include S waves in the analysis since S-wave phases add significant additional constraints...",
+      "reviewer": "both"
+    },
+    {
+      "label": "Figure 11 Clarity",
+      "description": "Both reviewers comment on the clarity of Figure 11, but RC1 provides specific suggestions for improvement, while RC2 focuses on the depth information.",
+      "evidence_quote": "Figure 11: it is interesting but not very clear. We don\u2019t know the depth of the ARSO routine locations...",
+      "reviewer": "both"
+    }
+  ],
+  "paper_id": "se-13-177-2022",
+  "model_used": "gpt-4o",
+  "extracted_at": "2026-04-03T06:46:00.053842+00:00"
+}
