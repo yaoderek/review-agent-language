@@ -200,6 +200,56 @@ def _store_score(conn, review_id: str, axis_id: str, result: dict):
     ])
 
 
+# ── Async batch scoring ───────────────────────────────────────────────
+
+CONCURRENCY = 1  # concurrent GPT-4o requests
+COMMIT_EVERY = 50  # write to DB every N completions
+
+
+async def _score_pair_async(review, abstract, axis, semaphore) -> dict:
+    """Score one (review, axis) pair asynchronously."""
+    from src.llm_client import achat, parse_json_response
+    user_prompt = _build_user_prompt(axis, abstract, review.text)
+    async with semaphore:
+        try:
+            raw = await achat(user_prompt, system=SYSTEM_PROMPT,
+                              model=config.SCORER_MODEL, max_tokens=300,
+                              temperature=0.0)
+            return {**_parse_response(raw), "review_id": review.review_id,
+                    "axis_id": axis.axis_id, "ok": True}
+        except Exception as exc:
+            logger.warning(f"Score failed {review.review_id} × {axis.axis_id}: {exc}")
+            return {"score": 0, "reasoning": f"Error: {exc}", "evidence": None,
+                    "review_id": review.review_id, "axis_id": axis.axis_id, "ok": False}
+
+
+async def _score_all_async(conn, work):
+    """Score all (review, abstract, axis) triples concurrently."""
+    semaphore = asyncio.Semaphore(CONCURRENCY)
+    tasks = [_score_pair_async(review, abstract, axis, semaphore)
+             for review, abstract, axis in work]
+
+    scored = errors = 0
+    pbar = tqdm(total=len(tasks), desc="Scoring (review × axis)", unit="pair")
+    pending = [asyncio.ensure_future(t) for t in tasks]
+
+    for fut in asyncio.as_completed(pending):
+        result = await fut
+        _store_score(conn, result["review_id"], result["axis_id"], result)
+        if result["ok"]:
+            scored += 1
+        else:
+            errors += 1
+        pbar.update(1)
+        pbar.set_postfix(scored=scored, errors=errors)
+        # Periodic checkpoint
+        if (scored + errors) % COMMIT_EVERY == 0:
+            logger.debug(f"Checkpoint: {scored} scored, {errors} errors")
+
+    pbar.close()
+    logger.info(f"Scoring complete: {scored} scored, {errors} errors")
+
+
 # ── Batch scoring ─────────────────────────────────────────────────────
 
 
@@ -252,26 +302,7 @@ def score_all_reviews(
         logger.info("All reviews already scored. Nothing to do.")
         return
 
-    client = None  # OpenAI client managed internally by llm_client
-
-    scored = 0
-    errors = 0
-    pbar = tqdm(work, desc="Scoring reviews", unit="pair")
-    for review, abstract, axis in pbar:
-        pbar.set_postfix(
-            review=review.review_id[:20],
-            axis=axis.axis_id,
-            scored=scored,
-            errors=errors,
-        )
-        result = score_single(client, axis, abstract, review.text)
-        _store_score(conn, review.review_id, axis.axis_id, result)
-        if result["score"] == 0 and "failure" in result.get("reasoning", "").lower():
-            errors += 1
-        else:
-            scored += 1
-
-    logger.info(f"Scoring complete: {scored} scored, {errors} errors")
+    asyncio.run(_score_all_async(conn, work))
 
 
 # ── CLI entry point ───────────────────────────────────────────────────

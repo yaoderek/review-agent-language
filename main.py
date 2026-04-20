@@ -173,7 +173,7 @@ def run_phase3(args, conn):
     """Phase 3: Score all reviews on all axes."""
     logger.info("=== Phase 3: Review Scoring ===")
     from src.phase3_embedding.axis_scorer import score_all_reviews
-    from src.phase3_embedding.vectorizer import vectorize_all_reviews
+    from src.phase3_embedding.vectorizer import vectorize_all as vectorize_all_reviews
 
     if args.dry_run:
         score_all_reviews(conn, dry_run=True)

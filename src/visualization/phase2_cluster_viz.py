@@ -19,6 +19,8 @@ DIMS_DIR   = Path(__file__).parent.parent.parent / "data" / "outputs" / "dimensi
 EMBED_DIR  = Path(__file__).parent.parent.parent / "data" / "outputs" / "embeddings"
 OUTPUT_DIR = Path(__file__).parent.parent.parent / "data" / "outputs" / "figures"
 
+EXCLUDE_CLUSTER_IDS = {14}  # axis_14 "Virtual Geoscience Education Critiques": mean score 0.02, noise
+
 # 15 visually distinct colors (Wong + Tableau extensions)
 CLUSTER_COLORS = [
     "#0072B2", "#D55E00", "#009E73", "#CC79A7",
@@ -104,9 +106,19 @@ def run():
         labels = AgglomerativeClustering(n_clusters=8, metric="cosine", linkage="average").fit_predict(st_emb)
         np.save(str(EMBED_DIR / "cluster_labels.npy"), labels)
 
+    # Drop excluded clusters
+    keep_mask = np.array([labels[i] not in EXCLUDE_CLUSTER_IDS for i in range(len(labels))])
+    records   = [r for r, k in zip(records, keep_mask) if k]
+    texts     = [t for t, k in zip(texts, keep_mask) if k]
+    reviewers = [r for r, k in zip(reviewers, keep_mask) if k]
+    st_emb    = st_emb[keep_mask]
+    lsa       = lsa[keep_mask]
+    labels    = labels[keep_mask]
+
     axis_names = get_axis_names()
-    n_clusters = len(set(labels[labels >= 0]))
-    print(f"  {n_clusters} clusters found", flush=True)
+    valid_cluster_ids = sorted(c for c in set(labels[labels >= 0]) if c not in EXCLUDE_CLUSTER_IDS)
+    n_clusters = len(valid_cluster_ids)
+    print(f"  {n_clusters} clusters (after excluding {EXCLUDE_CLUSTER_IDS})", flush=True)
 
     # UMAP 2D on sentence-transformer embeddings
     print("Running UMAP 2D on ST embeddings...", flush=True)
@@ -123,7 +135,7 @@ def run():
     fig.suptitle(f"UMAP + t-SNE — {len(records)} Dimensions colored by Axis Cluster (k={n_clusters})", fontsize=13, fontweight="bold")
 
     for ax, coords, title in zip(axes_ax, [um2, ts2], ["UMAP", "t-SNE"]):
-        for c in range(n_clusters):
+        for c in valid_cluster_ids:
             mask = labels == c
             axis_name = axis_names.get(c, axis_names.get(f"axis_{c:02d}", f"Cluster {c}"))
             short = axis_name[:28] + "…" if len(axis_name) > 28 else axis_name
@@ -148,7 +160,7 @@ def run():
         um3 = umap.UMAP(n_components=3, n_neighbors=15, min_dist=0.1,
                         metric="cosine", random_state=42).fit_transform(st_emb)
         fig3d = go.Figure()
-        for c in range(n_clusters):
+        for c in valid_cluster_ids:
             mask = labels == c
             axis_name = axis_names.get(c, axis_names.get(f"axis_{c:02d}", f"Cluster {c}"))
             hover = [f"{records[i]['label']}<br>{records[i]['paper_id']}<br>{axis_name}"
@@ -173,7 +185,7 @@ def run():
 
     # ── Figure 3: Cluster size bar chart ───────────────────────────────────────
     fig, ax = plt.subplots(figsize=(10, 5))
-    cluster_ids = list(range(n_clusters))
+    cluster_ids = valid_cluster_ids
     sizes = [int((labels == c).sum()) for c in cluster_ids]
     names = [axis_names.get(c, axis_names.get(f"axis_{c:02d}", f"Cluster {c}")) for c in cluster_ids]
     short_names = [n[:30] + "…" if len(n) > 30 else n for n in names]
@@ -195,7 +207,7 @@ def run():
     width = 0.28
     rv_colors = {"RC1": "#0072B2", "RC2": "#D55E00", "both": "#009E73"}
     for i, (rv, color) in enumerate(rv_colors.items()):
-        counts = [(rv_labels[labels == c] == rv).sum() for c in range(n_clusters)]
+        counts = [(rv_labels[labels == c] == rv).sum() for c in valid_cluster_ids]
         ax.bar(x + (i - 1) * width, counts, width, label=rv, color=color, alpha=0.85)
     ax.set_xticks(x)
     ax.set_xticklabels([f"[{c}] {names[c][:20]}…" if len(names[c]) > 20 else f"[{c}] {names[c]}"
